@@ -1875,7 +1875,7 @@ Questo indica che, come quantit\`a, la deformazione dalla simmetria sferica indi
 
 \subsubsection{Contributo non centrale}
 
-La presenza di un momento di quadrupolo elettrico non-nullo, in ogni caso, suggerisce la presenza di un'anisotropia spaziale, mentre il fatto che $\ell =0$ suggerisce che la funzione d'onda del deutone nel fondamentale debba necessariamente contenere anisotropie. 
+La presenza di un momento di quadrupolo elettrico non-nullo, in ogni caso, suggerisce la presenza di un'anisotropia spaziale; al contrario, l'avere assunto $\ell =0$, invece, restituisce una funzione d'onda che ha simmetria sferica (visto che $\ell =0$ comporta un termine angolare di solo $Y_{00}$ che \`e costante).
 Mettendo insieme queste cose, si arriva a concludere che la funzione d'onda deve avere una componente con momento angolare orbitale non-nullo, perci\`o essere della forma
 \begin{equation}
 	\ket{\psi _d} = a_0 \ket{^3S_1} + \sum_{\ell \neq 0}^{} a_\ell  \ket{^{2S+1}\ell _{J+1}} 
@@ -1997,11 +1997,11 @@ Queste sono indicate con $\mathcal{Y} _{\ell S JJ_z}$, per cui $\mathcal{Y}  _S 
 dove $u(r) \equiv u_\ell (r)$ con $\ell =0$, mentre $w(r) \equiv u_\ell (r)$ con $\ell =2$.
 Queste funzioni d'onda di angolo-spin possono essere espresse come prodotto di armoniche sferiche e funzioni d'onda di spin; infatti, lo stato accoppiato si pu\`o scrivere, tramite proiettore, come
 \[
-	\ket{\ell S J J_z}  = \sum_{\substack{m,S_z\\ m + S_z = J_z}}^{} \ket{\ell mS S_z} \braket{\ell mS_z S|J J_z} 
+	\ket{\ell S J J_z}  = \sum_{\substack{m,S_z\\ m + S_z = J_z}}^{} \ket{\ell mS S_z} \braket{\ell mS S_z|\ell S J J_z} 
 \] 
 In rappresentazione delle coordinate, si ha:
 \begin{equation}
-	\mathcal{Y} _{\ell S J J_z} = \sum_{\substack{m, S_z \\ m+S_z = J_z}}^{} \braket{\ell mSS_z|J J_z}  Y_{\ell m}\ \chi _{SS_z}
+	\mathcal{Y} _{\ell S J J_z} = \sum_{\substack{m, S_z \\ m+S_z = J_z}}^{} \braket{\ell mSS_z|\ell  S J J_z}  Y_{\ell m}\ \chi _{SS_z}
 \end{equation}
 dove le $Y_{\ell m}$ sono le armoniche sferiche, mentre le $\chi _{S S_z}$ sono funzioni d'onda di spin.
 \begin{prop}
@@ -2045,7 +2045,7 @@ L'equazione di Schr\"odinger, con il potenziale $V_{N N}$ completo del termine n
 \[
 \left\{ - \frac{\hbar ^2}{2m} \frac{1}{r^2} \Delta _r + V_C + \frac{\hat{\ell }^2}{2mr^2} + V_T S_{12} - E \right\} \psi _d = 0
 \] 
-dove $V_T$ sarebbe il $V_3(r)$ indicato nella forma completa di $V_{NN}$ precedentemente.
+dove $V_T$ sarebbe il $V_3(r)$ indicato nella forma completa di $V_{NN}$ precedentemente e $V_C$ include sia $V_1(r)$ sia il termine $V_2(r)$ in cui il termine $\sigma _1 \cdot \sigma _2$ \`e un numero per $S=1$.
 Usando che
 \[
 \begin{split}
@@ -2057,7 +2057,7 @@ L'equazione diventa:
 \[
 \begin{split}
 	-\frac{\hbar ^2}{2m} &\left[ \mathcal{Y} _S \frac{u''}{r} + \mathcal{Y} _D \frac{w''}{r} \right] + \mathcal{Y} _S \left[ V_C - E \right]  \frac{u}{r} + \mathcal{Y} _D \left[ V_C - E \right]  \frac{w}{r} + { } \\
-			     & { } +6\frac{w}{r} \frac{\hbar ^2}{2mr^2}+ V_T \frac{u}{r} \sqrt{8} \mathcal{Y} _D + V_T \frac{w}{r} \left[ \sqrt{8}  \mathcal{Y} _S - 2 \mathcal{Y} _D  \right]  =0
+			     & { } +6\mathcal{Y} _D\frac{w}{r} \frac{\hbar ^2}{2mr^2}+ V_T \frac{u}{r} \sqrt{8} \mathcal{Y} _D + V_T \frac{w}{r} \left[ \sqrt{8}  \mathcal{Y} _S - 2 \mathcal{Y} _D  \right]  =0
 \end{split}
 \] 
 dove il $6$ deriva da $\ell (\ell +1)$ per $\ell  = 2 $.
@@ -2110,7 +2110,7 @@ Si nota che, per definizione, vale $[\hat{\vec{\mu }}_s^2 , \hat{\mu }_{s_z}]=0$
 Protoni e neutroni sono particelle a spin $1 / 2$; visto che $[\hat{s}^2 , \hat{s}_z] =0$, gli stati di spin si rappresentano nella forma $\ket{s ,m_s} $.
 I possibili stati per particelle di spin $1 / 2$ sono $\ket{1 / 2 , 1 / 2} \equiv \ket{\uparrow} $ e $\ket{1 / 2 , - 1 / 2 }  \equiv \ket{\downarrow} $.
 Per ottenere il momento di dipolo magnetico intrinseco di una particella, si calcola il valore di aspettazione per lo stato di $m_s$ pi\`u alto, cio\`e si ottiene il valore di aspettazione nello stato orientato verso l'asse di quantizzazione.
-Nel caso di particelle a spin $1 / 2$, questo corrisponde calcolare il valore di aspettazione rispetto allo stato $\ket{\uparrow} $:
+Nel caso di particelle a spin $1 / 2$, questo corrisponde a calcolare il valore di aspettazione rispetto allo stato $\ket{\uparrow} $:
 \[
 \mu = \braket{\uparrow|\hat{\mu }_{s_z}|\uparrow} = \frac{g_s}{\hbar }\mu _N \braket{\uparrow|\hat{s}_z|\uparrow} =\frac{1}{2}g_s \mu _N
 \] 
@@ -2118,7 +2118,7 @@ dove si \`e usato direttamente che $\hat{s}_z \ket{\uparrow}  =\frac{\hbar}{2}\k
 Il fattore giromagnetico dipende dalla particella; a seconda che si abbia a che fare con protoni, neutroni, o elettroni, si specificher\`a con un apice la particella a cui \`e relativo, cio\`e $\mu _p = \frac{1}{2}g_s^p \mu _N$, o $\mu _n = \frac{1}{2} g_s^n \mu _N$.
 Sperimentalmente, si sa che $g_s^p \approx 5.59$, mentre $g_s^n \approx - 3.83$; da questi, si ottiene rispettivamente che $\mu _p \approx 2.29\,  \mu _N$, mentre $\mu _n \approx -1.91 \, \mu _N$ e, quindi, che $\mu _n + \mu _p \approx 0.88\, \mu _N$.
 Nel caso dell'elettrone in particolare, per\`o, l'operatore momento di dipolo magnetico \`e definito tramite il magnetone di Bohr $\mu _B = \frac{e \hbar }{2m_e}$ come $\mu _e = \frac{1}{2}g_s^e \mu _B$.
-Sperimentalmente si misura $g_s^e = 2.0023$, mentre dall'equazione di Dirac, invece, si prevede $g_s^e = 2$; si pu\`o tenere conto di questa discrepanza tramite le \textit{correzioni radiative} della QED.
+Sperimentalmente si misura $g_s^e = 2.0023$, mentre dall'equazione di Dirac si prevede $g_s^e = 2$; si pu\`o tenere conto di questa discrepanza tramite le \textit{correzioni radiative} della QED.
 
 Similmente alla parte di spin, gli operatori momento di dipolo magnetico orbitale totale e lungo l'asse di quantizzazione sono definiti come
 \[
@@ -5543,6 +5543,4 @@ sono i \textbf{polinomi di Legendre}, mentre le $j_\ell (kr)$ sono le \textbf{fu
 	&j_0(x) = \frac{\sin x }{x} &\hspace{.5cm} &j_1(x) = \frac{\sin x}{ x^2} - \frac{\cos x }{x} \\
 	&j_2(x) = \left(\frac{3}{x^2}-1\right) \frac{\sin x}{x}- \frac{3 \cos x}{x^2} & \hspace{.5cm} &j_3(x) = \left(\frac{15}{x^3}-\frac{6}{x}\right) \frac{\sin x}{x} - \left(\frac{15}{x^2}-1\right) \frac{\cos x}{x}
 \end{align*}
-
-
 \end{document}
