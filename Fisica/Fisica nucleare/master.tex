@@ -4009,7 +4009,7 @@ solo per circa $12$~MeV nel secondo caso.
 \newpage
 
 
-\section{Modello a gas di Fermi del nucleo}
+\section{Modello a shell del nucleo}
 
 Una versione semplificata del nucleo si pu\`o rappresentare come gas di fermioni.
 L'hamiltoniano di questo gas si scrive come
@@ -4029,6 +4029,8 @@ dove $V(r_i)$ sia lo stesso per protoni e neutroni.
 Si sta trascurando l'interazione elettromagnetica.
 \end{osservazione}
 
+\noindent Prima di studiare il modello a shell del nucleo, si studier\`a l'approssimazione di campo medio con una buca cubica e si forniranno altri strumenti per i capitoli a venire.
+La trattazione del modello a shell si baser\`a sul risolvere lo stesso problema di campo medio, ma con un potenziale che, in prima approssimazione, \`e a buca sferica.
 \subsection{Soluzione per fermioni in una scatola}
 
 Si risolve l'equazione di Schr\"odinger per questo hamiltoniano, assumendo che il potenziale comune $V(r)$ confina i nucleoni all'interno di una scatola di lato $L $.
@@ -4668,21 +4670,13 @@ Il termine $\varepsilon _0$ \`e quello non-relativistico, dovuto alla massa a ri
 \] 
 
 
-\newpage
+\subsection{Modello a shell}
 
-\section{Modello a shell del nucleo}
-L'hamiltoniano completo che descrive il nucleo come sistema \`e
-\[
-H = \sum_{i=1}^{N}  \frac{p_i^2}{2m_n} + \sum_{i=1}^{Z} \frac{p_i^2}{2m_p} + \sum_{i<j}^{A}  v_{ij}
-\] 
-Per il modello a shell, per\`o, si trascura la possibilit\`a di avere interazioni a tre corpi, per cui il potenziale $v_{ij}$ \`e il potenziale nucleare studiato finora.
-Il modello a shell si basa sul fatto che il nucleo possa essere descritto, in buona approssimazione, come un sistema di particelle indipendenti che, per\`o, si muovono in un campo comune, un potenziale a un corpo, corrispondente, in prima approssimazione, al contributo principale dell'interazione nucleone-nucleone.
-L'idea, quindi, si basa sulla seguente approssimazione:
+Si riprende l'approssimazione
 \[
 H\simeq H_0 = \sum_{i=1}^{N}  \left[ \frac{p_i^2}{2m_n} + V(r_i) \right]  + \sum_{i=1}^{Z} \left[ \frac{p_i^2}{2m_p} + V(r_i) \right] 
 \] 
-La differenza tra $H$ e $H_0$ rappresenta un'interazione residua, che si assume trascurabile.
-Questo modello si sviluppa in analogia con il modello a shell dell'atomo; in quest'ultimo, infatti, si assume che l'interazione tra gli elettroni sia un'interazione a un corpo che \`e comune a tutti, il che permette di approssimare l'hamiltoniano del sistema nella somma di hamiltoniani di singola particella:
+Questa \`e alla base del modello a shell del nucleo cos\`i come, in analogia, si sviluppa il modello a shell dell'atomo: in quest'ultimo, infatti, si assume che l'interazione tra gli elettroni sia un'interazione a un corpo che \`e comune a tutti, il che permette di approssimare l'hamiltoniano del sistema nella somma di hamiltoniani di singola particella:
 \[
 H = \sum_{i=1}^{Z} \frac{p_i^2}{2m_e} + \sum_{i=1}^{Z}  \left(- \frac{Ze^2}{r_i}\right) +\sum_{i<j}^{Z} \frac{e^2}{r_{ij}}\simeq H_0 = \sum_{i=1}^{Z} \left[ \frac{p_i^2}{2m_e} + V(r_i) \right] 
 \] 
@@ -4713,9 +4707,8 @@ N,Z = 2,\,8,\,20,\,28,\,50,\,82,\,126\, \ldots
 I nuclei che hanno sia $N$ che $Z$ corrispondenti ad un numero magico sono detti \textit{doppiamente magici}, come per esempio elio-4, ossigeno-16, calcio-40, il nichel-56, eccetera.
 All'aumentare, per\`o, si trovano nuclei instabili come il piombo-208 per esempio.
 
-\subsection{Energia di separazione}
-Si parte da quella di un neutrone. 
-Si considera un nucleo $\ce{^{A}_ZX}$:
+\subsubsection{Energia di separazione}
+Si considera un nucleo del tipo $\ce{^{A}_ZX}$; si definisce \textit{energia di separazione} del neutrone la quantit\`a
 \[
 S_n = B(Z,N) - B(Z,N-1) = M_a(Z,N-1) - M_a(Z,N) + m_n
 \] 
@@ -4724,31 +4717,460 @@ Analogamente, nel caso del protone, si ha:
 \[
 	S_p = B(Z,N) - B(Z-1,N) = M_a(Z-1,N) - M_a(Z,N) + M_a(\ce{^{1}H})
 \] 
-\begin{boxenv}[]
-Tabella energie di separazione per: elio-4-5, litio-5, ossigeno-16-17, fluoro-17, calcio-40-41 sc-41, piombo-208-209 bismuto-209.
-Nel caso del litio-5 e elio-5, per\`o, non si riportano $S_n, S_p$ perch\'e non sono stabili.
-\end{boxenv}
-\noindent Considerando l'ossigeno-17, con un neutrone in pi\`u rispetto all'ossigeno-16, rimuovere un protone dagli $8$ dell'ossigeno-17 costa molto, mentre costa poco rimuovere un neutrone dai $9$.
-Considerando il fluoro-17, rimuovere un protone dei $9$ costa molto poco rispetto a rimuovere un neutrone dagli $8$.
-Anche da questa tabella si evidenzia l'effetto analogo della chiusura di shell atomico.
-
+\`E utile confrontare le energie di separazione di diversi nuclei attorno a numeri magici, riportate in tabella \ref{sepen}. 
+Si osserva, per esempio, che rimuovere un neutrone dai $9$ dell'ossigeno-17 richiede un notevole quantitativo di energia in meno rispetto a rimuovere un neutrone dagli $8$ dell'ossigeno-16.
+Similmente, rimuovere un protone dai $9$ del fluoro-17 costa molto poco rispetto a rimuovere un neutrone dagli $8$.
+\begin{table}[htbp]
+\centering
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+Nuclide & $Z$ & $N$ & $S_p$ [MeV] & $S_n$ [MeV] \\
+\hline
+$\ce{{}^{4}\mathrm{He}}$  & 2 & 2 & 19.81 & 20.58 \\
+$\ce{{}^{5}\mathrm{He}}$  & 2 & 3 & $=$   & $=$   \\
+$\ce{{}^{5}\mathrm{Li}}$  & 3 & 2 & $=$   & $=$   \\
+\hline
+$\ce{{}^{16}\mathrm{O}}$  & 8 & 8 & 12.13 & 15.66 \\
+$\ce{{}^{17}\mathrm{O}}$  & 8 & 9 & 13.78 & 4.14  \\
+$\ce{{}^{17}\mathrm{F}}$ & 9 & 8 & 0.60 & 16.81 \\
+\hline
+$\ce{{}^{40}\mathrm{Ca}}$ & 20 & 20 & 8.33 & 15.64 \\
+$\ce{{}^{41}\mathrm{Ca}}$ & 20 & 21 & 8.89 & 8.36  \\
+$\ce{{}^{41}\mathrm{Sc}}$ & 21 & 20 & 1.09 & 16.19 \\
+\hline
+$\ce{{}^{208}\mathrm{Pb}}$ & 82 & 126 & 8.01 & 7.37 \\
+$\ce{{}^{209}\mathrm{Pb}}$ & 82 & 127 & 8.15 & 3.94 \\
+$\ce{{}^{209}\mathrm{Bi}}$ & 83 & 126 & 3.80 & 7.76 \\
+\hline
+\end{tabular}%
+\caption{Energie di separazione di protone e neutrone per alcuni nuclei vicini a numeri magici.}
+\label{sepen}
+\end{table}
 Studiando la curva sperimentale di $B / A$ in funzione di $A$, si vede una curva decrescente, con vari picchi in corrispondenza dei numeri magici appena discussi.
+Un altro indizio a favore del modello a shell del nucleo riguarda l'analisi delle abbondanze dei vari elementi nell'universo, in particolare nel sistema solare.
+Si riporta l'abbondanza in scala logaritmica sulle $y$ in funzione del numero atomico: si osservano dei picchi in abbondanza in corrispondenza dei numeri magici; si osserva, inoltre, che, per $Z$ grandi, l'abbondanza decresce notevole (circa $10$ milioni di volte), ma \`e altrettanto notevole il caso del piombo-208 che \`e significativamente pi\`u abbondante (di circa un fattore $10^2$) rispetto ai nuclei vicini.
 
-Un'ulteriore prova del modello a shell del nucleo riguarda l'analisi delle abbondanze dei vari elementi nell'universo, in particolare nel sistema solare.
-Si riporta l'abbondanza in scala logaritmica sulle $y$ in funzione del numero atomico: si osservano dei picchi in abbondanza in corrispondenza dei numeri magici.
-Si osserva che, per $Z$ grandi, l'abbondanza decresce notevole (circa $10$ milioni di volte), ma \`e altrettanto notevole il caso del piombo-208 che \`e significativamente pi\`u abbondante (di circa un fattore $10^2$) rispetto ai nuclei vicini.
+\begin{center}
+	\begin{minipage}
+		{.45\columnwidth}
+	\centering
+	\resizebox{\columnwidth}{!}{%
+\begin{tikzpicture}[
+    magic/.style={font=\scriptsize, inner sep=1pt},
+]
+% ================= grafico principale =================
+\begin{axis}[
+    name=main,
+    width=9cm, height=12.9cm,
+    scale only axis,
+    xmin=0, xmax=272, ymin=7.2, ymax=9.11,
+    xtick={0,50,...,250},
+    ytick={7.2,7.5,8.0,8.5,9.0},
+    yticklabels={0,{7,5},{8,0},{8,5},{9,0}},
+    minor ytick={7.3,7.4,...,9.05},
+    tick align=inside,
+    major tick length=5pt, minor tick length=3pt,
+    tick style={black, thin},
+    xtick pos=bottom, ytick pos=left,
+    tick label style={font=\small},
+    xlabel={$A$},
+    ylabel={$B/A\,(\mathrm{MeV})$},
+    clip=false,
+]
 
-Studiando il numero di quadrupolo dei vari nuclei\footnote{Nell'approssimare l'hamiltoniano esatto considerando il campo medio, si assume che $V(r_i)$ sia centrale.} in funzione di $Z$ o $N$, si osservano regioni in cui $Q > 0$ (nuclei prolati) e regioni con $Q<0$ (nucleo oblati); osservano i valori di $Q$ per nuclei corrispondenti a numeri magici, si vede che $Q\approx 0$, per cui ha senso nel loro caso assumere un potenziale centrale.
-Per gli altri, per\`o, si utilizza un modello in cui si inseriscono contributi non-centrali nel potenziale comune.
+% curva della formula semi-empirica (linea sottile)
+\addplot[thin, smooth, tension=0.5] coordinates {
+    (26.9,8.376) (29.5,8.484) (32.4,8.555) (35.4,8.612) (38.3,8.662)
+    (41.2,8.701) (44.9,8.734) (48.5,8.751) (52.9,8.764) (57.3,8.768)
+    (61.7,8.767) (66.1,8.761) (70.5,8.749) (74.9,8.737) (79.3,8.723)
+    (83.7,8.706) (88.1,8.689) (92.5,8.671) (99.8,8.615) (107.7,8.548)
+    (113.6,8.512) (119.5,8.472) (125.4,8.433) (131.3,8.397) (137.2,8.361)
+    (143.1,8.325) (149.0,8.282) (157.8,8.207) (170.0,8.104) (177.1,8.031)
+    (183.0,7.985) (188.9,7.937) (194.9,7.905) (200.0,7.865) (205.2,7.829)
+    (211.1,7.785) (217.0,7.749) (227.4,7.663) (242.2,7.561) (249.6,7.503)
+    (262.2,7.406)
+};
 
-\subsubsection{Equazione di Schr\"odinger a un corpo}
+% dati sperimentali (linea a punti)
+\addplot[semithick, mark=*, mark size=0.55pt] coordinates {
+    (26.9,8.437) (27.9,8.466) (29.0,8.494) (30.0,8.523) (31.2,8.505) (32.4,8.487) (33.2,8.584)
+    (34.3,8.579) (35.4,8.574) (36.5,8.569) (37.6,8.623) (38.9,8.606) (40.1,8.589) (41.0,8.614)
+    (41.8,8.639) (42.7,8.664) (43.7,8.666) (44.6,8.669) (45.6,8.671) (46.6,8.701) (47.5,8.732)
+    (48.5,8.762) (49.2,8.773) (50.0,8.784) (51.1,8.785) (52.2,8.785) (53.3,8.792) (54.4,8.799)
+    (55.4,8.800) (56.3,8.800) (57.3,8.801) (58.4,8.791) (59.5,8.782) (60.6,8.793) (61.7,8.804)
+    (62.5,8.793) (63.2,8.781) (64.2,8.775) (65.1,8.768) (66.1,8.762) (67.2,8.748) (68.3,8.734)
+    (69.4,8.736) (70.5,8.739) (71.6,8.736) (72.7,8.734) (73.8,8.723) (74.9,8.712) (76.0,8.718)
+    (77.1,8.723) (78.2,8.716) (79.3,8.709) (80.0,8.712) (80.8,8.716) (81.9,8.721) (83.0,8.726)
+    (84.1,8.719) (85.2,8.712) (86.2,8.727) (87.1,8.742) (87.9,8.730) (88.8,8.719) (90.0,8.706)
+    (91.3,8.693) (92.5,8.680) (93.5,8.669) (94.4,8.659) (95.4,8.648) (96.5,8.640) (97.6,8.633)
+    (98.7,8.625) (99.8,8.617) (100.9,8.610) (102.0,8.602) (103.1,8.595) (104.2,8.587)
+    (105.4,8.576) (106.5,8.566) (107.7,8.555) (108.9,8.549) (110.1,8.542) (111.2,8.536)
+    (112.4,8.529) (113.6,8.523) (114.7,8.522) (115.7,8.521) (116.8,8.520) (117.9,8.511)
+    (119.0,8.502) (120.2,8.494) (121.3,8.485) (122.4,8.476) (123.6,8.469) (124.8,8.462)
+    (125.9,8.454) (127.1,8.447) (128.3,8.440) (129.5,8.436) (130.7,8.431) (131.8,8.427)
+    (133.0,8.422) (134.2,8.418) (135.3,8.413) (136.4,8.409) (137.5,8.405) (138.6,8.400)
+    (139.8,8.381) (140.9,8.361) (142.0,8.347) (143.1,8.332) (144.2,8.321) (145.3,8.311)
+    (146.4,8.300) (147.5,8.289) (148.6,8.280) (149.7,8.271) (150.8,8.262) (151.9,8.253)
+    (153.1,8.244) (154.3,8.235) (155.4,8.225) (156.6,8.216) (157.8,8.207) (159.0,8.198)
+    (160.2,8.188) (161.3,8.179) (162.5,8.169) (163.7,8.160) (164.9,8.151) (166.1,8.143)
+    (167.2,8.134) (168.4,8.126) (169.6,8.117) (170.8,8.103) (172.1,8.088) (173.3,8.074)
+    (174.6,8.060) (175.8,8.045) (177.1,8.031) (178.3,8.022) (179.5,8.014) (180.6,8.005)
+    (181.8,7.997) (183.0,7.988) (184.2,7.981) (185.4,7.974) (186.5,7.966) (187.7,7.959)
+    (188.9,7.952) (190.1,7.945) (191.3,7.939) (192.5,7.932) (193.7,7.926) (194.9,7.919)
+    (196.1,7.915) (197.3,7.911) (198.4,7.906) (199.6,7.902) (200.8,7.898) (202.0,7.894)
+    (203.2,7.890) (204.3,7.887) (205.5,7.883) (206.7,7.879) (207.8,7.872) (208.9,7.865)
+    (209.7,7.851) (210.4,7.836) (211.5,7.818) (212.6,7.800) (213.7,7.787) (214.8,7.774)
+    (215.9,7.762) (217.0,7.749) (218.0,7.737) (219.0,7.725) (220.0,7.713) (221.2,7.705)
+    (222.5,7.696) (223.7,7.688) (224.9,7.680) (226.2,7.671) (227.4,7.663) (228.6,7.655)
+    (229.9,7.646) (231.1,7.638) (232.3,7.629) (233.6,7.620) (234.8,7.612) (236.0,7.604)
+    (237.3,7.595) (238.5,7.587) (239.7,7.578) (241.0,7.569) (242.2,7.561) (243.4,7.551)
+    (244.7,7.542) (245.9,7.532) (247.1,7.522) (248.4,7.513) (249.6,7.503) (250.8,7.491)
+    (252.0,7.479) (253.1,7.466) (254.3,7.454) (255.5,7.442)
+};
 
-Per risolvere $H_0$, si risolve l'equazione a un corpo
+% numeri magici
+\node[magic, anchor=east] at (axis cs:35,9.00) {$N=$};
+\node[magic] at (axis cs:40.7,9.00)  {20};
+\node[magic] at (axis cs:56.3,9.00)  {28};
+\node[magic] at (axis cs:92.0,9.00)  {50};
+\node[magic] at (axis cs:148.5,9.00) {82};
+\node[magic] at (axis cs:219.3,9.00) {126};
+\node[magic, anchor=east] at (axis cs:35,8.92) {$Z=$};
+\node[magic] at (axis cs:49.1,8.92)  {20};
+\node[magic] at (axis cs:64.7,8.92)  {28};
+\node[magic] at (axis cs:123.0,8.92) {50};
+\node[magic] at (axis cs:220.7,8.92) {82};
+% tacche sotto i numeri: || per N, ||| per Z, | per N = 126
+\newcommand\magicbar[3]{%
+  \draw[thin] ([xshift=#3]axis cs:#1,#2) -- ([xshift=#3,yshift=-4pt]axis cs:#1,#2);}
+\magicbar{40.7}{8.975}{-0.6pt}  \magicbar{40.7}{8.975}{0.6pt}
+\magicbar{56.3}{8.975}{-0.6pt}  \magicbar{56.3}{8.975}{0.6pt}
+\magicbar{92.0}{8.975}{-0.6pt}  \magicbar{92.0}{8.975}{0.6pt}
+\magicbar{148.5}{8.975}{-0.6pt} \magicbar{148.5}{8.975}{0.6pt}
+\magicbar{219.3}{8.975}{0pt}
+\magicbar{49.1}{8.895}{-1pt}  \magicbar{49.1}{8.895}{0pt}  \magicbar{49.1}{8.895}{1pt}
+\magicbar{64.7}{8.895}{-1pt}  \magicbar{64.7}{8.895}{0pt}  \magicbar{64.7}{8.895}{1pt}
+\magicbar{123.0}{8.895}{-1pt} \magicbar{123.0}{8.895}{0pt} \magicbar{123.0}{8.895}{1pt}
+\magicbar{220.7}{8.895}{-1pt} \magicbar{220.7}{8.895}{0pt} \magicbar{220.7}{8.895}{1pt}
+
+% posizione del riquadro interno
+\coordinate (insetSW) at (axis cs:48.6,7.39);
+\coordinate (insetNE) at (axis cs:146.8,8.04);
+\end{axis}
+
+% ================= riquadro interno (nuclei leggeri) =================
+\path (insetSW); \pgfgetlastxy{\xa}{\ya}
+\path (insetNE); \pgfgetlastxy{\xb}{\yb}
+\begin{axis}[
+    at={(insetSW)}, anchor=south west,
+    width=\xb-\xa, height=\yb-\ya,
+    scale only axis,
+    axis background/.style={fill=white},
+    xmin=0, xmax=36, ymin=0, ymax=9.75,
+    xtick={0,10,20,30}, ytick={0,1,...,9},
+    tick align=inside,
+    major tick length=3pt,
+    tick style={black, thin},
+    xtick pos=bottom, ytick pos=left,
+    tick label style={font=\scriptsize},
+    label style={font=\scriptsize},
+    xlabel={$A$}, ylabel={$B/A\,(\mathrm{MeV})$},
+    xlabel style={yshift=4pt}, ylabel style={yshift=-4pt},
+]
+\addplot[thin, smooth] coordinates {
+    (3.8,4.0) (4.9,5.0) (6.4,5.71) (8.5,6.29) (10.7,6.79) (13.6,7.36)
+    (17.3,7.79) (20.9,8.07) (24.6,8.29) (28.2,8.43) (32.6,8.54)
+};
+\addplot[thin, mark=*, mark size=0.6pt] coordinates {
+    (2.1,1.19) (3.8,7.03) (5.9,5.36) (7.8,7.11) (9.9,6.54) (11.6,7.64)
+    (14.2,7.46) (15.5,8.03) (17.8,7.79) (19.7,8.10) (22.2,8.04) (23.6,8.33)
+    (25.1,8.26) (26.1,8.46) (28.1,8.33) (28.5,8.47) (29.9,8.43) (30.4,8.61)
+    (32.6,8.39)
+};
+\end{axis}
+\end{tikzpicture}
+}
+	\end{minipage}
+	\hfill
+	\begin{minipage}
+		{.5\columnwidth}
+	\centering
+	\resizebox{\columnwidth}{!}{%
+\begin{tikzpicture}[
+    el/.style={font=\scriptsize, inner sep=1pt},
+    pf/.style={circle, fill=black, inner sep=0pt, minimum size=4pt},
+    po/.style={circle, draw=black, fill=white, thick, inner sep=0pt, minimum size=4pt},
+    ann/.style={red, font=\small\bfseries},
+]
+\begin{axis}[
+    width=11cm, height=12.5cm,
+    scale only axis,
+    xmin=0, xmax=89, ymin=-1, ymax=9,
+    xtick={10,20,...,80},
+    ytick={-1,0,...,9},
+    yticklabels={$-1$,0,$+1$,$+2$,$+3$,$+4$,$+5$,$+6$,$+7$,$+8$,$+9$},
+    tick align=inside,
+    tick style={black, thin},
+    major tick length=6pt,
+    tick label style={font=\small},
+    xlabel={Atomic number, $Z$},
+    ylabel={Logarithmic abundance},
+    clip=false,
+]
+
+% ---------------- linea spezzata (abbondanze) ----------------
+\addplot[thick] coordinates {(3.0,3.51) (4.2,2.71) (5.3,2.82)};
+
+\addplot[very thick] coordinates {
+    (9,4.66) (10,8.40) (11,6.05) (12,7.47) (13,6.39) (14,7.34) (15,5.32)
+    (16,6.95) (17,4.99) (18,6.55) (19,5.06) (20,6.14) (21,2.90) (22,4.81)
+    (23,3.79) (24,5.26) (25,5.15) (26,7.06) (27,4.67) (28,5.88) (29,3.79)
+    (30,4.15) (31,2.45) (32,3.19) (33,2.07) (34,3.24) (35,2.60) (36,3.19)
+    (37,2.24) (38,2.85) (39,2.55) (40,3.19) (41,1.49) (42,1.80)
+};
+% Z = 43 (Tc) assente
+\addplot[very thick] coordinates {
+    (44,1.62) (45,0.80) (46,1.27) (47,1.02) (48,1.40) (49,0.54) (50,1.59)
+    (51,0.86) (52,2.13) (53,1.34) (54,2.06) (55,1.12) (56,2.01) (57,1.79)
+    (58,1.81) (59,1.10) (60,1.65)
+};
+% Z = 61 (Pm) assente
+\addplot[very thick] coordinates {
+    (62,1.18) (63,0.78) (64,1.22) (65,0.48) (66,1.22) (67,0.56) (68,0.96)
+    (69,-0.01) (70,0.82) (71,0.19) (72,0.90) (73,0.31) (74,1.14) (75,0.60)
+    (76,1.43) (77,1.37) (78,1.69) (79,0.64) (80,0.92) (81,0.52) (82,1.12)
+    (83,0.29)
+};
+
+% ---------------- punti con etichetta ----------------
+% pieni
+\node[pf] at (axis cs:3,1.07)   {}; \node[el, right=2pt] at (axis cs:3,1.07)   {Li};
+\node[pf] at (axis cs:4,2.31)   {}; \node[el, right=3pt] at (axis cs:4,2.25)   {Be};
+\node[pf] at (axis cs:6,7.79)   {}; \node[el, right=2pt] at (axis cs:6,7.72)   {C};
+\node[pf] at (axis cs:7,8.20)   {}; \node[el, right=2pt] at (axis cs:7,8.13)   {N};
+\node[pf] at (axis cs:8,8.69)   {}; \node[el, right=2pt] at (axis cs:8,8.66)   {O};
+\node[pf] at (axis cs:10,8.45)  {}; \node[el, right=2pt] at (axis cs:10,8.40)  {Ne};
+\node[pf] at (axis cs:11,6.28)  {}; \node[el, right=2pt] at (axis cs:11,6.25)  {Na};
+\node[pf] at (axis cs:12,7.55)  {}; \node[el, above=2pt] at (axis cs:12,7.55)  {Mg};
+\node[pf] at (axis cs:13,6.14)  {}; \node[el, below=2pt] at (axis cs:13,6.14)  {Al};
+\node[pf] at (axis cs:14,7.39)  {}; \node[el, right=2pt] at (axis cs:14,7.35)  {Si};
+\node[pf] at (axis cs:19,4.98)  {}; \node[el, below=2pt] at (axis cs:19,4.98)  {K};
+\node[pf] at (axis cs:20,6.24)  {}; \node[el, right=2pt] at (axis cs:20,6.20)  {Ca};
+\node[pf] at (axis cs:21,3.35)  {}; \node[el, right=2pt] at (axis cs:21,3.30)  {Sc};
+\node[pf] at (axis cs:22,4.91)  {}; \node[el, above=2pt] at (axis cs:22,4.91)  {Ti};
+\node[pf] at (axis cs:23,4.06)  {}; \node[el, right=2pt] at (axis cs:23,4.00)  {V};
+\node[pf] at (axis cs:24,5.35)  {}; \node[el, above left=1pt] at (axis cs:24,5.35) {Cr};
+\node[pf] at (axis cs:25,5.18)  {}; \node[el, above right=1pt] at (axis cs:25,5.30) {Mn};
+\node[pf] at (axis cs:26,7.15)  {}; \node[el, right=2pt] at (axis cs:26,7.10)  {Fe};
+\node[pf] at (axis cs:30,4.56)  {}; \node[el, right=2pt] at (axis cs:30,4.50)  {Zn};
+\node[pf] at (axis cs:38,2.85)  {}; \node[el, above=2pt] at (axis cs:38,2.85)  {Sr};
+\node[pf] at (axis cs:39,2.55)  {}; \node[el, above=2pt] at (axis cs:39,2.60)  {Y};
+\node[pf] at (axis cs:40,2.50)  {}; \node[el, right=3pt] at (axis cs:40,2.45)  {Zr};
+\node[pf] at (axis cs:50,0.88)  {}; \node[el, below right=1pt] at (axis cs:50,0.88) {Sn};
+\node[pf] at (axis cs:56,2.14)  {}; \node[el, above=2pt] at (axis cs:56,2.14)  {Ba};
+\node[pf] at (axis cs:57,1.23)  {}; \node[el, below=2pt] at (axis cs:57,1.23)  {La};
+% vuoti
+\node[po] at (axis cs:9,6.29)   {}; \node[el, left=2pt]  at (axis cs:9,6.35)   {F};
+\node[po] at (axis cs:15,5.55)  {}; \node[el, left=2pt]  at (axis cs:15,5.50)  {P};
+\node[po] at (axis cs:16,7.00)  {}; \node[el, right=2pt] at (axis cs:16,6.95)  {S};
+\node[po] at (axis cs:18,6.39)  {}; \node[el, right=2pt] at (axis cs:18,6.45)  {A};
+\node[el] at (axis cs:18.6,6.20) {Cl};
+\node[po] at (axis cs:27,5.06)  {}; \node[el, left=2pt]  at (axis cs:27,4.92)  {Co};
+\node[po] at (axis cs:28,6.08)  {}; \node[el, right=2pt] at (axis cs:28,6.02)  {Ni};
+\node[po] at (axis cs:29,4.79)  {}; \node[el, right=2pt] at (axis cs:29,4.75)  {Cu};
+\node[po] at (axis cs:31,1.80)  {}; \node[el, below right=1pt] at (axis cs:31,1.80) {Ga};
+\node[po] at (axis cs:32,2.88)  {}; \node[el, left=2pt]  at (axis cs:32,2.95)  {Ge};
+\node[po] at (axis cs:37,1.43)  {}; \node[el, left=2pt]  at (axis cs:37,1.45)  {Rb};
+\node[po] at (axis cs:41,1.59)  {}; \node[el, left=2pt]  at (axis cs:41,1.62)  {Nb};
+\node[po] at (axis cs:42,1.54)  {}; \node[el, above right=1pt] at (axis cs:42.5,1.75) {Mo};
+\node[po] at (axis cs:44,1.35)  {}; \node[el, left=2pt]  at (axis cs:44,1.30)  {Ru};
+\node[po] at (axis cs:45,0.52)  {}; \node[el, left=2pt]  at (axis cs:45,0.45)  {Rh};
+\node[po] at (axis cs:46,0.92)  {}; \node[el, left=2pt]  at (axis cs:46,0.85)  {Pd};
+\node[po] at (axis cs:47,0.64)  {}; \node[el, above right=1pt] at (axis cs:47,0.70) {Ag};
+\node[po] at (axis cs:48,1.80)  {}; \node[el, above=2pt] at (axis cs:48,1.80)  {Cd};
+\node[po] at (axis cs:49,0.26)  {}; \node[el, left=2pt]  at (axis cs:49,0.22)  {In};
+\node[po] at (axis cs:51,1.53)  {}; \node[el, above=2pt] at (axis cs:51,1.60)  {Sb};
+\node[po] at (axis cs:58,1.92)  {}; \node[el, right=2pt] at (axis cs:58,1.88)  {Ce};
+\node[po] at (axis cs:59,0.25)  {}; \node[el, left=2pt]  at (axis cs:59,0.22)  {Pr};
+\node[po] at (axis cs:60,1.65)  {}; \node[el, right=2pt] at (axis cs:60,1.60)  {Nd};
+\node[po] at (axis cs:62,1.14)  {}; \node[el, above=2pt] at (axis cs:62,1.20)  {Sm};
+\node[po] at (axis cs:63,1.04)  {}; \node[el, left=2pt]  at (axis cs:62.6,0.90) {Eu};
+\node[po] at (axis cs:64,0.93)  {}; \node[el, below=2pt] at (axis cs:64,0.80)  {Gd};
+\node[po] at (axis cs:66,1.25)  {}; \node[el, above=2pt] at (axis cs:66,1.30)  {Dy};
+\node[po] at (axis cs:68,-0.28) {}; \node[el, left=2pt]  at (axis cs:68,-0.30) {Er};
+\node[po] at (axis cs:69,0.15)  {}; \node[el, left=2pt]  at (axis cs:69,0.18)  {Tm};
+\node[po] at (axis cs:70,1.09)  {}; \node[el, above=2pt] at (axis cs:70,1.12)  {Yb};
+\node[po] at (axis cs:71,0.62)  {}; \node[el, above=2pt] at (axis cs:71,0.70)  {Lu};
+\node[po] at (axis cs:72,0.05)  {}; \node[el, below=2pt] at (axis cs:72,0.00)  {Hf};
+\node[po] at (axis cs:73,-0.37) {}; \node[el, right=2pt] at (axis cs:73,-0.42) {Ta};
+\node[po] at (axis cs:74,-0.13) {}; \node[el, right=2pt] at (axis cs:74,-0.18) {W};
+\node[po] at (axis cs:76,0.14)  {}; \node[el, right=2pt] at (axis cs:76,0.10)  {Os};
+\node[po] at (axis cs:77,-0.52) {}; \node[el, right=2pt] at (axis cs:77,-0.58) {Ir};
+\node[po] at (axis cs:78,1.22)  {}; \node[el, right=2pt] at (axis cs:78,1.16)  {Pt};
+\node[po] at (axis cs:82,2.35)  {}; \node[el, left=2pt]  at (axis cs:82,2.32)  {Pb};
+
+% ---------------- annotazioni in rosso ----------------
+\node[ann] at (axis cs:8,9.55) {$N=Z=8$};
+\draw[red, thick, -latex] (axis cs:8,9.30) -- (axis cs:8,8.88);
+\node[ann] at (axis cs:20,7.85) {$Z=20$};
+\draw[red, thick, -latex] (axis cs:19.8,7.70) -- (axis cs:19.8,6.45);
+\node[ann, anchor=west] at (axis cs:30.5,6.80) {$Z=28$};
+\draw[red, thick, -latex] (axis cs:30.8,6.80) to[out=180, in=80] (axis cs:28.4,6.20);
+\node[ann] at (axis cs:83.5,3.35) {$Z=82$};
+\draw[red, thick, -latex] (axis cs:82.5,3.15) -- (axis cs:82.5,2.55);
+\node[ann] at (axis cs:50.4,-0.25) {50};
+\draw[red, thick, -latex] (axis cs:50,0.15) -- (axis cs:50,0.62);
+
+\end{axis}
+\end{tikzpicture}
+	}
+	\end{minipage}
+	\captionof{figure}{A sinistra, la curva dell'energia di legame per nucleone in funzione del numero atomico; a destra, la curva dell'abbondanza di ciascun elemento in funzione del numero atomico.}
+	\label{ba-abun}
+\end{center}
+
+
+\begin{center}
+	\begin{minipage}
+		{.4\columnwidth}
+Infine, osservando il numero di quadrupolo dei vari nuclei in funzione di $Z$ o $N$, si vedono regioni in cui $Q > 0$ (nuclei prolati) e regioni con $Q<0$ (nucleo oblati).
+I valori di quadrupolo corrispondenti a numeri magici, per\`o, si vedono essere di $Q\approx 0$.
+	\end{minipage}
+	\hfill
+	\begin{minipage}
+		{.55\columnwidth}
+	\centering
+	\resizebox{\columnwidth}{!}{%
+\begin{tikzpicture}
+\begin{axis}[
+    width=15cm, height=10cm,
+    scale only axis,
+    xmin=0, xmax=150, ymin=-1, ymax=1,
+    xtick={0,10,...,150},
+    ytick={-0.9,-0.8,...,1.0},
+    yticklabels={$-0.9$,$-0.8$,$-0.7$,$-0.6$,$-0.5$,$-0.4$,$-0.3$,$-0.2$,$-0.1$,0,
+                 0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,1.0},
+    tick align=outside,
+    tick style={black, thin},
+    xtick pos=bottom, ytick pos=left,
+    tick label style={font=\small},
+    xlabel={$Z$ or $N$},
+    ylabel={$\tilde{Q} = \dfrac{\sqrt{\tfrac{5}{3}}}{3}\,\dfrac{Q}{ZeR_0^2}\,\dfrac{(J+1)(2J+3)}{J(2J-1)}$},
+    axis line style={thin},
+    clip=false,
+]
+
+% ---------------- griglia ----------------
+\pgfplotsinvokeforeach{30,60,90,120}{
+    \draw[thin] (axis cs:#1,-1) -- (axis cs:#1,1);}
+\pgfplotsinvokeforeach{-0.8,-0.6,-0.4,-0.2,0,0.2,0.4,0.6,0.8}{
+    \draw[thin] (axis cs:0,#1) -- (axis cs:150,#1);}
+
+% ---------------- curve ----------------
+% ramo continuo 8 -> 82
+\addplot[thick, smooth, tension=0.6] coordinates {
+    (7.8,0) (8.5,0.2) (9.6,0.40) (11.0,0.46) (12.0,0.40) (12.9,0.2) (13.8,0)
+    (14.6,-0.09) (15.6,-0.14) (16.6,-0.15) (17.6,-0.14) (18.6,-0.09) (20.0,0) (22.0,0.2) (23.1,0.30)
+    (24.8,0.36) (26.1,0.30) (27.0,0.18) (28.0,0) (29.0,-0.12) (29.8,-0.155)
+    (30.5,-0.10) (31.1,0) (32.2,0.12) (33.6,0.21) (35.6,0.24) (37.2,0.20)
+    (38.6,0.10) (40.0,0) (41.4,-0.05) (42.8,0) (43.6,0.10) (45.2,0.20)
+    (46.8,0.17) (48.4,0.10) (50.0,0) (51.2,-0.09) (52.7,-0.12) (54.5,-0.08)
+    (56.2,0) (57.2,0.10) (58.2,0.20) (60,0.28) (61.1,0.31) (62.8,0.35)
+    (65.4,0.37) (69.0,0.40) (71.9,0.38) (74.2,0.32) (76.0,0.256) (78.0,0.176)
+    (79.5,0.10) (80.4,0.057) (81.8,0)
+};
+% ramo tratteggiato 82 -> minimo -> risalita a ~95
+\addplot[thick, dashed, smooth, tension=0.6] coordinates {
+    (81.8,0) (83.0,-0.045) (85.3,-0.136) (87.1,-0.216) (88.8,-0.278)
+    (90.5,-0.30) (92.0,-0.30) (93.2,-0.27) (93.8,-0.18) (94.3,-0.05)
+    (94.7,0.10) (95.0,0.25) (95.1,0.32)
+};
+% ramo continuo 83 -> 126
+\addplot[thick, smooth, tension=0.6] coordinates {
+    (83.2,0.02) (84.2,0.068) (85.3,0.136) (86.5,0.193) (88.0,0.24)
+    (89.1,0.30) (90.0,0.35) (91.1,0.384) (92.2,0.418) (93.4,0.438)
+    (94.9,0.446) (97.5,0.43) (100.2,0.41) (103.1,0.373) (106.0,0.316)
+    (109.9,0.254) (113.7,0.192) (117.8,0.13) (120.0,0.10) (123.0,0.05) (125.9,0)
+};
+% ramo tratteggiato oltre 126
+\addplot[thick, dashed, smooth] coordinates {
+    (125.9,0) (130,-0.065) (135,-0.13) (140,-0.184) (145,-0.225) (150,-0.26)
+};
+% ramo continuo 132 -> 150
+\addplot[thick, smooth] coordinates {
+    (131.5,0.10) (135.4,0.151) (140,0.208) (144.2,0.242) (147.1,0.265) (150,0.288)
+};
+
+% ---------------- numeri magici ----------------
+\pgfplotsinvokeforeach{7.8,13.8,28.0,40.0,50.0,81.8,125.9}{
+    \draw[thin] (axis cs:#1,0) -- (axis cs:#1,-0.37);}
+\draw[thin] (axis cs:1,-0.40) -- (axis cs:128,-0.40);
+\node[fill=white, inner sep=1pt, font=\small] at (axis cs:7.8,-0.40)   {8};
+\node[fill=white, inner sep=1pt, font=\small] at (axis cs:13.8,-0.40)  {14};
+\node[fill=white, inner sep=1pt, font=\small] at (axis cs:28.0,-0.40)  {28};
+\node[fill=white, inner sep=1pt, font=\small] at (axis cs:40.0,-0.40)  {40};
+\node[fill=white, inner sep=1pt, font=\small] at (axis cs:50.0,-0.40)  {50};
+\node[fill=white, inner sep=1pt, font=\small] at (axis cs:81.8,-0.40)  {82};
+\node[fill=white, inner sep=1pt, font=\small] at (axis cs:125.9,-0.40) {126};
+
+% ---------------- dati: contro N (pallini) ----------------
+\addplot[only marks, mark=*, mark size=1.6pt] coordinates {
+    (3.8,0.56) (8.4,-0.025) (16.8,-0.175) (18.5,-0.17) (18.0,0.165)
+    (29.6,-0.175) (35.5,0.172) (40.6,0.39) (41.9,-0.082) (44.5,0.204)
+    (47.5,-0.04) (59.3,-0.023) (62.8,0.341) (76.5,0.261) (76.8,-0.034)
+    (82.1,0.193) (84.9,0.205) (98.7,0.983) (93.4,0.531) (91.9,0.48)
+    (97.8,0.482) (102.8,0.503) (95.7,0.381) (89.6,0.379) (90.5,0.322)
+    (99.9,0.379) (99.9,0.345) (103.7,0.35) (105.4,0.339) (106.6,0.299)
+    (107.8,0.288) (109.8,0.203) (112.3,0.192) (121.3,0.107)
+    (141.3,0.441) (143.4,0.441) (133.9,0.168) (136.0,0.14) (138.0,0.214)
+    (138.6,0.191) (138.6,0.157) (140.4,0.225) (140.4,0.162) (142.7,0.231)
+    (142.7,0.208) (143.6,0.225) (144.8,0.231) (145.1,0.18) (146.5,0.231)
+    (146.5,0.248) (144.6,-0.20)
+};
+
+% ---------------- dati: contro Z (croci) ----------------
+\addplot[only marks, mark=+, mark size=2pt, thin] coordinates {
+    (3.8,0.925) (3.4,-0.84) (10.6,0.52) (12.3,0.33) (16.5,-0.21)
+    (22.8,0.19) (24.5,0.37) (26.4,0.365) (29.7,-0.155)
+    (32.2,0.232) (32.6,0.144) (34.4,0.231) (35.5,0.195) (38.3,0.272)
+    (38.0,0.091) (43.2,0.031) (48.7,0.144) (55.0,-0.054) (55.3,-0.15)
+    (63.4,0.494) (63.4,0.42) (65.7,0.434) (68.4,0.508) (62.8,0.278)
+    (64.6,0.307) (65.4,0.324) (68.7,0.347) (69.8,0.341) (71.0,0.324)
+    (72.2,0.33) (71.9,0.29) (71.9,0.261) (74.5,0.278) (74.8,0.261)
+    (73.6,0.239) (73.6,0.216) (75.7,0.205) (76.0,0.176)
+    (82.1,0.148) (84.9,0.176) (84.9,0.148) (88.0,0.222) (88.0,0.159)
+    (83.4,0.03) (83.6,-0.04)
+    (91.3,0.305) (92.5,0.395) (92.8,0.271) (93.4,0.254) (94.0,0.29)
+    (94.9,0.266) (94.9,0.237) (95.7,0.512) (95.7,0.412)
+    (104.3,0.322) (112.2,0.254) (94.5,-0.28)
+    (134.8,0.18) (139.5,0.197)
+};
+
+
+% ---------------- legenda ----------------
+\fill[white] (axis cs:105.5,0.83) rectangle (axis cs:149,0.97);
+\addplot[only marks, mark=*, mark size=1.6pt, forget plot] coordinates {(107,0.93)};
+\addplot[only marks, mark=+, mark size=2pt, thin, forget plot] coordinates {(107,0.865)};
+\node[anchor=west, font=\small] at (axis cs:108.5,0.93)  {Plotted against $N$};
+\node[anchor=west, font=\small] at (axis cs:108.5,0.865) {Plotted against $Z$};
+
+\end{axis}
+\end{tikzpicture}
+}
+	\end{minipage}
+\end{center}
+Per questo motivo, fra l'altro, ha senso assumere un potenziale centrale nel modellizzare nuclei corrispondenti a numeri magici, visto che nell'approssimare l'hamiltoniano esatto con campo medio, si \`e assunto $V(r_i)$ centrale.
+Per gli altri nuclei, per\`o, \`e necessario utilizzare un modello in cui si inseriscono contributi non-centrali nel potenziale comune.
+
+
+\subsubsection{Soluzioni per il modello a shell del nucleo}
+
+La soluzione di $H_0$ consiste nel risolvere la seguente equazione a un corpo
 \[
 	\left[ -\frac{\hbar ^2}{2m} \Delta + V \right]  \psi _\alpha (\vec{r}) = E \psi _\alpha (\vec{r})
 \] 
-con $V(r)$ a simmetria sferica (centrale).
-Si sa che 
+dove dala scelta del potenziale $V(r)$ deriva l'accuratezza del modello; volendo ricavare i numeri magici come gli stati energetici pi\`u distanti dal loro successivo, si dovranno considerare diversi potenziali via via pi\`u complicati.
+Si parte da un potenziale centrale, per il quale si sa gi\`a che
 \[
 \psi _\alpha (\vec{r}) = \sum_{\ell }^{} \sum_{m}^{} R_\ell (r) Y_{m\ell } (\theta ,\varphi )
 \] 
@@ -4763,7 +5185,7 @@ V(r) = \begin{cases}
 	+\infty &,\ r> a
 \end{cases}
 \] 
-Si cambia variabile: $\rho  = kr = \frac{\sqrt{2mE} }{\hbar }r$; cos\`i facendo:
+Si cambia variabile prendendo $\rho  = kr = \frac{\sqrt{2mE} }{\hbar }r$; cos\`i facendo:
 \[
 \frac{d ^2}{d \rho ^2}  R_\ell (\rho ) + \frac{2}{\rho } \frac{d }{d \rho }  R_\ell (\rho ) + \left[ 1 - \frac{\ell (\ell +1)}{\rho } \right] R_\ell (\rho ) = 0
 \] 
@@ -4772,35 +5194,93 @@ Le soluzioni di questa equazione sono le funzioni sferiche di Bessel
 \[
 j_\ell (kr) = \left(-\frac{r}{k}\right) ^{\ell } \left(\frac{1}{r}\frac{d }{d r} \right) ^{\ell } \left(\frac{\sin kr}{kr}\right) 
 \] 
-I valori $\rho _{n,\ell }$ sono gli zeri delle funzioni di Bessel $j_\ell (kr)$ e si trova che
+Si indicano con $\rho _{n,\ell }$ gli zeri delle funzioni di Bessel $j_\ell (kr)$, che sono individuati da 
 \[
 \rho _{n,\ell } = k_{n,\ell } a = \frac{\sqrt{2m E_{n,\ell }} }{\hbar }a
 \] 
-e si hanno per il fatto che, ogni volta che $r$ incontra un multipolo di $a$, la funzione deve annullarsi e raccordarsi per soddisfare il potenziale infinito al bordo.
-Da questa condizione, segue la relazione che individua i livelli quantizzati dell'energia:
-\begin{equation}
+\begin{center}
+	\begin{minipage}
+		{.5\columnwidth}
+Gli zeri sono legati al fatto che, ogni volta che $r$ incontra un multiplo di $a$, la funzione deve annullarsi e raccordarsi per soddisfare il potenziale infinito al bordo.
+La relazione che individua i livelli quantizzati dell'energia \`e
+\begin{equation*}
 	E_{n,\ell } = \frac{\hbar ^2}{2m} \frac{\rho _{n,\ell }^2}{a^2}
-\end{equation}
-Visto che $\rho _{n,\ell } $ \`e adimensionale, si ha
+\end{equation*}
+Visto che $\rho _{n,\ell } $ \`e adimensionale, si pu\`o definire
 \[
 e_0 = \frac{\hbar ^2}{2m} \frac{1}{a^2} \sim 1~ \text{MeV}
 \] 
-fissando $a = (5\div 6) \text{ fm}$.
-In questo modo
-\[
+dove si \`e preso $a = (5\div 6) \text{ fm}$, in modo che
+\begin{equation}
 E_{n,\ell } = e_0 \rho _{n,\ell } ^2
-\] 
-\begin{boxenv}[]
-Plot funzioni di Bessel $j_0,j_1,j_2$.
-\end{boxenv}
-\noindent La spaziatura dei livelli energetici dipende dalla spaziatura tra gli zeri delle funzioni di Bessel.
-\begin{boxenv}[]
-Tabella zeri delle funzioni di Bessel per colonne al variare di $\ell $ (con onda relativa) e punto $n$ che individua il numero di zeri: $n=1,2,3,4$.
-\end{boxenv}
-\noindent La degenerazione di ciascun livello \`e pari a $2(2\ell +1)$: $2\ell +1$ per degenerazione relativa alla proiezione del momento angolare, mentre l'ulteriore fattore $2$ \`e relativo allo spin.
-Tramite questo modello, si vede che i primi tre numeri magici tornano, mentre al partire dal quarto vengono meno; per ottenere una previsione pi\`u accurata, si deve cambiare un modello pi\`u preciso basato sull'oscillatore armonico 3D:
+\end{equation}
+La spaziatura dei livelli energetici dipende dalla spaziatura tra gli zeri delle funzioni di Bessel.
+	 La degenerazione di ciascun livello \`e pari a $2(2\ell +1)$: $2\ell +1$ per degenerazione relativa alla proiezione del momento angolare, mentre l'ulteriore fattore $2$ \`e relativo allo spin.
+
+	\end{minipage}
+	\hfill
+	\begin{minipage}
+		{.45\columnwidth}
+	\centering
+	\begin{tikzpicture}[x=0.03cm, y=0.03cm, font=\small,
+    magic/.style={circle, draw, thick, inner sep=1pt, minimum size=15pt, font=\footnotesize},
+    gap/.style={<->, >=stealth, thin}]
+
+% \livello{quota}{etichetta}{degenerazione}{posizione testo: c, u (sopra), d (sotto)}
+\newcommand\livello[4]{%
+  \draw[semithick] (30,#1) -- (150,#1);
+  \ifx c#4
+    \node[anchor=east] at (27,#1) {#2};
+    \node[anchor=west] at (153,#1) {#3};
+  \fi
+  \ifx u#4
+    \node[anchor=east] at (27,#1+4) {#2};
+    \node[anchor=west] at (153,#1+4) {#3};
+  \fi
+  \ifx d#4
+    \node[anchor=east] at (27,#1-4) {#2};
+    \node[anchor=west] at (153,#1-4) {#3};
+  \fi
+}
+
+% livelli (quota = 404.5 - riga in pixel dell'originale)
+\livello{387.5}{2g}{18}{u}
+\livello{382.0}{1j}{30}{d}
+\livello{332.5}{3p}{6}{c}
+\livello{306.0}{1i}{26}{u}
+\livello{300.0}{2f}{14}{d}
+\livello{242.0}{3s}{2}{u}
+\livello{236.5}{1h}{22}{d}
+\livello{222.5}{2d}{10}{c}
+\livello{175.0}{1g}{18}{c}
+\livello{152.5}{2p}{6}{c}
+\livello{119.0}{1f}{14}{c}
+\livello{91.5}{2s}{2}{c}
+\livello{72.5}{1d}{10}{c}
+\livello{32.5}{1p}{6}{c}
+\livello{0}{1s}{2}{c}
+
+% salti di energia e numeri magici
+% \salto{quota inferiore}{quota superiore}{numero magico}
+\newcommand\salto[3]{%
+  \draw[gap] (84,#1+2) -- (84,#2-2);
+  \node[magic] at (113,{(#1+#2)/2}) {#3};
+}
+\salto{0}{32.5}{2}
+\salto{32.5}{72.5}{8}
+\salto{91.5}{119.0}{20}
+\salto{119.0}{152.5}{34}
+\salto{175.0}{222.5}{58}
+\salto{242.0}{300.0}{92}
+\salto{332.5}{382.0}{138}
+
+\end{tikzpicture}
+\captionof{figure}{Schema dei livelli energetici per potenziale a buca sferica.}
+	\end{minipage}
+\end{center}
+Tramite questo modello, si vede che i primi tre numeri magici tornano, mentre al partire dal quarto vengono meno; per provare ad ottenere una un risultato migliore, si potrebbe considerare un potenziale armonico:
 \[
-V(r) = \frac{1}{2 m}\omega ^2 r^2 \implies E_N = \hbar \omega \left(N + \frac{3}{2}\right) 
+V(r) = \frac{1}{2 }m\omega ^2 r^2 \implies E_N = \hbar \omega \left(N + \frac{3}{2}\right) 
 \] 
 con $N = 0,1,2,3,\ldots$ e si pu\`o dimostrare che $N = 2 (n-1) + \ell $, dove
 \[
@@ -4812,38 +5292,44 @@ con $N = 0,1,2,3,\ldots$ e si pu\`o dimostrare che $N = 2 (n-1) + \ell $, dove
 		1,3,5,\ldots &,\ N \text{ dispari}
 	\end{cases}
 \] 
-Qui, $N$ \`e il numero quantico principale, mentre $n$ rappresenta il numero di nodi della funzione d'onda ({\color{red}?}).
-Si osserva che un certo valore di $N$ si pu\`o ottenere per diverse coppie $(n,\ell )$; questa \`e una generazione detta \textit{accidentale}.
-Inoltre, si nota che i livelli sono equidistanti.
-\begin{boxenv}[]
-Tabella $N,\, (n,\ell ),\, \text{stati},\, \mathcal{N} _N, \, \mathcal{N} _\text{tot}$, dove $\mathcal{N}_N $ indica la degenerazione del livello $N$.
-\end{boxenv}
-\noindent Anche in questo caso, a partire dal quarto numero magico, si hanno delle discrepanze con quanto atteso.
-\begin{boxenv}[]
-Schema della separazione dei livelli nel caso di potenziale infinito e oscillatore armonico.
-\end{boxenv}
-\noindent Si potrebbe pensare di usare un potenziale pi\`u realistico, come una distribuzione di Fermi-Dirac ``rovesciata'', detta \textit{funzione di Woods-Saxon}:
+Qui, $N$ \`e il numero quantico principale, mentre $n$ rappresenta il numero di nodi della funzione d'onda. 
+Si osserva che un certo valore di $N$ si pu\`o ottenere per diverse coppie $(n,\ell )$ e, poi, che i livelli energetici relativi a questo potenziale risultano equidistanti.
+\begin{table}[htbp]
+\centering
+\begin{tabular}{ccccc}
+$N$ & $(n,\ell)$ & stati & $\mathcal{N}_N$ & $\mathcal{N}_{\text{tot}}$ \\
+\hline
+0 & $(1,0)$ & 1s & 2 & 2 \\
+1 & $(1,1)$ & 1p & 6 & 8 \\
+2 & $(1,2),\,(2,0)$ & 1d, 2s & $10+2$ & 20 \\
+3 & $(1,3),\,(2,1)$ & 1f, 2p & $14+6$ & 40 \\
+4 & $(1,4),\,(2,2),\,(3,0)$ & 1g, 2d, 3s & $18+10+2$ & 70 \\
+\end{tabular}
+\caption{Livelli dell'oscillatore armonico 3D: numero quantico principale $N$, coppie $(n,\ell)$ compatibili, stati corrispondenti, degenerazione $\mathcal{N}_N$ del livello e numero cumulativo di nucleoni $\mathcal{N}_{\text{tot}}$.}
+\label{tab:oscillatore}
+\end{table}
+
+\noindent Anche in questo caso, a partire dal quarto numero magico, si hanno delle discrepanze con quanto osservato sperimentalmente.
+Si potrebbe, quindi, provare un altro potenziale pi\`u realistico, come una distribuzione di Fermi-Dirac ``rovesciata'', detta \textit{funzione di Woods-Saxon}:
 \[
 V(r) = - \frac{V_0}{\exp\big((r - R) / a\big) +1}
 \] 
-Questa si pu\`o risolvere numericamente, ma si possono trovare funzioni analitiche in termini dell'equazione ipergeometrica.
-Anche con questo tipo di potenziale, per\`o, tornano solo i numeri magici fino a $20$.
+L'equazione di Schr\"odinger con questo potenziale si pu\`o risolvere numericamente, ma si possono anche trovare soluzioni analitiche; in ogni caso, ancora una volta, sono in accordo solamente i primi tre numeri magici.
 
-\subsection{Interazione spin-orbita}
+\subsubsection{Interazione spin-orbita}
 
-La corretta interazione coinvolge un termine di interazione spin-orbita 
+Una pi\`u corretta forma del potenziale deve coinvolgere un termine di interazione spin-orbita 
 \[
 V_{\ell ,s} = f(r) \vec{\ell}\cdot \vec{s} 
 \] 
 con $H = \frac{p^2}{2m} + V(r) + V_{\ell ,s}$.
-Si suppone 
+Per la seguente trattazione, si assumer\`a una $f(r)$ indipendente da $r$ e pari a
 \[
 f(r) = - \frac{2\alpha }{\hbar ^2}
 \] 
 con $\alpha >0$ costante.
-Quindi, per la seguente trattazione, si assume che $f$ sia indipendente da $r$.
 \begin{osservazione}
-Anche nel caso atomico si coinvolge un'interazione spin-orbita, ma ha un'origine puramente elettromagnetica: l'elettrone, ruotando su un'orbita, genera un campo magnetico (associato a $\ell $) e il momento magnetico intrinseco dell'elettrone interagisce con questo campo magnetico.
+Anche nel caso atomico si coinvolge un'interazione spin-orbita, ma ha un'origine puramente elettromagnetica: l'elettrone, ruotando su un'orbita, genera un campo magnetico (associato a $\ell $) che interagisce con il momento magnetico intrinseco dell'elettrone. 
 Nel caso nucleare, invece, questa interazione nasce dall'interazione nucleare forte.
 \end{osservazione}
 \noindent Nel caso puramente centrale:
@@ -4853,20 +5339,19 @@ Nel caso nucleare, invece, questa interazione nasce dall'interazione nucleare fo
 	& \left[ H , s ^2 \right] = 0 \hspace{1cm} [H , s_z] = 0 \hspace{1cm} [s^2, s _z] = 0\\
 \end{split}
 \] 
-quindi gli stati si indivuano come $\ket{n ,\ell ,s_z,\ell _z} $, dove $s_z = \pm 1 / 2$.
+quindi gli stati si individuano tramite $\ket{n ,\ell ,s_z,\ell _z} $ (si sottintende $s=1$), dove $s_z = \pm 1 / 2$.
 Introducendo il potenziale spin-orbita, vengono meno i commutatori
 \[
 	[\vec{\ell }\cdot \vec{s}, \ell _z ] \neq 0 \hspace{1cm} [\vec{\ell }\cdot \vec{s}, s_z] \neq 0 
 \] 
-mentre $[\vec{\ell }\cdot \vec{s}, j^2 ] = 0$ e $[\vec{\ell }\cdot \vec{s},j_z] = 0$, per cui $\ket{n , j(\ell +s),j_z} \to \ket{n,\ell ,j} $.
-
-Si scrive
+mentre $[\vec{\ell }\cdot \vec{s}, j^2 ] = 0$ e $[\vec{\ell }\cdot \vec{s},j_z] = 0$, per cui gli stati verranno rappresentati come $\ket{n ~ \ell  ~ j ~ j_z} $, dove si pu\`o sottintendere $j_z$ in quanto influenza solo la degenerazione di ciascuno stato e non l'energia.
+Il motivo per cui, ad esempio, il commutatore con $\ell _z$ cade \`e legato al fatto che, partendo da
 \[
 \vec{\ell }\cdot \vec{s} = \ell _x s_x + \ell _ys_y + \ell _zs_z
 \] 
-per cui $[\vec{\ell }\cdot \vec{s},\ell _z]$ pu\`o essere riscritto con la propriet\`a distributiva e, usando $[AB,C] = A[B,C ] + [A,C]B$, si ha
+si vede che $[\vec{\ell }\cdot \vec{s},\ell _z]$ pu\`o essere riscritto con la propriet\`a distributiva e, usando $[AB,C] = A[B,C ] + [A,C]B$, si conclude che
 \[
-	[\vec{\ell }\cdot \vec{s},\ell _z]= i\hbar (\ell _xs _y - \ell _ys_x ) = i\hbar (\vec{\ell }\times \vec{s})_z \neq_0
+	[\vec{\ell }\cdot \vec{s},\ell _z]= i\hbar (\ell _xs _y - \ell _ys_x ) = i\hbar (\vec{\ell }\times \vec{s})_z \neq 0
 \] 
 Visto che $s = 1 / 2$, accoppiando $\vec{j} = \vec{\ell } + \vec{s}$ si hanno due possibilit\`a per la regola di composizione dei momenti angolari:
 \[
@@ -4875,19 +5360,13 @@ j = \begin{cases}
 	\ell +\frac{1}{2} \equiv j_+
 \end{cases}
 \] 
-che implica che un livello a fissati $n,\ell $ \`e diviso per i due valori di $j$.
-Si ha 
+Questo significa che un livello a fissati $n,\ell $ \`e diviso per i due valori di $j$.
+Per valutare $\langle \vec{\ell }\cdot \vec{s} \rangle = \braket{n,\ell ,j|\vec{\ell }\cdot \vec{s}|n,\ell ,j}$, si usa che
 \[
-	\begin{split}
-		&\langle \vec{\ell }\cdot \vec{s} \rangle = \braket{n,\ell ,j|\vec{\ell }\cdot \vec{s}|n,\ell ,j} \\
-		j^2 = (\vec{\ell }+\vec{s})^2 = \ell ^2 + s^2 + 2 \vec{\ell }\cdot \vec{s}
-	\end{split}
-\] 
-Risulta
-\[
-\vec{\ell }\cdot \vec{s} = \begin{cases}
-	-\frac{1}{2} \hbar ^2 (\ell +1) &,\ j = \ell  - 1 / 2\\
-	\frac{1}{2} \hbar ^2 \ell &,\ j = \ell  + 1/2
+		j^2 = (\vec{\ell }+\vec{s})^2 = \ell ^2 + s^2 + 2 \vec{\ell }\cdot \vec{s}\implies \vec{\ell }\cdot \vec{s} = \begin{cases}
+\displaystyle 	-\frac{1}{2} \hbar ^2 (\ell +1) &,\ j = \ell  - 1 / 2\\
+\\
+\displaystyle 	\frac{1}{2} \hbar ^2 \ell &,\ j = \ell  + 1/2
 \end{cases}
 \] 
 Moltiplicando per $f = -\frac{2 \alpha  }{ \hbar ^2}$, si ha 
@@ -4899,39 +5378,218 @@ Moltiplicando per $f = -\frac{2 \alpha  }{ \hbar ^2}$, si ha
 \] 
 Senza spin orbita, i livelli sono indicati da $n,\ell $ con generazione $2(2\ell +1)$; con spin-orbita, il livello \`e diviso in $n \ell _{j_-}$, con degenerazione $2j_- + 1$, e un livello pi\`u basso $n\ell _{j_+}$, con degenerazione $2j_+ +1$.
 Tuttavia, la separazione $\Delta E = \alpha (2\ell +s)$ tra due livelli non \`e simmetrica.
-Senza spin orbita, nel livello $1 p $ si mettono $6$ nucleoni; nello split per spin orbita, si hanno i livelli $1 p_{1 / 2}$ con due nucleoni e $1 p_{3 / 2}$ con quattro nucleoni.
-\begin{boxenv}[]
-Figura splitting $1p$.
-\end{boxenv}
-\begin{boxenv}[]
-Schema separazione livelli con spin orbita a destra e, a sinistra, schema separazione della \textit{forma intermedia}.
-Da questo, si osserva il mescolamento tra livelli dovuto allo splitting, in cui livelli pi\`u sopra si separano in livelli che finiscono pi\`u in basso e quelli pi\`u in basso si separano in livelli con energia maggiore, finendo per fondersi.
-\end{boxenv}
+Per esempio, senza spin-orbita, nel livello $1 p $ si mettono $6$ nucleoni; nello split per spin-orbita, si hanno i livelli $1 p_{1 / 2}$ con due nucleoni e $1 p_{3 / 2}$ con quattro nucleoni.
+\begin{center}
+	\begin{tikzpicture}[
+    lev/.style={line width=0.9pt},
+    lead/.style={gray!70, line width=0.3pt},
+    conn/.style={gray!75, dashed, line width=0.45pt},
+    band/.style={fill=magic!9, draw=none},
+    mnum/.style={circle, draw=magic, line width=0.8pt, fill=white, text=magic,
+                 font=\footnotesize\bfseries, inner sep=0.5pt, minimum size=0.52cm},
+    lab/.style={font=\small, inner sep=1pt},
+    head/.style={font=\small\bfseries, align=center},
+]
+\definecolor{magic}{RGB}{176,30,45}
+% =====================================================================
+% Quote: proporzionali alla figura originale (1s = 0). Le etichette sono
+% distanziate automaticamente e collegate al proprio livello da un tratto grigio.
+% =====================================================================
+
+% ---------- fasce dei salti di shell (numeri magici) ----------
+\fill[band] (2.85,-0.018) rectangle (5.65,1.008); \node[mnum] at (4.25,0.495) {2};
+\fill[band] (2.85,1.008) rectangle (5.65,2.25); \node[mnum] at (4.25,1.629) {8};
+\fill[band] (2.85,2.466) rectangle (5.65,3.852); \node[mnum] at (4.25,3.159) {20};
+\fill[band] (2.85,4.284) rectangle (5.65,5.544); \node[mnum] at (4.25,4.914) {40};
+\fill[band] (2.85,5.544) rectangle (5.65,6.714); \node[mnum] at (4.25,6.129) {58};
+\fill[band] (2.85,8.19) rectangle (5.65,9.558); \node[mnum] at (4.25,8.874) {92};
+\fill[band] (2.85,10.26) rectangle (5.65,11.628); \node[mnum] at (4.25,10.944) {112};
+\fill[band] (8.05,0.0) rectangle (10.85,0.774); \node[mnum] at (9.45,0.387) {2};
+\fill[band] (8.05,1.26) rectangle (10.85,2.034); \node[mnum] at (9.45,1.647) {8};
+\fill[band] (8.05,2.682) rectangle (10.85,3.312); \node[mnum] at (9.45,2.997) {20};
+\fill[band] (8.05,3.312) rectangle (10.85,3.996); \node[mnum] at (9.45,3.654) {28};
+\fill[band] (8.05,4.932) rectangle (10.85,6.264); \node[mnum] at (9.45,5.598) {50};
+\fill[band] (8.05,7.488) rectangle (10.85,9.072); \node[mnum] at (9.45,8.28) {82};
+\fill[band] (8.05,10.728) rectangle (10.85,11.88); \node[mnum] at (9.45,11.304) {126};
+\node[mnum] at (9.45,14.374) {184};
+
+% ---------- intestazioni ----------
+\node[head] at (2.825,16.024) {Forma intermedia};
+\node[head] at (10.925,16.024) {Forma intermedia con spin-orbita};
+\node[lab, anchor=east] at (0.25,15.274) {$n\ell$};
+\node[lab] at (1.25,15.274) {$2(2\ell+1)$};
+\node[lab, anchor=east] at (2.5,15.274) {$\Sigma$};
+\node[lab, anchor=west] at (11.1,15.274) {$n\ell_j$};
+\node[lab] at (12.55,15.274) {$2j+1$};
+\node[lab, anchor=east] at (13.75,15.274) {$\Sigma$};
+\draw[gray!60, line width=0.4pt] (-0.3,14.994) -- (2.6,14.994);
+\draw[gray!60, line width=0.4pt] (11.0,14.994) -- (13.85,14.994);
+
+% ---------- livelli senza spin-orbita ----------
+\draw[lev] (2.85,-0.018) -- (5.65,-0.018); \draw[lead] (2.58,-0.018) -- (2.85,-0.018); \node[lab, anchor=east] at (0.25,-0.018) {$1\mathrm{s}$}; \node[lab] at (1.25,-0.018) {2}; \node[lab, anchor=east] at (2.5,-0.018) {\textbf{\color{magic}2}};
+\draw[lev] (2.85,1.008) -- (5.65,1.008); \draw[lead] (2.58,1.008) -- (2.85,1.008); \node[lab, anchor=east] at (0.25,1.008) {$1\mathrm{p}$}; \node[lab] at (1.25,1.008) {6}; \node[lab, anchor=east] at (2.5,1.008) {\textbf{\color{magic}8}};
+\draw[lev] (2.85,2.25) -- (5.65,2.25); \draw[lead] (2.58,2.158) -- (2.85,2.25); \node[lab, anchor=east] at (0.25,2.158) {$1\mathrm{d}$}; \node[lab] at (1.25,2.158) {10}; \node[lab, anchor=east] at (2.5,2.158) {18};
+\draw[lev] (2.85,2.466) -- (5.65,2.466); \draw[lead] (2.58,2.558) -- (2.85,2.466); \node[lab, anchor=east] at (0.25,2.558) {$2\mathrm{s}$}; \node[lab] at (1.25,2.558) {2}; \node[lab, anchor=east] at (2.5,2.558) {\textbf{\color{magic}20}};
+\draw[lev] (2.85,3.852) -- (5.65,3.852); \draw[lead] (2.58,3.852) -- (2.85,3.852); \node[lab, anchor=east] at (0.25,3.852) {$1\mathrm{f}$}; \node[lab] at (1.25,3.852) {14}; \node[lab, anchor=east] at (2.5,3.852) {34};
+\draw[lev] (2.85,4.284) -- (5.65,4.284); \draw[lead] (2.58,4.284) -- (2.85,4.284); \node[lab, anchor=east] at (0.25,4.284) {$2\mathrm{p}$}; \node[lab] at (1.25,4.284) {6}; \node[lab, anchor=east] at (2.5,4.284) {\textbf{\color{magic}40}};
+\draw[lev] (2.85,5.544) -- (5.65,5.544); \draw[lead] (2.58,5.544) -- (2.85,5.544); \node[lab, anchor=east] at (0.25,5.544) {$1\mathrm{g}$}; \node[lab] at (1.25,5.544) {18}; \node[lab, anchor=east] at (2.5,5.544) {\textbf{\color{magic}58}};
+\draw[lev] (2.85,6.714) -- (5.65,6.714); \draw[lead] (2.58,6.714) -- (2.85,6.714); \node[lab, anchor=east] at (0.25,6.714) {$2\mathrm{d}$}; \node[lab] at (1.25,6.714) {10}; \node[lab, anchor=east] at (2.5,6.714) {68};
+\draw[lev] (2.85,7.236) -- (5.65,7.236); \draw[lead] (2.58,7.236) -- (2.85,7.236); \node[lab, anchor=east] at (0.25,7.236) {$3\mathrm{s}$}; \node[lab] at (1.25,7.236) {2}; \node[lab, anchor=east] at (2.5,7.236) {70};
+\draw[lev] (2.85,8.19) -- (5.65,8.19); \draw[lead] (2.58,8.19) -- (2.85,8.19); \node[lab, anchor=east] at (0.25,8.19) {$1\mathrm{h}$}; \node[lab] at (1.25,8.19) {22}; \node[lab, anchor=east] at (2.5,8.19) {\textbf{\color{magic}92}};
+\draw[lev] (2.85,9.558) -- (5.65,9.558); \draw[lead] (2.58,9.558) -- (2.85,9.558); \node[lab, anchor=east] at (0.25,9.558) {$2\mathrm{f}$}; \node[lab] at (1.25,9.558) {14}; \node[lab, anchor=east] at (2.5,9.558) {106};
+\draw[lev] (2.85,10.26) -- (5.65,10.26); \draw[lead] (2.58,10.26) -- (2.85,10.26); \node[lab, anchor=east] at (0.25,10.26) {$3\mathrm{p}$}; \node[lab] at (1.25,10.26) {6}; \node[lab, anchor=east] at (2.5,10.26) {\textbf{\color{magic}112}};
+\draw[lev] (2.85,11.628) -- (5.65,11.628); \draw[lead] (2.58,11.628) -- (2.85,11.628); \node[lab, anchor=east] at (0.25,11.628) {$1\mathrm{i}$}; \node[lab] at (1.25,11.628) {26}; \node[lab, anchor=east] at (2.5,11.628) {138};
+\draw[lev] (2.85,12.294) -- (5.65,12.294); \draw[lead] (2.58,12.294) -- (2.85,12.294); \node[lab, anchor=east] at (0.25,12.294) {$2\mathrm{g}$}; \node[lab] at (1.25,12.294) {18}; \node[lab, anchor=east] at (2.5,12.294) {156};
+\draw[lev] (2.85,12.744) -- (5.65,12.744); \draw[lead] (2.58,12.706) -- (2.85,12.744); \node[lab, anchor=east] at (0.25,12.706) {$3\mathrm{d}$}; \node[lab] at (1.25,12.706) {10}; \node[lab, anchor=east] at (2.5,12.706) {166};
+\draw[lev] (2.85,13.068) -- (5.65,13.068); \draw[lead] (2.58,13.106) -- (2.85,13.068); \node[lab, anchor=east] at (0.25,13.106) {$4\mathrm{s}$}; \node[lab] at (1.25,13.106) {2}; \node[lab, anchor=east] at (2.5,13.106) {168};
+% ---------- livelli con spin-orbita ----------
+\draw[lev] (8.05,0.0) -- (10.85,0.0); \draw[lead] (10.85,0.0) -- (11.02,0.0); \node[lab, anchor=west] at (11.1,0.0) {$1\mathrm{s}_{1/2}$}; \node[lab] at (12.55,0.0) {2}; \node[lab, anchor=east] at (13.75,0.0) {\textbf{\color{magic}2}};
+\draw[conn] (5.65,-0.018) -- (8.05,0.0);
+\draw[lev] (8.05,0.774) -- (10.85,0.774); \draw[lead] (10.85,0.774) -- (11.02,0.774); \node[lab, anchor=west] at (11.1,0.774) {$1\mathrm{p}_{3/2}$}; \node[lab] at (12.55,0.774) {4}; \node[lab, anchor=east] at (13.75,0.774) {6};
+\draw[conn] (5.65,1.008) -- (8.05,0.774);
+\draw[lev] (8.05,1.26) -- (10.85,1.26); \draw[lead] (10.85,1.26) -- (11.02,1.26); \node[lab, anchor=west] at (11.1,1.26) {$1\mathrm{p}_{1/2}$}; \node[lab] at (12.55,1.26) {2}; \node[lab, anchor=east] at (13.75,1.26) {\textbf{\color{magic}8}};
+\draw[conn] (5.65,1.008) -- (8.05,1.26);
+\draw[lev] (8.05,2.034) -- (10.85,2.034); \draw[lead] (10.85,2.034) -- (11.02,1.994); \node[lab, anchor=west] at (11.1,1.994) {$1\mathrm{d}_{5/2}$}; \node[lab] at (12.55,1.994) {6}; \node[lab, anchor=east] at (13.75,1.994) {14};
+\draw[conn] (5.65,2.25) -- (8.05,2.034);
+\draw[lev] (8.05,2.466) -- (10.85,2.466); \draw[lead] (10.85,2.466) -- (11.02,2.394); \node[lab, anchor=west] at (11.1,2.394) {$2\mathrm{s}_{1/2}$}; \node[lab] at (12.55,2.394) {2}; \node[lab, anchor=east] at (13.75,2.394) {16};
+\draw[conn] (5.65,2.466) -- (8.05,2.466);
+\draw[lev] (8.05,2.682) -- (10.85,2.682); \draw[lead] (10.85,2.682) -- (11.02,2.794); \node[lab, anchor=west] at (11.1,2.794) {$1\mathrm{d}_{3/2}$}; \node[lab] at (12.55,2.794) {4}; \node[lab, anchor=east] at (13.75,2.794) {\textbf{\color{magic}20}};
+\draw[conn] (5.65,2.25) -- (8.05,2.682);
+\draw[lev] (8.05,3.312) -- (10.85,3.312); \draw[lead] (10.85,3.312) -- (11.02,3.312); \node[lab, anchor=west] at (11.1,3.312) {$1\mathrm{f}_{7/2}$}; \node[lab] at (12.55,3.312) {8}; \node[lab, anchor=east] at (13.75,3.312) {\textbf{\color{magic}28}};
+\draw[conn] (5.65,3.852) -- (8.05,3.312);
+\draw[lev] (8.05,3.996) -- (10.85,3.996); \draw[lead] (10.85,3.996) -- (11.02,3.864); \node[lab, anchor=west] at (11.1,3.864) {$2\mathrm{p}_{3/2}$}; \node[lab] at (12.55,3.864) {4}; \node[lab, anchor=east] at (13.75,3.864) {32};
+\draw[conn] (5.65,4.284) -- (8.05,3.996);
+\draw[lev] (8.05,4.32) -- (10.85,4.32); \draw[lead] (10.85,4.32) -- (11.02,4.264); \node[lab, anchor=west] at (11.1,4.264) {$1\mathrm{f}_{5/2}$}; \node[lab] at (12.55,4.264) {6}; \node[lab, anchor=east] at (13.75,4.264) {38};
+\draw[conn] (5.65,3.852) -- (8.05,4.32);
+\draw[lev] (8.05,4.608) -- (10.85,4.608); \draw[lead] (10.85,4.608) -- (11.02,4.664); \node[lab, anchor=west] at (11.1,4.664) {$2\mathrm{p}_{1/2}$}; \node[lab] at (12.55,4.664) {2}; \node[lab, anchor=east] at (13.75,4.664) {40};
+\draw[conn] (5.65,4.284) -- (8.05,4.608);
+\draw[lev] (8.05,4.932) -- (10.85,4.932); \draw[lead] (10.85,4.932) -- (11.02,5.064); \node[lab, anchor=west] at (11.1,5.064) {$1\mathrm{g}_{9/2}$}; \node[lab] at (12.55,5.064) {10}; \node[lab, anchor=east] at (13.75,5.064) {\textbf{\color{magic}50}};
+\draw[conn] (5.65,5.544) -- (8.05,4.932);
+\draw[lev] (8.05,6.264) -- (10.85,6.264); \draw[lead] (10.85,6.264) -- (11.02,6.098); \node[lab, anchor=west] at (11.1,6.098) {$1\mathrm{g}_{7/2}$}; \node[lab] at (12.55,6.098) {8}; \node[lab, anchor=east] at (13.75,6.098) {58};
+\draw[conn] (5.65,5.544) -- (8.05,6.264);
+\draw[lev] (8.05,6.552) -- (10.85,6.552); \draw[lead] (10.85,6.552) -- (11.02,6.498); \node[lab, anchor=west] at (11.1,6.498) {$2\mathrm{d}_{5/2}$}; \node[lab] at (12.55,6.498) {6}; \node[lab, anchor=east] at (13.75,6.498) {64};
+\draw[conn] (5.65,6.714) -- (8.05,6.552);
+\draw[lev] (8.05,6.948) -- (10.85,6.948); \draw[lead] (10.85,6.948) -- (11.02,6.898); \node[lab, anchor=west] at (11.1,6.898) {$2\mathrm{d}_{3/2}$}; \node[lab] at (12.55,6.898) {4}; \node[lab, anchor=east] at (13.75,6.898) {68};
+\draw[conn] (5.65,6.714) -- (8.05,6.948);
+\draw[lev] (8.05,7.236) -- (10.85,7.236); \draw[lead] (10.85,7.236) -- (11.02,7.298); \node[lab, anchor=west] at (11.1,7.298) {$3\mathrm{s}_{1/2}$}; \node[lab] at (12.55,7.298) {2}; \node[lab, anchor=east] at (13.75,7.298) {70};
+\draw[conn] (5.65,7.236) -- (8.05,7.236);
+\draw[lev] (8.05,7.488) -- (10.85,7.488); \draw[lead] (10.85,7.488) -- (11.02,7.698); \node[lab, anchor=west] at (11.1,7.698) {$1\mathrm{h}_{11/2}$}; \node[lab] at (12.55,7.698) {12}; \node[lab, anchor=east] at (13.75,7.698) {\textbf{\color{magic}82}};
+\draw[conn] (5.65,8.19) -- (8.05,7.488);
+\draw[lev] (8.05,9.072) -- (10.85,9.072); \draw[lead] (10.85,9.072) -- (11.02,8.873); \node[lab, anchor=west] at (11.1,8.873) {$1\mathrm{h}_{9/2}$}; \node[lab] at (12.55,8.873) {10}; \node[lab, anchor=east] at (13.75,8.873) {92};
+\draw[conn] (5.65,8.19) -- (8.05,9.072);
+\draw[lev] (8.05,9.396) -- (10.85,9.396); \draw[lead] (10.85,9.396) -- (11.02,9.273); \node[lab, anchor=west] at (11.1,9.273) {$2\mathrm{f}_{7/2}$}; \node[lab] at (12.55,9.273) {8}; \node[lab, anchor=east] at (13.75,9.273) {100};
+\draw[conn] (5.65,9.558) -- (8.05,9.396);
+\draw[lev] (8.05,9.756) -- (10.85,9.756); \draw[lead] (10.85,9.756) -- (11.02,9.673); \node[lab, anchor=west] at (11.1,9.673) {$2\mathrm{f}_{5/2}$}; \node[lab] at (12.55,9.673) {6}; \node[lab, anchor=east] at (13.75,9.673) {106};
+\draw[conn] (5.65,9.558) -- (8.05,9.756);
+\draw[lev] (8.05,10.008) -- (10.85,10.008); \draw[lead] (10.85,10.008) -- (11.02,10.073); \node[lab, anchor=west] at (11.1,10.073) {$3\mathrm{p}_{3/2}$}; \node[lab] at (12.55,10.073) {4}; \node[lab, anchor=east] at (13.75,10.073) {110};
+\draw[conn] (5.65,10.26) -- (8.05,10.008);
+\draw[lev] (8.05,10.278) -- (10.85,10.278); \draw[lead] (10.85,10.278) -- (11.02,10.473); \node[lab, anchor=west] at (11.1,10.473) {$3\mathrm{p}_{1/2}$}; \node[lab] at (12.55,10.473) {2}; \node[lab, anchor=east] at (13.75,10.473) {112};
+\draw[conn] (5.65,10.26) -- (8.05,10.278);
+\draw[lev] (8.05,10.728) -- (10.85,10.728); \draw[lead] (10.85,10.728) -- (11.02,10.873); \node[lab, anchor=west] at (11.1,10.873) {$1\mathrm{i}_{13/2}$}; \node[lab] at (12.55,10.873) {14}; \node[lab, anchor=east] at (13.75,10.873) {\textbf{\color{magic}126}};
+\draw[conn] (5.65,11.628) -- (8.05,10.728);
+\draw[lev] (8.05,11.88) -- (10.85,11.88); \draw[lead] (10.85,11.88) -- (11.02,11.621); \node[lab, anchor=west] at (11.1,11.621) {$2\mathrm{g}_{9/2}$}; \node[lab] at (12.55,11.621) {10}; \node[lab, anchor=east] at (13.75,11.621) {136};
+\draw[conn] (5.65,12.294) -- (8.05,11.88);
+\draw[lev] (8.05,12.204) -- (10.85,12.204); \draw[lead] (10.85,12.204) -- (11.02,12.021); \node[lab, anchor=west] at (11.1,12.021) {$3\mathrm{d}_{5/2}$}; \node[lab] at (12.55,12.021) {6}; \node[lab, anchor=east] at (13.75,12.021) {142};
+\draw[conn] (5.65,12.744) -- (8.05,12.204);
+\draw[lev] (8.05,12.492) -- (10.85,12.492); \draw[lead] (10.85,12.492) -- (11.02,12.421); \node[lab, anchor=west] at (11.1,12.421) {$1\mathrm{i}_{11/2}$}; \node[lab] at (12.55,12.421) {12}; \node[lab, anchor=east] at (13.75,12.421) {154};
+\draw[conn] (5.65,11.628) -- (8.05,12.492);
+\draw[lev] (8.05,12.78) -- (10.85,12.78); \draw[lead] (10.85,12.78) -- (11.02,12.821); \node[lab, anchor=west] at (11.1,12.821) {$2\mathrm{g}_{7/2}$}; \node[lab] at (12.55,12.821) {8}; \node[lab, anchor=east] at (13.75,12.821) {162};
+\draw[conn] (5.65,12.294) -- (8.05,12.78);
+\draw[lev] (8.05,13.104) -- (10.85,13.104); \draw[lead] (10.85,13.104) -- (11.02,13.221); \node[lab, anchor=west] at (11.1,13.221) {$4\mathrm{s}_{1/2}$}; \node[lab] at (12.55,13.221) {2}; \node[lab, anchor=east] at (13.75,13.221) {164};
+\draw[conn] (5.65,13.068) -- (8.05,13.104);
+\draw[lev] (8.05,13.464) -- (10.85,13.464); \draw[lead] (10.85,13.464) -- (11.02,13.621); \node[lab, anchor=west] at (11.1,13.621) {$3\mathrm{d}_{3/2}$}; \node[lab] at (12.55,13.621) {4}; \node[lab, anchor=east] at (13.75,13.621) {168};
+\draw[conn] (5.65,12.744) -- (8.05,13.464);
+\draw[lev] (8.05,13.824) -- (10.85,13.824); \draw[lead] (10.85,13.824) -- (11.02,14.021); \node[lab, anchor=west] at (11.1,14.021) {$1\mathrm{j}_{15/2}$}; \node[lab] at (12.55,14.021) {16}; \node[lab, anchor=east] at (13.75,14.021) {\textbf{\color{magic}184}};
+\draw[conn] (5.65,13.968) -- (8.05,13.824); \node[lab, anchor=east, text=gray] at (5.6000000000000005,13.968) {$1\mathrm{j}$};
+\end{tikzpicture}
+\captionof{figure}{Schema separazione livelli con spin orbita a destra e, a sinistra, schema separazione della \textit{forma intermedia}.
+Da questo, si osserva il mescolamento tra livelli dovuto allo splitting, in cui livelli pi\`u sopra si separano in livelli che finiscono pi\`u in basso e quelli pi\`u in basso si separano in livelli con energia maggiore, finendo per fondersi.}
+\end{center}
 \begin{osservazione}
 Questo modello \`e detto a \textit{particella singola estrema}, in quanto si trascurano interazioni tra nucleoni.
 \end{osservazione}
-\noindent Per trattare il caso dei nuclei con momento di quadrupolo maggiore di zero, si considera un potenziale elissoidale, con corrispondenti energie che finiscono per mischiarsi a formare nuovi numeri magici.
 
-Con il modello trattato, comunque, si possono fare previsioni per lo stato fondamentale dei nuclei: 
+\noindent Per trattare il caso dei nuclei con momento di quadrupolo maggiore di zero, si deve considerare un potenziale elissoidale, con livelli energetici che, come nel caso studiato, finiscono per mischiarsi a formare nuovi numeri magici.
+Con il modello visto, comunque, si possono fare previsioni per lo stato fondamentale dei nuclei, che funzionano particolarmente bene quando l'oggetto di tali previsioni sono nuclei vicini ai numeri magici. 
 \begin{itemize}
-	\item per nuclei pari-pari, il nucleo dovrebbe avere $J^\pi=0^+$;
-	\item per nuclei dispari, invece, il modello a shell permette di dire che le propriet\`a del nucleo dipendano dal nucleone spaiato, avendo $J = j$ e $\pi=(-1)^{\ell }$, con $\ell $ momento angolare del nucleone spaiato;
-	\item nel caso dispari-dispari, invece, si deve considerare $\vec{J}= \vec{j_n} + \vec{j}_p$ e considerare $J=(j_p,j_n), \, (j_p,j_n-1),\, \ldots$ ({\color{red} controllare}).
+  \item Per nuclei pari-pari, si ha $J^\pi = 0^+$: i nucleoni identici si accoppiano a coppie con momento angolare nullo per effetto del pairing.
+  \item Per nuclei con $A$ dispari, le proprietà del nucleo sono determinate dal nucleone spaiato (o dalla buca), per cui $J = j$ e $\pi = (-1)^{\ell}$, con $j$ e $\ell$ momento angolare totale e orbitale del nucleone spaiato.
+  \item Per nuclei dispari-dispari, si ha $\vec J = \vec j_p + \vec j_n$, per cui $|j_p - j_n| \le J \le j_p + j_n$ e $\pi = (-1)^{\ell_p + \ell_n}$; il modello non fissa quale valore di $J$ sia lo stato fondamentale. 
 \end{itemize}
-\begin{boxenv}[]
-Schema popolazioni neutrone e protone ossigeno-16: 2 e 2 in $1 s_{ 1 / 2}$, 4-4 in $1 p _{3 / 2}$, 2-2 in $1 p _{1 / 2}$ e nessuno sopra.
-\end{boxenv}
-\noindent Per tutti i nuclei pari-pari, si ha $J^\pi = 0^+$ senza eccezioni.
+\begin{figure}[htbp]
+\centering
+% ------------------------------------------------------------------
+% Strumenti comuni ai tre schemi (validi solo dentro questa figura)
+% ------------------------------------------------------------------
+\definecolor{prot}{RGB}{200,35,45}
+\definecolor{neut}{RGB}{25,80,160}
+\tikzset{
+  lev/.style={line width=1pt},
+  part/.style={circle, inner sep=0pt, minimum size=6pt},
+}
+% \occ{centro x}{quota}{particelle}{buche}{colore}
+% disegna le particelle (pallini pieni) e le buche (pallini vuoti) centrate sul livello
+\newcommand\occ[5]{%
+  \pgfmathsetmacro\ntot{#3+#4}%
+  \foreach \k in {1,...,\ntot}{%
+    \pgfmathsetmacro\xk{#1+(\k-(\ntot+1)/2)*0.27}%
+    \ifnum\k>#3\relax
+      \node[part, draw=#5, line width=0.7pt, fill=white] at (\xk,#2) {};
+    \else
+      \node[part, fill=#5] at (\xk,#2) {};
+    \fi}}
+% \schema{A}{p 1s}{p 1p3/2}{p 1p1/2}{n 1s}{n 1p3/2}{n 1p1/2}{n 1d5/2}{buche n 1p1/2}{riga sotto}
+\newcommand\schema[9]{%
+  \begin{tikzpicture}[font=\small]
+    % quote dei livelli
+    \def\ys{0} \def\ypt{1.15} \def\ypu{1.6} \def\yd{2.9}
+    % livelli: protoni (0--1.5) e neutroni (1.9--3.4)
+    \foreach \y in {\ys,\ypt,\ypu,\yd}{
+      \draw[lev] (0,\y) -- (1.5,\y);
+      \draw[lev] (1.9,\y) -- (3.4,\y);}
+    % etichette dei livelli
+    \node[anchor=west, font=\footnotesize] at (3.45,\yd)  {$1d_{5/2}$};
+    \node[anchor=west, font=\footnotesize] at (3.45,\ypu) {$1p_{1/2}$};
+    \node[anchor=west, font=\footnotesize] at (3.45,\ypt) {$1p_{3/2}$};
+    \node[anchor=west, font=\footnotesize] at (3.45,\ys)  {$1s_{1/2}$};
+    % occupazioni
+    \occ{0.75}{\ys}{#2}{0}{prot} \occ{0.75}{\ypt}{#3}{0}{prot} \occ{0.75}{\ypu}{#4}{0}{prot}
+    \occ{2.65}{\ys}{#5}{0}{neut} \occ{2.65}{\ypt}{#6}{0}{neut}
+    \ifnum\numexpr#7+#9\relax>0 \occ{2.65}{\ypu}{#7}{#9}{neut}\fi
+    \ifnum#8>0 \occ{2.65}{\yd}{#8}{0}{neut}\fi
+    % intestazioni
+    \node[font=\footnotesize, text=prot] at (0.75,-0.45) {protoni};
+    \node[font=\footnotesize, text=neut] at (2.65,-0.45) {neutroni};
+    \node[font=\large] at (1.7,3.55) {$^{#1}\mathrm{O}$};
+    % riquadro fisso: i tre schemi vengono scalati tutti allo stesso modo
+    \useasboundingbox (-0.1,-0.7) rectangle (4.3,3.85);
+  \end{tikzpicture}}
+% ------------------------------------------------------------------
+\begin{minipage}[t]{0.32\textwidth}\centering
+  \resizebox{\linewidth}{!}{\schema{16}{2}{4}{2}{2}{4}{2}{0}{0}}\\[6pt]
+  $J^\pi = 0^+$\\[2pt]
+\end{minipage}\hfill
+\begin{minipage}[t]{0.32\textwidth}\centering
+  \resizebox{\linewidth}{!}{\schema{17}{2}{4}{2}{2}{4}{2}{1}{0}}\\[6pt]
+  $J^\pi = \tfrac{5}{2}^{+}$\\[2pt]
+  {\footnotesize $j=\tfrac52,\ \ell=2$\\ $\pi=(-1)^2=+1$}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.32\textwidth}\centering
+  \resizebox{\linewidth}{!}{\schema{15}{2}{4}{2}{2}{4}{1}{0}{1}}\\[6pt]
+  $J^\pi = \tfrac{1}{2}^{-}$\\[2pt]
+  {\footnotesize $j=\tfrac12,\ \ell=1$\\ $\pi=(-1)^1=-1$}
+\end{minipage}
+\end{figure}
+Per tutti i nuclei pari-pari, si ha $J^\pi = 0^+$ senza eccezioni.
 Per l'ossigeno-17, invece, si ha un neutrone in $1 d _{ 5 / 2}$, per cui si ha $j = 5 / 2$, $\ell = 2 $ e parit\`a $\pi = (-1)^\ell  = (-1)^2 = +1$ e torna con le osservazioni.
 Nell'ossigeno-15, si hanno due protoni in $1 p _{ 1 /2}$, ma un neutrone in $1p_{1/2}$, da cui risulta una parit\`a negativa.
 
 \newpage
 
-\section{Lezione 23/11}
+\section{Astrofisica nucleare}
 
 
-
-\subsection{Decadimento $\alpha $ dei nuclei}
+\subsection{Decadimento $\alpha $ dei nuclei (23/11)}
 
 Si considera la reazione
 \[
@@ -5028,7 +5686,7 @@ Si aggiungono le curve per $Q = 4,8$ MeV e la riga che rappresenta la valle di s
 Questa interseca la curva $Q = 0$ per $A = 140$, mentre incontra $Q=8$ per $A = 240$ circa.
 \end{boxenv}
 
-\subsection{Modello di Gamow-Gurney-Condon}
+\subsubsection{Modello di Gamow-Gurney-Condon}
 Questo modello permette di spiegare perch\'e piccole differenze di $Q$ portano grandissime differenze di $\tau $.
 Questo si basa sull'effetto tunnel.
 
@@ -5188,17 +5846,16 @@ con $\pi _ \alpha  = 1$	, per cui $\pi_i = \pi_f \left(-1\right) ^{\ell }$.
 Allora, quando $\ell $ \`e pari, padre e figlio hanno stessa parit\`a, altrimenti hanno parit\`a opposta.
 \end{enumerate}
 
-\newpage
 
-\section{Lezione 24/11}
+\subsection{Fusione nucleare (24/11)}
 
-Le reazioni termonucleari avvengono a tempearture alte per cui la materia \`e nello stato di plasma.
+
+Le reazioni termonucleari avvengono a temperature alte per cui la materia \`e nello stato di plasma.
 L'energia termica che si osserva \`e $E = \kappa _B T = 1$ keV, con $T \sim 10^7$ K; per\`o perch\'e la D-D possa avvenire, sono necessarie energie di $360$ keV, ma si deve considerare anche la possibilit\`a di effetto tunnel; per questa, sarebbero necessarie temperature di circa $10^9$ K.
 La temperatura del Sole \`e circa $10^7$ K.
 
 L'energia termica tipica di un plasma in un reattore a fusione nucleare comprende energie $1\div 10$ keV.
 
-\subsection{Fusione}
 
 Si considera $a +X \to  Y + b$; la sezione d'urto di fusione si scrive come $\sigma _\text{fus} = \sigma _\text{nuc} P$, visto che, in base alle temperature osservate, questa pu\`o avvenire solamente per effetto tunenell.
 
@@ -5337,12 +5994,7 @@ E_0 = 1.220\left(Z_a^2 Z_X^2 \frac{m}{m_X} T_6^2\right) ^{1 / 3} \text{ keV}
 \] 
 con $T_6 = T ~ 10^{-6}$ keV.
 
-\newpage
-
-
-\section{Lezione 26/11}
-
-\subsection{Teoria gravitazionale e meteoritica}
+\subsection{Teoria gravitazionale e meteoritica (26/11)}
 
 L'energia gravitazionale di una sfera uniforme \`e 
 \[
