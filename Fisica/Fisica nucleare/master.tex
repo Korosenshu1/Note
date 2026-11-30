@@ -2354,6 +2354,7 @@ quindi
 		{.55\columnwidth}
 	Si considera uno scattering tra due nucleoni e si indica con $\vec{r}$ il raggio vettore che va dal secondo nucleone verso il primo; poi, si indica con $\alpha $ l'angolo tra $\vec{r}$ e la direzione di moto iniziale.
 Nel centro di massa, si indica con $\mu  = \frac{m_1m_2}{m_1+m_2}$ la massa ridotta e con $\vec{v} = \vec{v}_1 - \vec{v}_2$ la velocit\`a relativa tra i due nucleoni, per cui $\vec{p} = \mu  \vec{v}$ la quantit\`a di moto relativa e $E = p^2 / 2 \mu $ l'energia cinetica.
+Infine, si indica con $r_0$ il raggio d'azione dell'interazione.
 	\end{minipage}
 	\hfill
 	\begin{minipage}
@@ -2422,10 +2423,10 @@ Nel centro di massa, si indica con $\mu  = \frac{m_1m_2}{m_1+m_2}$ la massa rido
 \end{tikzpicture}
 	\end{minipage}
 \end{center}
-In questo modo, si pu\`o immaginare in generale che uno dei due nucleoni urti contro l'altro che \`e fermo.
-Infine, si indica con $r_0$ il raggio d'azione dell'interazione.
+In questo modo, si pu\`o immaginare il processo come fosse una singola particella che viene diffusa da un potenziale.
 
-Ora si cerca di stimare una condizione perch\'e i due nucleoni interagiscano e la si lega col momento angolare; per fare questo, si prenderanno i valori classico e quantistico del momento angolare e si eguaglieranno.
+Ora si cerca di stimare una condizione perch\'e i due nucleoni interagiscano e la si lega al momento angolare. 
+Per fare questo, si prenderanno i valori classico e quantistico del momento angolare e si eguaglieranno.
 Classicamente, il momento angolare \`e dato da $\vec{\ell } = \vec{r} \times  \vec{p}$, per cui $\lvert \vec{\ell } \rvert = r \mu  v \sin \alpha = \mu  v (r \sin \alpha ) = \mu  v b = p b = \sqrt{2 \mu  E}  b$; quantisticamente, invece, si ha $\lvert \vec{\ell } \rvert = \sqrt{\ell  ( \ell +1) } \hbar $, con $\ell =0,1,2,\ldots$.
 Uguagliando i due valori e considerando che si ha interazione solo se $b < r_0$, allora $\sqrt{\ell (\ell +1)} \hbar < \sqrt{2 \mu  E}  r_0$, si ottiene che
 \[
@@ -2436,8 +2437,7 @@ Ora, considerando che $\mu  \sim m_N / 2\Rightarrow 2 \mu c^2 = m_N c^2 = 10^3$ 
 	\ell (\ell +1) < \frac{E}{10\text{ MeV}}
 \end{equation}
 Considerando $E =10$ MeV, allora deve valere $\ell (\ell +1) < 1 \Rightarrow \ell =0$.
-
-Assumendo un'interazione centrale, il potenziale di interazione dipende solamente da $\vec{r}$, quindi l'equazione di Schr\"odinger si pu\`o scrivere, al solito, come
+Assumendo, poi, un'interazione centrale, il potenziale di interazione dipende solamente da $|\vec{r}|$, quindi l'equazione di Schr\"odinger si pu\`o scrivere, al solito, come
 \[
 \frac{d ^2}{d r^2} u_\ell (r)  + \frac{2m}{ \hbar ^2}\left[ E - V - \frac{\ell (\ell +1) \hbar ^2}{2mr^2} \right] u_\ell  = 0
 \] 
