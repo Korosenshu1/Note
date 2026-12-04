@@ -14,6 +14,7 @@
 \usepackage[linktocpage]{hyperref}
 \usepackage{pgfplots}
 \pgfplotsset{compat=1.18}
+\usepgfplotslibrary{groupplots}
 \usepackage{caption}
 \usepackage{amsthm}
 \usepackage{import}
@@ -30,7 +31,7 @@
 \usepackage{makecell}
 \usepackage{tikz}
 \usepackage[version=4]{mhchem}
-\usetikzlibrary{arrows.meta, calc ,positioning, angles,quotes,patterns,patterns.meta,intersections, decorations.markings}
+\usetikzlibrary{arrows.meta, calc ,positioning, angles,quotes,patterns,patterns.meta,intersections, decorations.markings, shapes.geometric}
 \usepackage[italian]{babel}
 
 
@@ -2991,7 +2992,7 @@ Rendendo la buca \textit{poco profonda}, cio\`e considerando profondit\`a tali p
 \end{center}
 Visto che, a energia nulla, la retta, che \`e la soluzione fuori dalla buca, e la soluzione interna alla buca devono raccordarsi\footnote{\`E importante notare che il raccordo non \`e solo riferito alle soluzioni dentro e fuori la buca, ma riguarda anche le loro derivate.} in $r=R$ e visto che, all'aumentare della profondit\`a della buca, aumenta lo sfasamento, si arriver\`a ad un punto in cui il massimo di $u(r)$ si avr\`a per $r=R$: in questo caso, la derivata del seno \`e nulla perch\'e ha massimo in $r=R$, per cui la retta deve essere orizzontale e, dunque, $a\to -\infty$. 
 \begin{osservazione}
-	Per la condizione di massimo del seno in $r=R$ si deve avere $\cos(kR + \delta _0) = 1$, cio\`e $\delta _0 = \frac{\pi}{2} - kR$; per $k\to 0$, dunque, si ha $\delta _0 = \frac{\pi}{2}^+\Rightarrow \tan \delta _0 \to +\infty\Rightarrow a \to -\infty $.
+	Per la condizione di massimo del seno in $r=R$ si deve avere $\sin(kR + \delta _0) = 1$, cio\`e $\delta _0 = \frac{\pi}{2} - kR$; per $k\to 0$, dunque, si ha $\delta _0 = \frac{\pi}{2}^+\Rightarrow \tan \delta _0 \to +\infty\Rightarrow a \to -\infty $.
 	Si nota, inoltre, che partendo da una buca molto profonda e alzandola fino a questo punto, si avrebbe il limite $\delta _0 \to \frac{\pi}{2}^- \Rightarrow \tan\delta _0 \to -\infty\Rightarrow a \to +\infty$.
 \end{osservazione}
 \noindent Nel caso in cui la scattering length diverge si dice che il sistema ha uno stato legato a energia zero.
@@ -5586,63 +5587,156 @@ Nell'ossigeno-15, si hanno due protoni in $1 p _{ 1 /2}$, ma un neutrone in $1p_
 
 \newpage
 
-\section{Astrofisica nucleare}
 
-
-\subsection{Decadimento $\alpha $ dei nuclei (23/11)}
+\section{Decadimento $\alpha $ dei nuclei}
 
 Si considera la reazione
 \[
 	\ce{^{A}_Z X _N} \to  \ce{^{A-4}_{Z-2}Y_{N-2}} + \alpha 
 \] 
-Ponendo $c =1$, si ha
+Ponendo $c =1$, si ha\footnote{Nel centro di massa, l'energia iniziale \`e $M_X$, visto che la particella \`e a riposo; dopo il decadimento, l'energia totale del sistema \`e $M_Y + T_Y + M_\alpha  + T_\alpha $, per cui $M_X - M_Y - M_\alpha $ restituisce proprio $T_Y + T_\alpha $.}
 \[
-Q = M_X - M_Y - M_\alpha 
+Q = M_X - M_Y - M_\alpha = T_\alpha + T_Y
 \] 
-(prima slide) \ldots
-
-
-Si vuole capire perch\'e venga emessa proprio una particella $\alpha $ e non si verifichi un altro processo 
+dove tipicamente $M_\alpha \ll M_Y$ e\footnote{Visto che $Q = T_\alpha  + T_Y$, ciascuna energia cinetica \`e al pi\`u $Q$; essendo tipicamente $Q \ll M_\alpha , M_Y$, si pu\`o fare uso della cinematica classica, per cui $T_Y / T_\alpha = M_\alpha / M_Y$ e, quindi, $T_Y = \frac{M_\alpha }{M_Y} T_\alpha $. Sostituendo in $Q = T_\alpha + T_Y$, si ottiene $T_\alpha  = \frac{Q}{1 + M_\alpha / M_Y}$.} 
+\[
+T_\alpha  = \frac{Q}{ 1 + M_\alpha  / M_Y} \hspace{1cm} T_Y = \frac{M_\alpha }{M_Y} T_\alpha 
+\] 
+sono le energie cinetiche dei due prodotti.
+Il motivo per cui viene emessa proprio una particella $\alpha $ e non si ha un processo del tipo
 \[
 	\ce{_Z^A X}\to \ce{Y + b}
 \] 
-con $b$ neutrone, protone, oppure emissione di trizio, deutone, eccetera.
-Si verifica calcolando il $Q$ valore delle reazioni con questi altri prodotti. 
-\begin{boxenv}[]
-Tabella dei $Q$ valori per uranio-232. Dei vari prodotti possibili, solo la reazione con produzione di elio-4 si ha un $Q$-valore positivo.
-\end{boxenv}
-
-\noindent Questo \`e conseguenza del fatto che l'elio-4 ha un'elevata binding energy.
-Possono, per\`o, esserci delle eccezioni: nel caso dello stesso uranio-232 (isotopo pi\`u abbondante), si considera il decadimento 
+con $b$ neutrone, protone, oppure emissione di trizio, deutone, o altre particelle, \`e legato al $Q$-valore della reazione, come si pu\`o vedere in tabella \ref{tab:Q232U} nel caso dell'uranio-232.
+\begin{table}[htbp]
+  \centering
+  \begin{tabular}{l c @{\hspace{2.5em}} l c}
+    \toprule
+    \makecell[l]{Particella\\ emessa} & \makecell[l]{Energia\\ rilasciata \\ {[MeV]}} &\makecell[l]{Particella\\ emessa}  & \makecell[l]{Energia\\ rilasciata \\ {[MeV]}} \\
+    \midrule
+    n                 & $-7.26$  & $^{4}\mathrm{He}$ & $+5.41$ \\
+    $^{1}\mathrm{H}$  & $-6.12$  & $^{5}\mathrm{He}$ & $-2.59$ \\
+    $^{2}\mathrm{H}$  & $-10.70$ & $^{6}\mathrm{He}$ & $-6.19$ \\
+    $^{3}\mathrm{H}$  & $-10.24$ & $^{6}\mathrm{Li}$ & $-3.79$ \\
+    $^{3}\mathrm{He}$ & $-9.92$  & $^{7}\mathrm{Li}$ & $-1.94$ \\
+    \bottomrule
+  \end{tabular}
+  \caption{$Q$-valore di diverse reazioni di decadimento dell'uranio-232.}
+  \label{tab:Q232U}
+\end{table}
+Questo \`e conseguenza del fatto che l'elio-4 ha un'elevata binding energy.
+Possono, per\`o, esserci delle eccezioni: nel caso dello stesso uranio-232, il decadimento 
 \[
 	\ce{^{232}U} \to  \ce{^{220}Rn + ^{12}C}
 \] 
-con un $Q = 24.15$ MeV; questo non solo \`e energeticamente possibile, ma \`e anche osservato. 
-Si discuter\`a in seguito.
+ha $Q = 24.15$ MeV.
 
-Si confronta la vita media per decadimento per due isotopi del torio: il torio-232 e il torio-218.
-Entrambi decadono per emissione di particella $\alpha $, i cui $Q$-valori sono rispettivamente $4.08$ MeV e $9.85$ MeV.
-I loro tempi di vita medi sono, per\`o, di $\tau  = 1.4 \times 10^{10}$ yr e $\tau = 10^{-7}$ yr: il $Q$-valore delle reazioni ha una variazione relativamente piccola, mentre il loro tempo di vita medio ha moltissimi ordini di grandezza di differenza.
-\begin{boxenv}[]
-Grafico della relazione di Geiger-Nuttal.
-Si plottano $Q$-valore su $x$ e tempi di vita medi sulle $y$.
-\end{boxenv}
+\subsection{Relazione di Geiger-Nuttal}
 
-\noindent Ogni curva rappresenta il tempo di vita medio per tutta una erie di isotopi.
-Dalla relazione, si osserva che una piccola variazione nel $Q$-valore comporta un'enorme variazione nel tempo di vita medio del nucleo.
-La relazione empirica trovata \`e 
+Si confronta la vita media di decadimento per due isotopi del torio: il torio-232 e il torio-218.
+Entrambi decadono per emissione di particella $\alpha $, con
+\begin{table}[h!]
+	\centering
+	\begin{tabular}{l l l}
+		$\ce{^{232}_{90}Th}$ & $Q = 4.08$ MeV & $\tau  = 1.4 \times 10^{10}$ yr\\
+		$\ce{^{218}_{90}Th}$ & $Q = 9.85$ MeV & $\tau  = 1.0 \times 10^{-7}$ yr\\
+	\end{tabular}
+\end{table}
+
+\noindent Da questo si osserva che una relativamente piccola variazione nel $Q$-valore \`e legata ad un'enorme variazione del tempo di decadimento.
+\begin{center}
+	\begin{tikzpicture}[
+    x=2cm, y=0.20518cm,
+    font=\sffamily\footnotesize,
+    curva/.style={line width=1.2pt, line cap=round, line join=round},
+    asse/.style={line width=0.8pt},
+    richiamo/.style={line width=0.45pt},
+    etichetta/.style={anchor=base west, inner sep=0pt},
+  ]
+  % ---------------- Assi e tacche ----------------
+  \draw[line width=0.75pt,opacity=0.5] (4,0) -- (9.98,0);   % linea log10 = 0
+  \draw[asse] (4,20) -- (4,-15.86) -- (10,-15.86);
+  \foreach \v in {20,10,0,-10} \draw[asse] (4,\v) -- (4.155,\v);
+  \foreach \q in {5,...,9} \draw[asse] (\q,-15.86) -- (\q,-14.31);
+  \draw[asse] (10,-15.86) -- (10,-14.14);
+
+  % ---------------- Numeri sugli assi ----------------
+  \foreach \v/\t in {20/20, 10/10, 0/0, -10/{$-$\,10}} \node[anchor=east, inner sep=0pt] at (3.933,\v) {\t};
+  \foreach \q in {4,...,10} \node[inner sep=0pt] at (\q,-17.03) {\q};
+
+  % ---------------- Titoli degli assi ----------------
+  \node[rotate=90, inner sep=0pt] at (3.69,3.37) {log\textsubscript{10} (\textit{t}\textsubscript{1/2} in seconds)};
+  \node[inner sep=0pt] at (7.033,-18.84) {\textbf{\textit{Q}} (MeV)};
+
+  % ---------------- Curve (una per elemento, Z costante) ----------------
+  % Torio (Z = 90)
+  \draw[curva] plot[smooth, tension=0.5] coordinates {(4.067,17.68) (4.174,16.80) (4.281,15.97) (4.388,15.18) (4.495,14.42) (4.602,13.68) (4.709,12.97) (4.816,12.28) (4.923,11.60) (5.030,10.93) (5.137,10.28) (5.244,9.64) (5.352,9.02) (5.459,8.41) (5.566,7.83) (5.673,7.25) (5.780,6.69) (5.887,6.14) (5.994,5.59) (6.101,5.05) (6.208,4.52) (6.315,4.01) (6.422,3.53) (6.530,3.07) (6.637,2.63) (6.744,2.20) (6.851,1.78) (6.958,1.38) (7.065,0.99) (7.172,0.60) (7.279,0.23) (7.386,-0.14) (7.493,-0.50) (7.600,-0.86) (7.707,-1.21) (7.815,-1.56) (7.922,-1.90) (8.029,-2.24) (8.136,-2.57) (8.243,-2.90) (8.350,-3.23) (8.457,-3.55) (8.564,-3.87) (8.671,-4.19) (8.778,-4.49) (8.885,-4.79) (8.993,-5.08) (9.100,-5.35) (9.207,-5.61) (9.314,-5.86) (9.421,-6.08) (9.528,-6.29) (9.635,-6.48) (9.742,-6.64) (9.849,-6.81)};
+  % Uranio (Z = 92)
+  \draw[curva] plot[smooth, tension=0.5] coordinates {(4.271,17.25) (4.378,16.37) (4.486,15.61) (4.594,14.83) (4.702,14.06) (4.810,13.31) (4.918,12.62) (5.026,11.90) (5.133,11.18) (5.241,10.52) (5.349,9.90) (5.457,9.31) (5.565,8.66) (5.673,8.03) (5.781,7.45) (5.888,6.87) (5.996,6.30) (6.104,5.82) (6.212,5.29) (6.320,4.79) (6.428,4.30) (6.536,3.83) (6.643,3.36) (6.751,2.92) (6.859,2.51) (6.967,2.07) (7.075,1.66) (7.183,1.28) (7.291,0.89) (7.398,0.49) (7.506,0.11) (7.614,-0.22)};
+  % Plutonio (Z = 94)
+  \draw[curva] plot[smooth, tension=0.5] coordinates {(4.670,15.60) (4.775,14.71) (4.881,13.98) (4.987,13.26) (5.093,12.58) (5.199,11.89) (5.305,11.27) (5.410,10.64) (5.516,10.04) (5.622,9.42) (5.728,8.86) (5.834,8.28) (5.940,7.73) (6.046,7.19) (6.151,6.67) (6.257,6.09)};
+  % Curio (Z = 96)
+  \draw[curva] plot[smooth, tension=0.5] coordinates {(5.157,13.36) (5.265,12.66) (5.372,12.01) (5.479,11.37) (5.586,10.75) (5.694,10.10) (5.801,9.49) (5.908,8.91) (6.015,8.35) (6.123,7.79) (6.230,7.25) (6.337,6.70)};
+  % Californio (Z = 98)
+  \draw[curva] plot[smooth, tension=0.5] coordinates {(6.124,8.86) (6.230,8.19) (6.336,7.66) (6.442,7.12) (6.548,6.60) (6.653,6.08) (6.759,5.58) (6.865,5.13) (6.971,4.64) (7.077,4.18) (7.183,3.75) (7.288,3.34) (7.394,2.92) (7.500,2.55) (7.606,2.23) (7.712,1.95)};
+  % Fermio (Z = 100)
+  \draw[curva] plot[smooth, tension=0.5] coordinates {(7.091,5.40) (7.197,4.84) (7.304,4.33) (7.410,3.86) (7.517,3.40) (7.623,2.96) (7.729,2.53) (7.836,2.11) (7.942,1.71) (8.049,1.33) (8.155,0.97) (8.262,0.62) (8.368,0.30)};
+  % Nobelio (Z = 102)
+  \draw[curva] plot[smooth, tension=0.5] coordinates {(8.111,2.46) (8.221,2.01) (8.331,1.54) (8.442,1.07) (8.552,0.59) (8.662,0.09) (8.772,-0.26) (8.882,-0.73)};
+  % Radio (Z = 88)
+  \draw[curva] plot[smooth, tension=0.5] coordinates {(4.856,10.85) (4.963,10.20) (5.071,9.57) (5.178,8.95) (5.286,8.35) (5.393,7.77) (5.501,7.20) (5.608,6.64) (5.715,6.11) (5.823,5.58) (5.930,5.07) (6.038,4.57) (6.145,4.09) (6.253,3.62) (6.360,3.17) (6.467,2.72) (6.575,2.29) (6.682,1.87) (6.790,1.45) (6.897,1.05) (7.005,0.65) (7.112,0.25) (7.220,-0.13) (7.327,-0.52) (7.434,-0.89) (7.542,-1.27) (7.649,-1.64) (7.757,-2.00) (7.864,-2.36) (7.972,-2.71) (8.079,-3.06) (8.186,-3.41) (8.294,-3.75) (8.401,-4.08) (8.509,-4.40) (8.616,-4.72) (8.724,-5.03) (8.831,-5.32) (8.939,-5.59) (9.046,-5.85) (9.153,-6.08) (9.261,-6.30) (9.368,-6.50) (9.473,-6.62) (9.583,-6.74)};
+  % Radon (Z = 86)
+  \draw[curva] plot[smooth, tension=0.5] coordinates {(5.583,5.66) (5.689,5.15) (5.795,4.65) (5.901,4.16) (6.007,3.69) (6.113,3.22) (6.219,2.77) (6.325,2.32) (6.430,1.88) (6.536,1.45) (6.642,1.01) (6.748,0.58) (6.854,0.16) (6.960,-0.25) (7.066,-0.66) (7.172,-1.06) (7.278,-1.45) (7.384,-1.83) (7.490,-2.20) (7.595,-2.56) (7.701,-2.91) (7.807,-3.24) (7.913,-3.56) (8.019,-3.86) (8.125,-4.16) (8.231,-4.44) (8.337,-4.72) (8.443,-5.00) (8.549,-5.26) (8.654,-5.52) (8.760,-5.76) (8.866,-5.99) (8.972,-6.17) (9.078,-6.47) (9.193,-6.70)};
+  % Polonio (Z = 84)
+  \draw[curva] plot[smooth, tension=0.5] coordinates {(6.115,2.46) (6.221,2.02) (6.326,1.59) (6.432,1.16) (6.537,0.74) (6.643,0.33) (6.748,-0.08) (6.853,-0.48) (6.959,-0.87) (7.064,-1.25) (7.170,-1.63) (7.275,-1.99) (7.381,-2.35) (7.486,-2.70) (7.592,-3.03) (7.697,-3.36) (7.802,-3.68) (7.908,-3.99) (8.013,-4.29) (8.119,-4.57) (8.224,-4.85) (8.330,-5.11) (8.435,-5.36) (8.541,-5.60) (8.646,-5.83) (8.751,-6.05) (8.857,-6.25) (8.967,-6.53)};
+
+  % ---------------- Punti sperimentali ----------------
+  \foreach \q/\l in {4.067/17.68, 4.271/17.25, 4.590/14.91, 4.670/15.60, 4.856/10.85, 4.874/12.84, 4.980/13.36, 5.157/13.36, 5.157/10.94, 5.282/11.37, 5.441/9.47, 5.530/11.11, 5.548/7.91, 5.583/5.66, 5.636/9.38, 5.796/7.39, 5.902/5.23, 5.911/7.82, 5.956/5.75, 5.956/8.69, 6.018/6.18, 6.115/2.46, 6.124/8.86, 6.204/7.31, 6.257/6.09, 6.337/6.70, 6.337/7.65, 6.373/1.34, 6.390/2.98, 6.816/2.64, 6.851/5.23, 6.931/-0.73, 7.091/5.40, 7.233/3.50, 7.286/-1.51, 7.517/2.46, 7.534/3.33, 7.614/-0.22, 7.712/1.95, 7.854/-3.85, 7.960/1.69, 8.200/-4.37, 8.226/1.95, 8.368/0.30, 8.590/0.39, 8.967/-6.53, 9.193/-6.70, 9.583/-6.74, 9.849/-6.81}
+    \fill (\q,\l) circle[radius=1.75pt];
+
+  % ---------------- Linee di richiamo ----------------
+  \draw[richiamo] (6.537,9.38) -- (6.350,6.83);
+  \draw[richiamo] (6.608,7.65) -- (6.297,6.14);
+  \draw[richiamo] (8.523,2.55) -- (8.399,0.65);
+  \draw[richiamo] (7.632,-0.30) -- (8.155,-1.25);
+
+  % ---------------- Etichette dei nuclidi ----------------
+  \node[etichetta] at (4.053,18.33) {\textsuperscript{232}Th};
+  \node[etichetta] at (4.346,16.60) {\textsuperscript{238}U};
+  \node[etichetta] at (4.727,15.30) {\textsuperscript{244}Pu};
+  \node[etichetta] at (5.215,13.49) {\textsuperscript{248}Cm};
+  \node[etichetta] at (4.568,9.16) {\textsuperscript{226}Ra};
+  \node[etichetta] at (6.084,9.42) {\textsuperscript{250}Cf};
+  \node[etichetta] at (6.563,8.90) {\textsuperscript{240}Cm};
+  \node[etichetta] at (6.661,7.18) {\textsuperscript{234}Pu};
+  \node[etichetta] at (5.233,4.15) {\textsuperscript{222}Rn};
+  \node[etichetta] at (5.765,1.04) {\textsuperscript{218}Po};
+  \node[etichetta] at (7.149,5.36) {\textsuperscript{252}Fm};
+  \node[etichetta] at (8.000,2.85) {\textsuperscript{254}No};
+  \node[etichetta] at (8.532,3.03) {\textsuperscript{246}Fm};
+  \node[etichetta] at (8.612,0.52) {\textsuperscript{252}No};
+  \node[etichetta] at (7.574,0.26) {\textsuperscript{240}Cf};
+  \node[etichetta] at (8.231,-2.07) {\textsuperscript{226}U};
+  \node[etichetta] at (9.783,-6.05) {\textsuperscript{218}Th};
+  \node[etichetta] at (8.674,-8.47) {\textsuperscript{212}Po};
+  \node[etichetta] at (9.100,-8.56) {\textsuperscript{214}Rn};
+  \node[etichetta] at (9.534,-8.82) {\textsuperscript{216}Ra};
+\end{tikzpicture}
+\captionof{figure}{Andamento del tempo di dimezzamento per decadimento $\alpha$ ed energia liberata ($Q$-valore). Sono riportati solo nuclei con \textit{Z} e \textit{N} entrambi pari; le linee continue uniscono i punti sperimentali di ciascun elemento. Ogni curva rappresenta il tempo di vita medio per isotopi dello stesso elemento.}
+\end{center}
+Dalle osservazioni sperimentali si ricava la seguente legge empirica 
 \[
 \log_{10} T_{1 / 2} = \frac{A}{\sqrt{Q} } + B
 \] 
-con $A,B$ costanti e vale per una catena di isotopi, quindi per elementi a $Z$ fissato.
-Questa \`e nota come \textit{relazione di Geiger-Nuttal} ed \`e costruita empiricamente.
+nota come \textit{relazione di Geiger-Nuttal}, che vale per una catena di isotopi.
+Nell'espressione riportata, $A$ e $B$ sono costanti. 
 
+\subsection{Soglia di instabilit\`a per decadimento $\alpha $}
 
-Si stima la sogli aid instabilit\`a per decadimento $\alpha $ tramite il modello a goccia del nucleo, cio\`e per quali valori di $Z$ e $A$ il $Q$-valore per il decadimento $\alpha $ \`e rende la reazione possibile.
-Si considera $X \to  Y + \alpha $, con 
+Usando il modello a goccia e la formula semi-empirica di massa, si stima, dati $Z$ e $A$, per quali valori di $Q$ \`e possibile il decadimento $\alpha $.
+A questo proposito, si considera $X \to  Y + \alpha $; le masse di ciascun nucleo si possono scrivere come 
 \[
 \begin{split}
-	&Q = M_X - M_Y - M_\alpha \\
 	& M_X = Zm_p + N m_n - B(A,Z)\\
 	& M_Y = (Z-2)m_p + (N-2) m_n - B(A-4,Z-2)\\
 	& M_\alpha  = 2m_p + 2m_n - B_\alpha 
@@ -5651,64 +5745,195 @@ Si considera $X \to  Y + \alpha $, con
 con $B_\alpha  = 28.3$ MeV.
 In questo modo
 \[
-Q = B_\alpha  + B(Z-2,A-4) - B(Z,A)
+Q =M_X - M_Y - M_\alpha = B_\alpha  + B(Z-2,A-4) - B(Z,A)
 \] 
-Usando il modello a goccia, tramite la formula semi-empirica di massa, si espandono le energie di legame tramite i termini di volume, superficie, eccetera.
-Sostituendo e raggruppando i termini, il coefficiente del termine di superficie, per esempio, \`e
+Nella formula di Weizs\"acker di ogni binding energy riportata, dopo aver raggruppato i vari termini per ciascun coefficiente (di volume, di superficie, eccetera), si possono ottenere espressioni semplificate tramite opportune approssimazioni.
+Per esempio, nel caso del termine di superficie, si ha:
 \[
-	\begin{split}
-		a_s \left[ A^{2 /3 } - (A-4)^{2/3} \right] &= a_S A^{2 / 3} \left[ 1 - \left(1 - \frac{4}{A}\right) ^{2 / 3} \right] \\
-							   &\simeq \frac{8}{3} a_S a ^{- 1/3}
-	\end{split}
+		a_s \left[ A^{2 /3 } - (A-4)^{2/3} \right] = a_S A^{2 / 3} \left[ 1 - \left(1 - \frac{4}{A}\right) ^{2 / 3} \right] \simeq \frac{8}{3} a_S a ^{- 1/3}
 \] 
 dove si \`e usato lo sviluppo troncato al primo ordine
 \[
 	(1+x)^n = 1+ nx + \frac{n (n-1)}{2!}x^2 + \ldots
 \] 
 che converge per $\lvert x \rvert <1$, che \`e assicurato nel caso trattato perch\'e si avrebbe $x = - 4 / A$.
-Il termine coulombiano \`e 
+Nel caso del termine coulombiano, invece, eliminando anche i termini misti, si pu\`o scrivere che
 \[
 a_c \left[ Z^2 A^{- 1 / 3} - (Z-2)^2 (A-4)^{ -1  /3} \right] \simeq 4 a_C \frac{Z}{A^{1 / 3}} \left[ 1 - \frac{Z}{3A} \right] 
 \] 
-dove si sono eliminati anche i termini misti.
-Ragionamenti analoghi si possono fare anche per gli altri termini.
-Si ottiene
+Per ragionamenti analoghi, si possono semplificare anche gli altri termini e ottenere che
 \begin{equation}
 	\begin{split}
 		Q \simeq{ } & B_\alpha  - 4 a_V + \frac{8}{3} a_S A^{- 1 / 3} + 4 a_C Z A^{-1 / 3} \left(1 - \frac{Z}{3A}\right) \\
 			    & { } + 4 a_\text{sym} \left(1 - 2 \frac{Z}{A}\right) ^2 \pm 3 a_p A^{- 3 / 4}
 	\end{split}
 \end{equation}
-\begin{boxenv}[]
-Grafico qualitativo del luogo dei punti $(Z,A)$ per $Q=0$ secondo la formula sopra in modo da delimitare la regione dei nuclei per cui \`e energeticamente possibile e quelli per cui non lo \`e.
+\begin{center}
+	\begin{tikzpicture}
+  % ---------- Colori (scala sequenziale: piu' scuro = Q piu' grande) ----------
+  \definecolor{qneg}{HTML}{EFEFEF}  % Q < 0
+  \definecolor{qa}{HTML}{CCE3FD}    % 0 < Q < 2 MeV
+  \definecolor{qb}{HTML}{9DC8F7}    % 2 < Q < 4 MeV
+  \definecolor{qc}{HTML}{6AABF1}    % 4 < Q < 6 MeV
+  \definecolor{qd}{HTML}{338CED}    % 6 < Q < 8 MeV
+  \definecolor{qe}{HTML}{1B64BE}    % Q > 8 MeV
+  \definecolor{linea}{HTML}{0E3D7E} % linee di livello
+  \begin{groupplot}[
+      group style={group size=1 by 2, vertical sep=0.9cm, x descriptions at=edge bottom},
+      width=12.5cm, xmin=100, xmax=300, axis on top,
+      tick align=outside, tick style={black}, every axis label/.append style={font=\small},
+      ticklabel style={font=\small}, xtick={100,140,...,300},
+    ]
+  % ======================= (a) Piano (A, Z) =======================
+  \nextgroupplot[height=8.2cm, ymin=40, ymax=120, ylabel={$Z$}, clip=false,
+      title={\small (a) Linee di livello di $Q_\alpha(Z,A)$ e valle di stabilit\`a}]
+  \begin{scope}\clip (axis cs:100,40) rectangle (axis cs:300,120);
+  \fill[qneg] (axis cs:100,0) -- (axis cs:100.0,46.68) -- (axis cs:102.5,47.36) -- (axis cs:105.0,48.06) -- (axis cs:107.5,48.76) -- (axis cs:110.0,49.47) -- (axis cs:112.5,50.19) -- (axis cs:115.0,50.90) -- (axis cs:117.5,51.62) -- (axis cs:120.0,52.34) -- (axis cs:122.5,53.06) -- (axis cs:125.0,53.78) -- (axis cs:127.5,54.49) -- (axis cs:130.0,55.21) -- (axis cs:132.5,55.92) -- (axis cs:135.0,56.64) -- (axis cs:137.5,57.35) -- (axis cs:140.0,58.06) -- (axis cs:142.5,58.76) -- (axis cs:145.0,59.47) -- (axis cs:147.5,60.17) -- (axis cs:150.0,60.87) -- (axis cs:152.5,61.57) -- (axis cs:155.0,62.27) -- (axis cs:157.5,62.96) -- (axis cs:160.0,63.65) -- (axis cs:162.5,64.34) -- (axis cs:165.0,65.03) -- (axis cs:167.5,65.71) -- (axis cs:170.0,66.39) -- (axis cs:172.5,67.07) -- (axis cs:175.0,67.74) -- (axis cs:177.5,68.42) -- (axis cs:180.0,69.09) -- (axis cs:182.5,69.76) -- (axis cs:185.0,70.42) -- (axis cs:187.5,71.09) -- (axis cs:190.0,71.75) -- (axis cs:192.5,72.41) -- (axis cs:195.0,73.06) -- (axis cs:197.5,73.72) -- (axis cs:200.0,74.37) -- (axis cs:202.5,75.02) -- (axis cs:205.0,75.66) -- (axis cs:207.5,76.31) -- (axis cs:210.0,76.95) -- (axis cs:212.5,77.59) -- (axis cs:215.0,78.22) -- (axis cs:217.5,78.86) -- (axis cs:220.0,79.49) -- (axis cs:222.5,80.12) -- (axis cs:225.0,80.75) -- (axis cs:227.5,81.38) -- (axis cs:230.0,82.00) -- (axis cs:232.5,82.62) -- (axis cs:235.0,83.24) -- (axis cs:237.5,83.86) -- (axis cs:240.0,84.47) -- (axis cs:242.5,85.09) -- (axis cs:245.0,85.70) -- (axis cs:247.5,86.31) -- (axis cs:250.0,86.91) -- (axis cs:252.5,87.52) -- (axis cs:255.0,88.12) -- (axis cs:257.5,88.72) -- (axis cs:260.0,89.32) -- (axis cs:262.5,89.92) -- (axis cs:265.0,90.51) -- (axis cs:267.5,91.11) -- (axis cs:270.0,91.70) -- (axis cs:272.5,92.29) -- (axis cs:275.0,92.87) -- (axis cs:277.5,93.46) -- (axis cs:280.0,94.04) -- (axis cs:282.5,94.63) -- (axis cs:285.0,95.21) -- (axis cs:287.5,95.78) -- (axis cs:290.0,96.36) -- (axis cs:292.5,96.94) -- (axis cs:295.0,97.51) -- (axis cs:297.5,98.08) -- (axis cs:300.0,98.65) -- (axis cs:300,0) -- cycle;
+  \fill[qa] (axis cs:100.0,46.68) -- (axis cs:102.5,47.36) -- (axis cs:105.0,48.06) -- (axis cs:107.5,48.76) -- (axis cs:110.0,49.47) -- (axis cs:112.5,50.19) -- (axis cs:115.0,50.90) -- (axis cs:117.5,51.62) -- (axis cs:120.0,52.34) -- (axis cs:122.5,53.06) -- (axis cs:125.0,53.78) -- (axis cs:127.5,54.49) -- (axis cs:130.0,55.21) -- (axis cs:132.5,55.92) -- (axis cs:135.0,56.64) -- (axis cs:137.5,57.35) -- (axis cs:140.0,58.06) -- (axis cs:142.5,58.76) -- (axis cs:145.0,59.47) -- (axis cs:147.5,60.17) -- (axis cs:150.0,60.87) -- (axis cs:152.5,61.57) -- (axis cs:155.0,62.27) -- (axis cs:157.5,62.96) -- (axis cs:160.0,63.65) -- (axis cs:162.5,64.34) -- (axis cs:165.0,65.03) -- (axis cs:167.5,65.71) -- (axis cs:170.0,66.39) -- (axis cs:172.5,67.07) -- (axis cs:175.0,67.74) -- (axis cs:177.5,68.42) -- (axis cs:180.0,69.09) -- (axis cs:182.5,69.76) -- (axis cs:185.0,70.42) -- (axis cs:187.5,71.09) -- (axis cs:190.0,71.75) -- (axis cs:192.5,72.41) -- (axis cs:195.0,73.06) -- (axis cs:197.5,73.72) -- (axis cs:200.0,74.37) -- (axis cs:202.5,75.02) -- (axis cs:205.0,75.66) -- (axis cs:207.5,76.31) -- (axis cs:210.0,76.95) -- (axis cs:212.5,77.59) -- (axis cs:215.0,78.22) -- (axis cs:217.5,78.86) -- (axis cs:220.0,79.49) -- (axis cs:222.5,80.12) -- (axis cs:225.0,80.75) -- (axis cs:227.5,81.38) -- (axis cs:230.0,82.00) -- (axis cs:232.5,82.62) -- (axis cs:235.0,83.24) -- (axis cs:237.5,83.86) -- (axis cs:240.0,84.47) -- (axis cs:242.5,85.09) -- (axis cs:245.0,85.70) -- (axis cs:247.5,86.31) -- (axis cs:250.0,86.91) -- (axis cs:252.5,87.52) -- (axis cs:255.0,88.12) -- (axis cs:257.5,88.72) -- (axis cs:260.0,89.32) -- (axis cs:262.5,89.92) -- (axis cs:265.0,90.51) -- (axis cs:267.5,91.11) -- (axis cs:270.0,91.70) -- (axis cs:272.5,92.29) -- (axis cs:275.0,92.87) -- (axis cs:277.5,93.46) -- (axis cs:280.0,94.04) -- (axis cs:282.5,94.63) -- (axis cs:285.0,95.21) -- (axis cs:287.5,95.78) -- (axis cs:290.0,96.36) -- (axis cs:292.5,96.94) -- (axis cs:295.0,97.51) -- (axis cs:297.5,98.08) -- (axis cs:300.0,98.65) -- (axis cs:300.0,101.34) -- (axis cs:297.5,100.76) -- (axis cs:295.0,100.19) -- (axis cs:292.5,99.61) -- (axis cs:290.0,99.02) -- (axis cs:287.5,98.44) -- (axis cs:285.0,97.85) -- (axis cs:282.5,97.27) -- (axis cs:280.0,96.68) -- (axis cs:277.5,96.09) -- (axis cs:275.0,95.49) -- (axis cs:272.5,94.90) -- (axis cs:270.0,94.30) -- (axis cs:267.5,93.71) -- (axis cs:265.0,93.11) -- (axis cs:262.5,92.50) -- (axis cs:260.0,91.90) -- (axis cs:257.5,91.30) -- (axis cs:255.0,90.69) -- (axis cs:252.5,90.08) -- (axis cs:250.0,89.47) -- (axis cs:247.5,88.85) -- (axis cs:245.0,88.24) -- (axis cs:242.5,87.62) -- (axis cs:240.0,87.00) -- (axis cs:237.5,86.38) -- (axis cs:235.0,85.76) -- (axis cs:232.5,85.13) -- (axis cs:230.0,84.50) -- (axis cs:227.5,83.88) -- (axis cs:225.0,83.24) -- (axis cs:222.5,82.61) -- (axis cs:220.0,81.97) -- (axis cs:217.5,81.34) -- (axis cs:215.0,80.70) -- (axis cs:212.5,80.06) -- (axis cs:210.0,79.41) -- (axis cs:207.5,78.76) -- (axis cs:205.0,78.12) -- (axis cs:202.5,77.47) -- (axis cs:200.0,76.81) -- (axis cs:197.5,76.16) -- (axis cs:195.0,75.50) -- (axis cs:192.5,74.84) -- (axis cs:190.0,74.18) -- (axis cs:187.5,73.52) -- (axis cs:185.0,72.85) -- (axis cs:182.5,72.18) -- (axis cs:180.0,71.51) -- (axis cs:177.5,70.84) -- (axis cs:175.0,70.17) -- (axis cs:172.5,69.49) -- (axis cs:170.0,68.81) -- (axis cs:167.5,68.13) -- (axis cs:165.0,67.45) -- (axis cs:162.5,66.77) -- (axis cs:160.0,66.08) -- (axis cs:157.5,65.40) -- (axis cs:155.0,64.71) -- (axis cs:152.5,64.02) -- (axis cs:150.0,63.33) -- (axis cs:147.5,62.64) -- (axis cs:145.0,61.95) -- (axis cs:142.5,61.25) -- (axis cs:140.0,60.56) -- (axis cs:137.5,59.87) -- (axis cs:135.0,59.17) -- (axis cs:132.5,58.48) -- (axis cs:130.0,57.79) -- (axis cs:127.5,57.11) -- (axis cs:125.0,56.42) -- (axis cs:122.5,55.74) -- (axis cs:120.0,55.07) -- (axis cs:117.5,54.41) -- (axis cs:115.0,53.76) -- (axis cs:112.5,53.12) -- (axis cs:110.0,52.51) -- (axis cs:107.5,51.92) -- (axis cs:105.0,51.37) -- (axis cs:102.5,50.88) -- (axis cs:100.0,200.00) -- cycle;
+  \fill[qb] (axis cs:100.0,200.00) -- (axis cs:102.5,50.88) -- (axis cs:105.0,51.37) -- (axis cs:107.5,51.92) -- (axis cs:110.0,52.51) -- (axis cs:112.5,53.12) -- (axis cs:115.0,53.76) -- (axis cs:117.5,54.41) -- (axis cs:120.0,55.07) -- (axis cs:122.5,55.74) -- (axis cs:125.0,56.42) -- (axis cs:127.5,57.11) -- (axis cs:130.0,57.79) -- (axis cs:132.5,58.48) -- (axis cs:135.0,59.17) -- (axis cs:137.5,59.87) -- (axis cs:140.0,60.56) -- (axis cs:142.5,61.25) -- (axis cs:145.0,61.95) -- (axis cs:147.5,62.64) -- (axis cs:150.0,63.33) -- (axis cs:152.5,64.02) -- (axis cs:155.0,64.71) -- (axis cs:157.5,65.40) -- (axis cs:160.0,66.08) -- (axis cs:162.5,66.77) -- (axis cs:165.0,67.45) -- (axis cs:167.5,68.13) -- (axis cs:170.0,68.81) -- (axis cs:172.5,69.49) -- (axis cs:175.0,70.17) -- (axis cs:177.5,70.84) -- (axis cs:180.0,71.51) -- (axis cs:182.5,72.18) -- (axis cs:185.0,72.85) -- (axis cs:187.5,73.52) -- (axis cs:190.0,74.18) -- (axis cs:192.5,74.84) -- (axis cs:195.0,75.50) -- (axis cs:197.5,76.16) -- (axis cs:200.0,76.81) -- (axis cs:202.5,77.47) -- (axis cs:205.0,78.12) -- (axis cs:207.5,78.76) -- (axis cs:210.0,79.41) -- (axis cs:212.5,80.06) -- (axis cs:215.0,80.70) -- (axis cs:217.5,81.34) -- (axis cs:220.0,81.97) -- (axis cs:222.5,82.61) -- (axis cs:225.0,83.24) -- (axis cs:227.5,83.88) -- (axis cs:230.0,84.50) -- (axis cs:232.5,85.13) -- (axis cs:235.0,85.76) -- (axis cs:237.5,86.38) -- (axis cs:240.0,87.00) -- (axis cs:242.5,87.62) -- (axis cs:245.0,88.24) -- (axis cs:247.5,88.85) -- (axis cs:250.0,89.47) -- (axis cs:252.5,90.08) -- (axis cs:255.0,90.69) -- (axis cs:257.5,91.30) -- (axis cs:260.0,91.90) -- (axis cs:262.5,92.50) -- (axis cs:265.0,93.11) -- (axis cs:267.5,93.71) -- (axis cs:270.0,94.30) -- (axis cs:272.5,94.90) -- (axis cs:275.0,95.49) -- (axis cs:277.5,96.09) -- (axis cs:280.0,96.68) -- (axis cs:282.5,97.27) -- (axis cs:285.0,97.85) -- (axis cs:287.5,98.44) -- (axis cs:290.0,99.02) -- (axis cs:292.5,99.61) -- (axis cs:295.0,100.19) -- (axis cs:297.5,100.76) -- (axis cs:300.0,101.34) -- (axis cs:300.0,104.12) -- (axis cs:297.5,103.54) -- (axis cs:295.0,102.96) -- (axis cs:292.5,102.37) -- (axis cs:290.0,101.78) -- (axis cs:287.5,101.19) -- (axis cs:285.0,100.60) -- (axis cs:282.5,100.01) -- (axis cs:280.0,99.41) -- (axis cs:277.5,98.82) -- (axis cs:275.0,98.22) -- (axis cs:272.5,97.62) -- (axis cs:270.0,97.02) -- (axis cs:267.5,96.41) -- (axis cs:265.0,95.81) -- (axis cs:262.5,95.20) -- (axis cs:260.0,94.59) -- (axis cs:257.5,93.98) -- (axis cs:255.0,93.37) -- (axis cs:252.5,92.75) -- (axis cs:250.0,92.14) -- (axis cs:247.5,91.52) -- (axis cs:245.0,90.90) -- (axis cs:242.5,90.28) -- (axis cs:240.0,89.65) -- (axis cs:237.5,89.03) -- (axis cs:235.0,88.40) -- (axis cs:232.5,87.77) -- (axis cs:230.0,87.14) -- (axis cs:227.5,86.51) -- (axis cs:225.0,85.87) -- (axis cs:222.5,85.23) -- (axis cs:220.0,84.60) -- (axis cs:217.5,83.96) -- (axis cs:215.0,83.31) -- (axis cs:212.5,82.67) -- (axis cs:210.0,82.02) -- (axis cs:207.5,81.38) -- (axis cs:205.0,80.73) -- (axis cs:202.5,80.07) -- (axis cs:200.0,79.42) -- (axis cs:197.5,78.77) -- (axis cs:195.0,78.11) -- (axis cs:192.5,77.45) -- (axis cs:190.0,76.79) -- (axis cs:187.5,76.13) -- (axis cs:185.0,75.47) -- (axis cs:182.5,74.80) -- (axis cs:180.0,74.14) -- (axis cs:177.5,73.47) -- (axis cs:175.0,72.80) -- (axis cs:172.5,72.13) -- (axis cs:170.0,71.46) -- (axis cs:167.5,70.79) -- (axis cs:165.0,70.12) -- (axis cs:162.5,69.45) -- (axis cs:160.0,68.78) -- (axis cs:157.5,68.11) -- (axis cs:155.0,67.44) -- (axis cs:152.5,66.77) -- (axis cs:150.0,66.10) -- (axis cs:147.5,65.43) -- (axis cs:145.0,64.77) -- (axis cs:142.5,64.11) -- (axis cs:140.0,63.45) -- (axis cs:137.5,62.80) -- (axis cs:135.0,62.16) -- (axis cs:132.5,61.53) -- (axis cs:130.0,60.91) -- (axis cs:127.5,60.31) -- (axis cs:125.0,59.72) -- (axis cs:122.5,59.17) -- (axis cs:120.0,58.65) -- (axis cs:117.5,58.18) -- (axis cs:115.0,200.00) -- (axis cs:112.5,200.00) -- (axis cs:110.0,200.00) -- (axis cs:107.5,200.00) -- (axis cs:105.0,200.00) -- (axis cs:102.5,200.00) -- (axis cs:100.0,200.00) -- cycle;
+  \fill[qc] (axis cs:100.0,200.00) -- (axis cs:102.5,200.00) -- (axis cs:105.0,200.00) -- (axis cs:107.5,200.00) -- (axis cs:110.0,200.00) -- (axis cs:112.5,200.00) -- (axis cs:115.0,200.00) -- (axis cs:117.5,58.18) -- (axis cs:120.0,58.65) -- (axis cs:122.5,59.17) -- (axis cs:125.0,59.72) -- (axis cs:127.5,60.31) -- (axis cs:130.0,60.91) -- (axis cs:132.5,61.53) -- (axis cs:135.0,62.16) -- (axis cs:137.5,62.80) -- (axis cs:140.0,63.45) -- (axis cs:142.5,64.11) -- (axis cs:145.0,64.77) -- (axis cs:147.5,65.43) -- (axis cs:150.0,66.10) -- (axis cs:152.5,66.77) -- (axis cs:155.0,67.44) -- (axis cs:157.5,68.11) -- (axis cs:160.0,68.78) -- (axis cs:162.5,69.45) -- (axis cs:165.0,70.12) -- (axis cs:167.5,70.79) -- (axis cs:170.0,71.46) -- (axis cs:172.5,72.13) -- (axis cs:175.0,72.80) -- (axis cs:177.5,73.47) -- (axis cs:180.0,74.14) -- (axis cs:182.5,74.80) -- (axis cs:185.0,75.47) -- (axis cs:187.5,76.13) -- (axis cs:190.0,76.79) -- (axis cs:192.5,77.45) -- (axis cs:195.0,78.11) -- (axis cs:197.5,78.77) -- (axis cs:200.0,79.42) -- (axis cs:202.5,80.07) -- (axis cs:205.0,80.73) -- (axis cs:207.5,81.38) -- (axis cs:210.0,82.02) -- (axis cs:212.5,82.67) -- (axis cs:215.0,83.31) -- (axis cs:217.5,83.96) -- (axis cs:220.0,84.60) -- (axis cs:222.5,85.23) -- (axis cs:225.0,85.87) -- (axis cs:227.5,86.51) -- (axis cs:230.0,87.14) -- (axis cs:232.5,87.77) -- (axis cs:235.0,88.40) -- (axis cs:237.5,89.03) -- (axis cs:240.0,89.65) -- (axis cs:242.5,90.28) -- (axis cs:245.0,90.90) -- (axis cs:247.5,91.52) -- (axis cs:250.0,92.14) -- (axis cs:252.5,92.75) -- (axis cs:255.0,93.37) -- (axis cs:257.5,93.98) -- (axis cs:260.0,94.59) -- (axis cs:262.5,95.20) -- (axis cs:265.0,95.81) -- (axis cs:267.5,96.41) -- (axis cs:270.0,97.02) -- (axis cs:272.5,97.62) -- (axis cs:275.0,98.22) -- (axis cs:277.5,98.82) -- (axis cs:280.0,99.41) -- (axis cs:282.5,100.01) -- (axis cs:285.0,100.60) -- (axis cs:287.5,101.19) -- (axis cs:290.0,101.78) -- (axis cs:292.5,102.37) -- (axis cs:295.0,102.96) -- (axis cs:297.5,103.54) -- (axis cs:300.0,104.12) -- (axis cs:300.0,107.01) -- (axis cs:297.5,106.42) -- (axis cs:295.0,105.83) -- (axis cs:292.5,105.24) -- (axis cs:290.0,104.65) -- (axis cs:287.5,104.05) -- (axis cs:285.0,103.46) -- (axis cs:282.5,102.86) -- (axis cs:280.0,102.26) -- (axis cs:277.5,101.66) -- (axis cs:275.0,101.06) -- (axis cs:272.5,100.45) -- (axis cs:270.0,99.85) -- (axis cs:267.5,99.24) -- (axis cs:265.0,98.63) -- (axis cs:262.5,98.02) -- (axis cs:260.0,97.41) -- (axis cs:257.5,96.79) -- (axis cs:255.0,96.18) -- (axis cs:252.5,95.56) -- (axis cs:250.0,94.94) -- (axis cs:247.5,94.32) -- (axis cs:245.0,93.70) -- (axis cs:242.5,93.07) -- (axis cs:240.0,92.45) -- (axis cs:237.5,91.82) -- (axis cs:235.0,91.19) -- (axis cs:232.5,90.56) -- (axis cs:230.0,89.93) -- (axis cs:227.5,89.29) -- (axis cs:225.0,88.66) -- (axis cs:222.5,88.02) -- (axis cs:220.0,87.38) -- (axis cs:217.5,86.74) -- (axis cs:215.0,86.10) -- (axis cs:212.5,85.46) -- (axis cs:210.0,84.82) -- (axis cs:207.5,84.17) -- (axis cs:205.0,83.52) -- (axis cs:202.5,82.88) -- (axis cs:200.0,82.23) -- (axis cs:197.5,81.58) -- (axis cs:195.0,80.93) -- (axis cs:192.5,80.28) -- (axis cs:190.0,79.62) -- (axis cs:187.5,78.97) -- (axis cs:185.0,78.32) -- (axis cs:182.5,77.67) -- (axis cs:180.0,77.01) -- (axis cs:177.5,76.36) -- (axis cs:175.0,75.71) -- (axis cs:172.5,75.06) -- (axis cs:170.0,74.41) -- (axis cs:167.5,73.76) -- (axis cs:165.0,73.12) -- (axis cs:162.5,72.48) -- (axis cs:160.0,71.84) -- (axis cs:157.5,71.20) -- (axis cs:155.0,70.57) -- (axis cs:152.5,69.95) -- (axis cs:150.0,69.34) -- (axis cs:147.5,68.73) -- (axis cs:145.0,68.14) -- (axis cs:142.5,67.57) -- (axis cs:140.0,67.02) -- (axis cs:137.5,66.49) -- (axis cs:135.0,65.99) -- (axis cs:132.5,65.55) -- (axis cs:130.0,200.00) -- (axis cs:127.5,200.00) -- (axis cs:125.0,200.00) -- (axis cs:122.5,200.00) -- (axis cs:120.0,200.00) -- (axis cs:117.5,200.00) -- (axis cs:115.0,200.00) -- (axis cs:112.5,200.00) -- (axis cs:110.0,200.00) -- (axis cs:107.5,200.00) -- (axis cs:105.0,200.00) -- (axis cs:102.5,200.00) -- (axis cs:100.0,200.00) -- cycle;
+  \fill[qd] (axis cs:100.0,200.00) -- (axis cs:102.5,200.00) -- (axis cs:105.0,200.00) -- (axis cs:107.5,200.00) -- (axis cs:110.0,200.00) -- (axis cs:112.5,200.00) -- (axis cs:115.0,200.00) -- (axis cs:117.5,200.00) -- (axis cs:120.0,200.00) -- (axis cs:122.5,200.00) -- (axis cs:125.0,200.00) -- (axis cs:127.5,200.00) -- (axis cs:130.0,200.00) -- (axis cs:132.5,65.55) -- (axis cs:135.0,65.99) -- (axis cs:137.5,66.49) -- (axis cs:140.0,67.02) -- (axis cs:142.5,67.57) -- (axis cs:145.0,68.14) -- (axis cs:147.5,68.73) -- (axis cs:150.0,69.34) -- (axis cs:152.5,69.95) -- (axis cs:155.0,70.57) -- (axis cs:157.5,71.20) -- (axis cs:160.0,71.84) -- (axis cs:162.5,72.48) -- (axis cs:165.0,73.12) -- (axis cs:167.5,73.76) -- (axis cs:170.0,74.41) -- (axis cs:172.5,75.06) -- (axis cs:175.0,75.71) -- (axis cs:177.5,76.36) -- (axis cs:180.0,77.01) -- (axis cs:182.5,77.67) -- (axis cs:185.0,78.32) -- (axis cs:187.5,78.97) -- (axis cs:190.0,79.62) -- (axis cs:192.5,80.28) -- (axis cs:195.0,80.93) -- (axis cs:197.5,81.58) -- (axis cs:200.0,82.23) -- (axis cs:202.5,82.88) -- (axis cs:205.0,83.52) -- (axis cs:207.5,84.17) -- (axis cs:210.0,84.82) -- (axis cs:212.5,85.46) -- (axis cs:215.0,86.10) -- (axis cs:217.5,86.74) -- (axis cs:220.0,87.38) -- (axis cs:222.5,88.02) -- (axis cs:225.0,88.66) -- (axis cs:227.5,89.29) -- (axis cs:230.0,89.93) -- (axis cs:232.5,90.56) -- (axis cs:235.0,91.19) -- (axis cs:237.5,91.82) -- (axis cs:240.0,92.45) -- (axis cs:242.5,93.07) -- (axis cs:245.0,93.70) -- (axis cs:247.5,94.32) -- (axis cs:250.0,94.94) -- (axis cs:252.5,95.56) -- (axis cs:255.0,96.18) -- (axis cs:257.5,96.79) -- (axis cs:260.0,97.41) -- (axis cs:262.5,98.02) -- (axis cs:265.0,98.63) -- (axis cs:267.5,99.24) -- (axis cs:270.0,99.85) -- (axis cs:272.5,100.45) -- (axis cs:275.0,101.06) -- (axis cs:277.5,101.66) -- (axis cs:280.0,102.26) -- (axis cs:282.5,102.86) -- (axis cs:285.0,103.46) -- (axis cs:287.5,104.05) -- (axis cs:290.0,104.65) -- (axis cs:292.5,105.24) -- (axis cs:295.0,105.83) -- (axis cs:297.5,106.42) -- (axis cs:300.0,107.01) -- (axis cs:300.0,110.02) -- (axis cs:297.5,109.42) -- (axis cs:295.0,108.83) -- (axis cs:292.5,108.24) -- (axis cs:290.0,107.64) -- (axis cs:287.5,107.04) -- (axis cs:285.0,106.44) -- (axis cs:282.5,105.84) -- (axis cs:280.0,105.24) -- (axis cs:277.5,104.63) -- (axis cs:275.0,104.03) -- (axis cs:272.5,103.42) -- (axis cs:270.0,102.81) -- (axis cs:267.5,102.20) -- (axis cs:265.0,101.59) -- (axis cs:262.5,100.98) -- (axis cs:260.0,100.37) -- (axis cs:257.5,99.75) -- (axis cs:255.0,99.13) -- (axis cs:252.5,98.52) -- (axis cs:250.0,97.90) -- (axis cs:247.5,97.28) -- (axis cs:245.0,96.65) -- (axis cs:242.5,96.03) -- (axis cs:240.0,95.41) -- (axis cs:237.5,94.78) -- (axis cs:235.0,94.15) -- (axis cs:232.5,93.52) -- (axis cs:230.0,92.90) -- (axis cs:227.5,92.26) -- (axis cs:225.0,91.63) -- (axis cs:222.5,91.00) -- (axis cs:220.0,90.37) -- (axis cs:217.5,89.73) -- (axis cs:215.0,89.10) -- (axis cs:212.5,88.46) -- (axis cs:210.0,87.83) -- (axis cs:207.5,87.19) -- (axis cs:205.0,86.56) -- (axis cs:202.5,85.92) -- (axis cs:200.0,85.29) -- (axis cs:197.5,84.65) -- (axis cs:195.0,84.02) -- (axis cs:192.5,83.38) -- (axis cs:190.0,82.75) -- (axis cs:187.5,82.12) -- (axis cs:185.0,81.49) -- (axis cs:182.5,80.86) -- (axis cs:180.0,80.24) -- (axis cs:177.5,79.62) -- (axis cs:175.0,79.01) -- (axis cs:172.5,78.40) -- (axis cs:170.0,77.79) -- (axis cs:167.5,77.20) -- (axis cs:165.0,76.61) -- (axis cs:162.5,76.03) -- (axis cs:160.0,75.47) -- (axis cs:157.5,74.93) -- (axis cs:155.0,74.40) -- (axis cs:152.5,73.90) -- (axis cs:150.0,73.43) -- (axis cs:147.5,73.01) -- (axis cs:145.0,200.00) -- (axis cs:142.5,200.00) -- (axis cs:140.0,200.00) -- (axis cs:137.5,200.00) -- (axis cs:135.0,200.00) -- (axis cs:132.5,200.00) -- (axis cs:130.0,200.00) -- (axis cs:127.5,200.00) -- (axis cs:125.0,200.00) -- (axis cs:122.5,200.00) -- (axis cs:120.0,200.00) -- (axis cs:117.5,200.00) -- (axis cs:115.0,200.00) -- (axis cs:112.5,200.00) -- (axis cs:110.0,200.00) -- (axis cs:107.5,200.00) -- (axis cs:105.0,200.00) -- (axis cs:102.5,200.00) -- (axis cs:100.0,200.00) -- cycle;
+  \fill[qe] (axis cs:100.0,200.00) -- (axis cs:102.5,200.00) -- (axis cs:105.0,200.00) -- (axis cs:107.5,200.00) -- (axis cs:110.0,200.00) -- (axis cs:112.5,200.00) -- (axis cs:115.0,200.00) -- (axis cs:117.5,200.00) -- (axis cs:120.0,200.00) -- (axis cs:122.5,200.00) -- (axis cs:125.0,200.00) -- (axis cs:127.5,200.00) -- (axis cs:130.0,200.00) -- (axis cs:132.5,200.00) -- (axis cs:135.0,200.00) -- (axis cs:137.5,200.00) -- (axis cs:140.0,200.00) -- (axis cs:142.5,200.00) -- (axis cs:145.0,200.00) -- (axis cs:147.5,73.01) -- (axis cs:150.0,73.43) -- (axis cs:152.5,73.90) -- (axis cs:155.0,74.40) -- (axis cs:157.5,74.93) -- (axis cs:160.0,75.47) -- (axis cs:162.5,76.03) -- (axis cs:165.0,76.61) -- (axis cs:167.5,77.20) -- (axis cs:170.0,77.79) -- (axis cs:172.5,78.40) -- (axis cs:175.0,79.01) -- (axis cs:177.5,79.62) -- (axis cs:180.0,80.24) -- (axis cs:182.5,80.86) -- (axis cs:185.0,81.49) -- (axis cs:187.5,82.12) -- (axis cs:190.0,82.75) -- (axis cs:192.5,83.38) -- (axis cs:195.0,84.02) -- (axis cs:197.5,84.65) -- (axis cs:200.0,85.29) -- (axis cs:202.5,85.92) -- (axis cs:205.0,86.56) -- (axis cs:207.5,87.19) -- (axis cs:210.0,87.83) -- (axis cs:212.5,88.46) -- (axis cs:215.0,89.10) -- (axis cs:217.5,89.73) -- (axis cs:220.0,90.37) -- (axis cs:222.5,91.00) -- (axis cs:225.0,91.63) -- (axis cs:227.5,92.26) -- (axis cs:230.0,92.90) -- (axis cs:232.5,93.52) -- (axis cs:235.0,94.15) -- (axis cs:237.5,94.78) -- (axis cs:240.0,95.41) -- (axis cs:242.5,96.03) -- (axis cs:245.0,96.65) -- (axis cs:247.5,97.28) -- (axis cs:250.0,97.90) -- (axis cs:252.5,98.52) -- (axis cs:255.0,99.13) -- (axis cs:257.5,99.75) -- (axis cs:260.0,100.37) -- (axis cs:262.5,100.98) -- (axis cs:265.0,101.59) -- (axis cs:267.5,102.20) -- (axis cs:270.0,102.81) -- (axis cs:272.5,103.42) -- (axis cs:275.0,104.03) -- (axis cs:277.5,104.63) -- (axis cs:280.0,105.24) -- (axis cs:282.5,105.84) -- (axis cs:285.0,106.44) -- (axis cs:287.5,107.04) -- (axis cs:290.0,107.64) -- (axis cs:292.5,108.24) -- (axis cs:295.0,108.83) -- (axis cs:297.5,109.42) -- (axis cs:300.0,110.02) -- (axis cs:300,200) -- (axis cs:100,200) -- cycle;
+  \draw[linea, thin] (axis cs:100.0,46.68) -- (axis cs:102.5,47.36) -- (axis cs:105.0,48.06) -- (axis cs:107.5,48.76) -- (axis cs:110.0,49.47) -- (axis cs:112.5,50.19) -- (axis cs:115.0,50.90) -- (axis cs:117.5,51.62) -- (axis cs:120.0,52.34) -- (axis cs:122.5,53.06) -- (axis cs:125.0,53.78) -- (axis cs:127.5,54.49) -- (axis cs:130.0,55.21) -- (axis cs:132.5,55.92) -- (axis cs:135.0,56.64) -- (axis cs:137.5,57.35) -- (axis cs:140.0,58.06) -- (axis cs:142.5,58.76) -- (axis cs:145.0,59.47) -- (axis cs:147.5,60.17) -- (axis cs:150.0,60.87) -- (axis cs:152.5,61.57) -- (axis cs:155.0,62.27) -- (axis cs:157.5,62.96) -- (axis cs:160.0,63.65) -- (axis cs:162.5,64.34) -- (axis cs:165.0,65.03) -- (axis cs:167.5,65.71) -- (axis cs:170.0,66.39) -- (axis cs:172.5,67.07) -- (axis cs:175.0,67.74) -- (axis cs:177.5,68.42) -- (axis cs:180.0,69.09) -- (axis cs:182.5,69.76) -- (axis cs:185.0,70.42) -- (axis cs:187.5,71.09) -- (axis cs:190.0,71.75) -- (axis cs:192.5,72.41) -- (axis cs:195.0,73.06) -- (axis cs:197.5,73.72) -- (axis cs:200.0,74.37) -- (axis cs:202.5,75.02) -- (axis cs:205.0,75.66) -- (axis cs:207.5,76.31) -- (axis cs:210.0,76.95) -- (axis cs:212.5,77.59) -- (axis cs:215.0,78.22) -- (axis cs:217.5,78.86) -- (axis cs:220.0,79.49) -- (axis cs:222.5,80.12) -- (axis cs:225.0,80.75) -- (axis cs:227.5,81.38) -- (axis cs:230.0,82.00) -- (axis cs:232.5,82.62) -- (axis cs:235.0,83.24) -- (axis cs:237.5,83.86) -- (axis cs:240.0,84.47) -- (axis cs:242.5,85.09) -- (axis cs:245.0,85.70) -- (axis cs:247.5,86.31) -- (axis cs:250.0,86.91) -- (axis cs:252.5,87.52) -- (axis cs:255.0,88.12) -- (axis cs:257.5,88.72) -- (axis cs:260.0,89.32) -- (axis cs:262.5,89.92) -- (axis cs:265.0,90.51) -- (axis cs:267.5,91.11) -- (axis cs:270.0,91.70) -- (axis cs:272.5,92.29) -- (axis cs:275.0,92.87) -- (axis cs:277.5,93.46) -- (axis cs:280.0,94.04) -- (axis cs:282.5,94.63) -- (axis cs:285.0,95.21) -- (axis cs:287.5,95.78) -- (axis cs:290.0,96.36) -- (axis cs:292.5,96.94) -- (axis cs:295.0,97.51) -- (axis cs:297.5,98.08) -- (axis cs:300.0,98.65);
+  \draw[linea, thin] (axis cs:102.5,50.88) -- (axis cs:105.0,51.37) -- (axis cs:107.5,51.92) -- (axis cs:110.0,52.51) -- (axis cs:112.5,53.12) -- (axis cs:115.0,53.76) -- (axis cs:117.5,54.41) -- (axis cs:120.0,55.07) -- (axis cs:122.5,55.74) -- (axis cs:125.0,56.42) -- (axis cs:127.5,57.11) -- (axis cs:130.0,57.79) -- (axis cs:132.5,58.48) -- (axis cs:135.0,59.17) -- (axis cs:137.5,59.87) -- (axis cs:140.0,60.56) -- (axis cs:142.5,61.25) -- (axis cs:145.0,61.95) -- (axis cs:147.5,62.64) -- (axis cs:150.0,63.33) -- (axis cs:152.5,64.02) -- (axis cs:155.0,64.71) -- (axis cs:157.5,65.40) -- (axis cs:160.0,66.08) -- (axis cs:162.5,66.77) -- (axis cs:165.0,67.45) -- (axis cs:167.5,68.13) -- (axis cs:170.0,68.81) -- (axis cs:172.5,69.49) -- (axis cs:175.0,70.17) -- (axis cs:177.5,70.84) -- (axis cs:180.0,71.51) -- (axis cs:182.5,72.18) -- (axis cs:185.0,72.85) -- (axis cs:187.5,73.52) -- (axis cs:190.0,74.18) -- (axis cs:192.5,74.84) -- (axis cs:195.0,75.50) -- (axis cs:197.5,76.16) -- (axis cs:200.0,76.81) -- (axis cs:202.5,77.47) -- (axis cs:205.0,78.12) -- (axis cs:207.5,78.76) -- (axis cs:210.0,79.41) -- (axis cs:212.5,80.06) -- (axis cs:215.0,80.70) -- (axis cs:217.5,81.34) -- (axis cs:220.0,81.97) -- (axis cs:222.5,82.61) -- (axis cs:225.0,83.24) -- (axis cs:227.5,83.88) -- (axis cs:230.0,84.50) -- (axis cs:232.5,85.13) -- (axis cs:235.0,85.76) -- (axis cs:237.5,86.38) -- (axis cs:240.0,87.00) -- (axis cs:242.5,87.62) -- (axis cs:245.0,88.24) -- (axis cs:247.5,88.85) -- (axis cs:250.0,89.47) -- (axis cs:252.5,90.08) -- (axis cs:255.0,90.69) -- (axis cs:257.5,91.30) -- (axis cs:260.0,91.90) -- (axis cs:262.5,92.50) -- (axis cs:265.0,93.11) -- (axis cs:267.5,93.71) -- (axis cs:270.0,94.30) -- (axis cs:272.5,94.90) -- (axis cs:275.0,95.49) -- (axis cs:277.5,96.09) -- (axis cs:280.0,96.68) -- (axis cs:282.5,97.27) -- (axis cs:285.0,97.85) -- (axis cs:287.5,98.44) -- (axis cs:290.0,99.02) -- (axis cs:292.5,99.61) -- (axis cs:295.0,100.19) -- (axis cs:297.5,100.76) -- (axis cs:300.0,101.34);
+  \draw[linea, thin] (axis cs:117.5,58.18) -- (axis cs:120.0,58.65) -- (axis cs:122.5,59.17) -- (axis cs:125.0,59.72) -- (axis cs:127.5,60.31) -- (axis cs:130.0,60.91) -- (axis cs:132.5,61.53) -- (axis cs:135.0,62.16) -- (axis cs:137.5,62.80) -- (axis cs:140.0,63.45) -- (axis cs:142.5,64.11) -- (axis cs:145.0,64.77) -- (axis cs:147.5,65.43) -- (axis cs:150.0,66.10) -- (axis cs:152.5,66.77) -- (axis cs:155.0,67.44) -- (axis cs:157.5,68.11) -- (axis cs:160.0,68.78) -- (axis cs:162.5,69.45) -- (axis cs:165.0,70.12) -- (axis cs:167.5,70.79) -- (axis cs:170.0,71.46) -- (axis cs:172.5,72.13) -- (axis cs:175.0,72.80) -- (axis cs:177.5,73.47) -- (axis cs:180.0,74.14) -- (axis cs:182.5,74.80) -- (axis cs:185.0,75.47) -- (axis cs:187.5,76.13) -- (axis cs:190.0,76.79) -- (axis cs:192.5,77.45) -- (axis cs:195.0,78.11) -- (axis cs:197.5,78.77) -- (axis cs:200.0,79.42) -- (axis cs:202.5,80.07) -- (axis cs:205.0,80.73) -- (axis cs:207.5,81.38) -- (axis cs:210.0,82.02) -- (axis cs:212.5,82.67) -- (axis cs:215.0,83.31) -- (axis cs:217.5,83.96) -- (axis cs:220.0,84.60) -- (axis cs:222.5,85.23) -- (axis cs:225.0,85.87) -- (axis cs:227.5,86.51) -- (axis cs:230.0,87.14) -- (axis cs:232.5,87.77) -- (axis cs:235.0,88.40) -- (axis cs:237.5,89.03) -- (axis cs:240.0,89.65) -- (axis cs:242.5,90.28) -- (axis cs:245.0,90.90) -- (axis cs:247.5,91.52) -- (axis cs:250.0,92.14) -- (axis cs:252.5,92.75) -- (axis cs:255.0,93.37) -- (axis cs:257.5,93.98) -- (axis cs:260.0,94.59) -- (axis cs:262.5,95.20) -- (axis cs:265.0,95.81) -- (axis cs:267.5,96.41) -- (axis cs:270.0,97.02) -- (axis cs:272.5,97.62) -- (axis cs:275.0,98.22) -- (axis cs:277.5,98.82) -- (axis cs:280.0,99.41) -- (axis cs:282.5,100.01) -- (axis cs:285.0,100.60) -- (axis cs:287.5,101.19) -- (axis cs:290.0,101.78) -- (axis cs:292.5,102.37) -- (axis cs:295.0,102.96) -- (axis cs:297.5,103.54) -- (axis cs:300.0,104.12);
+  \draw[linea, thin] (axis cs:132.5,65.55) -- (axis cs:135.0,65.99) -- (axis cs:137.5,66.49) -- (axis cs:140.0,67.02) -- (axis cs:142.5,67.57) -- (axis cs:145.0,68.14) -- (axis cs:147.5,68.73) -- (axis cs:150.0,69.34) -- (axis cs:152.5,69.95) -- (axis cs:155.0,70.57) -- (axis cs:157.5,71.20) -- (axis cs:160.0,71.84) -- (axis cs:162.5,72.48) -- (axis cs:165.0,73.12) -- (axis cs:167.5,73.76) -- (axis cs:170.0,74.41) -- (axis cs:172.5,75.06) -- (axis cs:175.0,75.71) -- (axis cs:177.5,76.36) -- (axis cs:180.0,77.01) -- (axis cs:182.5,77.67) -- (axis cs:185.0,78.32) -- (axis cs:187.5,78.97) -- (axis cs:190.0,79.62) -- (axis cs:192.5,80.28) -- (axis cs:195.0,80.93) -- (axis cs:197.5,81.58) -- (axis cs:200.0,82.23) -- (axis cs:202.5,82.88) -- (axis cs:205.0,83.52) -- (axis cs:207.5,84.17) -- (axis cs:210.0,84.82) -- (axis cs:212.5,85.46) -- (axis cs:215.0,86.10) -- (axis cs:217.5,86.74) -- (axis cs:220.0,87.38) -- (axis cs:222.5,88.02) -- (axis cs:225.0,88.66) -- (axis cs:227.5,89.29) -- (axis cs:230.0,89.93) -- (axis cs:232.5,90.56) -- (axis cs:235.0,91.19) -- (axis cs:237.5,91.82) -- (axis cs:240.0,92.45) -- (axis cs:242.5,93.07) -- (axis cs:245.0,93.70) -- (axis cs:247.5,94.32) -- (axis cs:250.0,94.94) -- (axis cs:252.5,95.56) -- (axis cs:255.0,96.18) -- (axis cs:257.5,96.79) -- (axis cs:260.0,97.41) -- (axis cs:262.5,98.02) -- (axis cs:265.0,98.63) -- (axis cs:267.5,99.24) -- (axis cs:270.0,99.85) -- (axis cs:272.5,100.45) -- (axis cs:275.0,101.06) -- (axis cs:277.5,101.66) -- (axis cs:280.0,102.26) -- (axis cs:282.5,102.86) -- (axis cs:285.0,103.46) -- (axis cs:287.5,104.05) -- (axis cs:290.0,104.65) -- (axis cs:292.5,105.24) -- (axis cs:295.0,105.83) -- (axis cs:297.5,106.42) -- (axis cs:300.0,107.01);
+  \draw[linea, thin] (axis cs:147.5,73.01) -- (axis cs:150.0,73.43) -- (axis cs:152.5,73.90) -- (axis cs:155.0,74.40) -- (axis cs:157.5,74.93) -- (axis cs:160.0,75.47) -- (axis cs:162.5,76.03) -- (axis cs:165.0,76.61) -- (axis cs:167.5,77.20) -- (axis cs:170.0,77.79) -- (axis cs:172.5,78.40) -- (axis cs:175.0,79.01) -- (axis cs:177.5,79.62) -- (axis cs:180.0,80.24) -- (axis cs:182.5,80.86) -- (axis cs:185.0,81.49) -- (axis cs:187.5,82.12) -- (axis cs:190.0,82.75) -- (axis cs:192.5,83.38) -- (axis cs:195.0,84.02) -- (axis cs:197.5,84.65) -- (axis cs:200.0,85.29) -- (axis cs:202.5,85.92) -- (axis cs:205.0,86.56) -- (axis cs:207.5,87.19) -- (axis cs:210.0,87.83) -- (axis cs:212.5,88.46) -- (axis cs:215.0,89.10) -- (axis cs:217.5,89.73) -- (axis cs:220.0,90.37) -- (axis cs:222.5,91.00) -- (axis cs:225.0,91.63) -- (axis cs:227.5,92.26) -- (axis cs:230.0,92.90) -- (axis cs:232.5,93.52) -- (axis cs:235.0,94.15) -- (axis cs:237.5,94.78) -- (axis cs:240.0,95.41) -- (axis cs:242.5,96.03) -- (axis cs:245.0,96.65) -- (axis cs:247.5,97.28) -- (axis cs:250.0,97.90) -- (axis cs:252.5,98.52) -- (axis cs:255.0,99.13) -- (axis cs:257.5,99.75) -- (axis cs:260.0,100.37) -- (axis cs:262.5,100.98) -- (axis cs:265.0,101.59) -- (axis cs:267.5,102.20) -- (axis cs:270.0,102.81) -- (axis cs:272.5,103.42) -- (axis cs:275.0,104.03) -- (axis cs:277.5,104.63) -- (axis cs:280.0,105.24) -- (axis cs:282.5,105.84) -- (axis cs:285.0,106.44) -- (axis cs:287.5,107.04) -- (axis cs:290.0,107.64) -- (axis cs:292.5,108.24) -- (axis cs:295.0,108.83) -- (axis cs:297.5,109.42) -- (axis cs:300.0,110.02);
+  % regione Z > N (A < 2Z): nessun nucleo esiste qui
+  \fill[white] (axis cs:80,40) -- (axis cs:240,120) -- (axis cs:80,120) -- cycle;
+  \draw[black!45, line width=0.5pt] (axis cs:80,40) -- (axis cs:240,120);
+  \end{scope}
+  \node[font=\footnotesize, text=black!60, rotate=26.6, anchor=south] at (axis cs:190,95) {$Z=N$};
+  \node[font=\footnotesize, text=black!60, align=center] at (axis cs:135,108) {$Z>N$:\\[-1pt]nessun nucleo};
+  % valle di stabilita'
+  \addplot[white, line width=3.2pt, no marks] coordinates {(100.0,42.79) (102.5,43.75) (105.0,44.71) (107.5,45.67) (110.0,46.62) (112.5,47.57) (115.0,48.52) (117.5,49.46) (120.0,50.40) (122.5,51.34) (125.0,52.27) (127.5,53.20) (130.0,54.13) (132.5,55.05) (135.0,55.97) (137.5,56.89) (140.0,57.80) (142.5,58.71) (145.0,59.62) (147.5,60.53) (150.0,61.43) (152.5,62.33) (155.0,63.22) (157.5,64.12) (160.0,65.01) (162.5,65.89) (165.0,66.78) (167.5,67.66) (170.0,68.54) (172.5,69.42) (175.0,70.29) (177.5,71.16) (180.0,72.03) (182.5,72.90) (185.0,73.76) (187.5,74.62) (190.0,75.48) (192.5,76.33) (195.0,77.19) (197.5,78.04) (200.0,78.89) (202.5,79.73) (205.0,80.58) (207.5,81.42) (210.0,82.26) (212.5,83.09) (215.0,83.93) (217.5,84.76) (220.0,85.59) (222.5,86.42) (225.0,87.24) (227.5,88.07) (230.0,88.89) (232.5,89.71) (235.0,90.52) (237.5,91.34) (240.0,92.15) (242.5,92.96) (245.0,93.77) (247.5,94.57) (250.0,95.38) (252.5,96.18) (255.0,96.98) (257.5,97.78) (260.0,98.57) (262.5,99.37) (265.0,100.16) (267.5,100.95) (270.0,101.74) (272.5,102.52) (275.0,103.31) (277.5,104.09) (280.0,104.87) (282.5,105.65) (285.0,106.43) (287.5,107.20) (290.0,107.98) (292.5,108.75) (295.0,109.52) (297.5,110.29) (300.0,111.05)};
+  \addplot[black, line width=1.6pt, no marks] coordinates {(100.0,42.79) (102.5,43.75) (105.0,44.71) (107.5,45.67) (110.0,46.62) (112.5,47.57) (115.0,48.52) (117.5,49.46) (120.0,50.40) (122.5,51.34) (125.0,52.27) (127.5,53.20) (130.0,54.13) (132.5,55.05) (135.0,55.97) (137.5,56.89) (140.0,57.80) (142.5,58.71) (145.0,59.62) (147.5,60.53) (150.0,61.43) (152.5,62.33) (155.0,63.22) (157.5,64.12) (160.0,65.01) (162.5,65.89) (165.0,66.78) (167.5,67.66) (170.0,68.54) (172.5,69.42) (175.0,70.29) (177.5,71.16) (180.0,72.03) (182.5,72.90) (185.0,73.76) (187.5,74.62) (190.0,75.48) (192.5,76.33) (195.0,77.19) (197.5,78.04) (200.0,78.89) (202.5,79.73) (205.0,80.58) (207.5,81.42) (210.0,82.26) (212.5,83.09) (215.0,83.93) (217.5,84.76) (220.0,85.59) (222.5,86.42) (225.0,87.24) (227.5,88.07) (230.0,88.89) (232.5,89.71) (235.0,90.52) (237.5,91.34) (240.0,92.15) (242.5,92.96) (245.0,93.77) (247.5,94.57) (250.0,95.38) (252.5,96.18) (255.0,96.98) (257.5,97.78) (260.0,98.57) (262.5,99.37) (265.0,100.16) (267.5,100.95) (270.0,101.74) (272.5,102.52) (275.0,103.31) (277.5,104.09) (280.0,104.87) (282.5,105.65) (285.0,106.43) (287.5,107.20) (290.0,107.98) (292.5,108.75) (295.0,109.52) (297.5,110.29) (300.0,111.05)};
+  \draw[black, line width=0.6pt, densely dashed] (axis cs:143.1,58.94) -- (axis cs:143.1,40);
+  \fill[black] (axis cs:143.1,58.94) circle[radius=2.2pt];
+  \draw[black!70, line width=0.4pt, densely dashed] (axis cs:173.5,69.75) -- (axis cs:173.5,40);
+  \fill[black] (axis cs:173.5,69.75) circle[radius=1.6pt];
+  \node[font=\scriptsize, text=black!75, anchor=south east, inner sep=1pt] at (axis cs:172.7,40.8) {$Q=2$};
+  \draw[black!70, line width=0.4pt, densely dashed] (axis cs:207.0,81.23) -- (axis cs:207.0,40);
+  \fill[black] (axis cs:207.0,81.23) circle[radius=1.6pt];
+  \node[font=\scriptsize, text=black!75, anchor=south east, inner sep=1pt] at (axis cs:206.2,40.8) {$Q=4$};
+  \draw[black!70, line width=0.4pt, densely dashed] (axis cs:244.0,93.45) -- (axis cs:244.0,40);
+  \fill[black] (axis cs:244.0,93.45) circle[radius=1.6pt];
+  \node[font=\scriptsize, text=black!75, anchor=south east, inner sep=1pt] at (axis cs:243.2,40.8) {$Q=6$};
+  \draw[black!70, line width=0.4pt, densely dashed] (axis cs:285.2,106.49) -- (axis cs:285.2,40);
+  \fill[black] (axis cs:285.2,106.49) circle[radius=1.6pt];
+  \node[font=\scriptsize, text=black!75, anchor=south east, inner sep=1pt] at (axis cs:284.4,40.8) {$Q=8$};
+  \node[font=\footnotesize, fill=white, inner sep=1.5pt, rounded corners=1pt, anchor=south east] at (axis cs:297,50) {$Q<0$: decadimento $\alpha$ vietato};
+  \node[font=\footnotesize, fill=white, inner sep=1.5pt, rounded corners=1pt, anchor=north east] at (axis cs:297,118) {$Q>0$: decadimento $\alpha$ permesso};
+  \node[font=\footnotesize, fill=white, inner sep=1.5pt, rounded corners=1pt, anchor=west, align=left] (v) at (axis cs:252,64) {valle di stabilit\`a\\[-1pt]($\beta$-stabile)};
+  \draw[-latex, thin] (v.north) -- (axis cs:266.0,99.58);
+  \node[font=\footnotesize, fill=white, inner sep=1.5pt, rounded corners=1pt, anchor=north west, align=left] (s) at (axis cs:149,53.5) {soglia sulla valle:\\[-1pt]$A\approx143$};
+  \draw[-latex, thin] (s.west) -- (axis cs:143.7,49);
+  \node[font=\footnotesize, anchor=west, inner sep=1pt] at (axis cs:300,98.65) {\,$0$};
+  \node[font=\footnotesize, anchor=west, inner sep=1pt] at (axis cs:300,101.34) {\,$2$};
+  \node[font=\footnotesize, anchor=west, inner sep=1pt] at (axis cs:300,104.12) {\,$4$};
+  \node[font=\footnotesize, anchor=west, inner sep=1pt] at (axis cs:300,107.01) {\,$6$};
+  \node[font=\footnotesize, anchor=west, inner sep=1pt] at (axis cs:300,110.02) {\,$8$};
+  \node[font=\footnotesize, anchor=south west, inner sep=1pt, align=left] at (axis cs:300,111.5) {\,$Q$\\[-1pt]\,(MeV)};
+  % nuclei reali (dati NNDC/ENSDF)
+  \node[draw=black, fill=white, diamond, inner sep=1.6pt, line width=0.6pt] at (axis cs:144,60) {};
+  \node[font=\scriptsize, anchor=south east, inner sep=1.5pt, fill=white, fill opacity=0.85, text opacity=1, rounded corners=1pt] at (axis cs:142.5,60.8) {$^{144}$\!Nd};
+  \node[draw=black, fill=white, diamond, inner sep=1.6pt, line width=0.6pt] at (axis cs:147,62) {};
+  \node[font=\scriptsize, anchor=north west, inner sep=1.5pt, fill=white, fill opacity=0.85, text opacity=1, rounded corners=1pt] at (axis cs:148.5,61.2) {$^{147}$\!Sm};
+  \node[draw=black, fill=white, diamond, inner sep=1.6pt, line width=0.6pt] at (axis cs:210,84) {};
+  \node[font=\scriptsize, anchor=south east, inner sep=1.5pt, fill=white, fill opacity=0.85, text opacity=1, rounded corners=1pt] at (axis cs:208.5,84.8) {$^{210}$\!Po};
+  \node[draw=black, fill=white, diamond, inner sep=1.6pt, line width=0.6pt] at (axis cs:238,92) {};
+  \node[font=\scriptsize, anchor=north west, inner sep=1.5pt, fill=white, fill opacity=0.85, text opacity=1, rounded corners=1pt] at (axis cs:239.5,91.2) {$^{238}$\!U};
+  % ======================= (b) Q lungo la valle =======================
+  \nextgroupplot[height=6.3cm, ymin=-4, ymax=10, ylabel={$Q_\alpha$ (MeV)}, xlabel={$A$},
+      ytick={-4,-2,...,10},
+      title={\small (b) $Q_\alpha$ lungo la valle di stabilit\`a: modello e nuclei reali}]
+  \fill[qneg] (axis cs:100,-4) rectangle (axis cs:300,0);
+  \fill[qa] (axis cs:100,0) rectangle (axis cs:300,2);
+  \fill[qb] (axis cs:100,2) rectangle (axis cs:300,4);
+  \fill[qc] (axis cs:100,4) rectangle (axis cs:300,6);
+  \fill[qd] (axis cs:100,6) rectangle (axis cs:300,8);
+  \fill[qe] (axis cs:100,8) rectangle (axis cs:300,10);
+  \draw[black, line width=0.6pt] (axis cs:100,0) -- (axis cs:300,0);
+  \addplot[white, line width=3.2pt, no marks] coordinates {(100.0,-3.202) (102.5,-3.004) (105.0,-2.808) (107.5,-2.613) (110.0,-2.419) (112.5,-2.228) (115.0,-2.037) (117.5,-1.849) (120.0,-1.661) (122.5,-1.476) (125.0,-1.291) (127.5,-1.109) (130.0,-0.928) (132.5,-0.748) (135.0,-0.570) (137.5,-0.393) (140.0,-0.217) (142.5,-0.043) (145.0,0.129) (147.5,0.300) (150.0,0.470) (152.5,0.639) (155.0,0.806) (157.5,0.971) (160.0,1.136) (162.5,1.299) (165.0,1.461) (167.5,1.622) (170.0,1.781) (172.5,1.939) (175.0,2.096) (177.5,2.252) (180.0,2.406) (182.5,2.559) (185.0,2.712) (187.5,2.863) (190.0,3.012) (192.5,3.161) (195.0,3.309) (197.5,3.455) (200.0,3.601) (202.5,3.745) (205.0,3.889) (207.5,4.031) (210.0,4.172) (212.5,4.313) (215.0,4.452) (217.5,4.590) (220.0,4.728) (222.5,4.864) (225.0,4.999) (227.5,5.134) (230.0,5.268) (232.5,5.400) (235.0,5.532) (237.5,5.663) (240.0,5.793) (242.5,5.922) (245.0,6.050) (247.5,6.177) (250.0,6.304) (252.5,6.429) (255.0,6.554) (257.5,6.678) (260.0,6.802) (262.5,6.924) (265.0,7.046) (267.5,7.167) (270.0,7.287) (272.5,7.406) (275.0,7.525) (277.5,7.642) (280.0,7.759) (282.5,7.876) (285.0,7.991) (287.5,8.106) (290.0,8.221) (292.5,8.334) (295.0,8.447) (297.5,8.559) (300.0,8.671)};
+  \addplot[black, line width=1.6pt, no marks] coordinates {(100.0,-3.202) (102.5,-3.004) (105.0,-2.808) (107.5,-2.613) (110.0,-2.419) (112.5,-2.228) (115.0,-2.037) (117.5,-1.849) (120.0,-1.661) (122.5,-1.476) (125.0,-1.291) (127.5,-1.109) (130.0,-0.928) (132.5,-0.748) (135.0,-0.570) (137.5,-0.393) (140.0,-0.217) (142.5,-0.043) (145.0,0.129) (147.5,0.300) (150.0,0.470) (152.5,0.639) (155.0,0.806) (157.5,0.971) (160.0,1.136) (162.5,1.299) (165.0,1.461) (167.5,1.622) (170.0,1.781) (172.5,1.939) (175.0,2.096) (177.5,2.252) (180.0,2.406) (182.5,2.559) (185.0,2.712) (187.5,2.863) (190.0,3.012) (192.5,3.161) (195.0,3.309) (197.5,3.455) (200.0,3.601) (202.5,3.745) (205.0,3.889) (207.5,4.031) (210.0,4.172) (212.5,4.313) (215.0,4.452) (217.5,4.590) (220.0,4.728) (222.5,4.864) (225.0,4.999) (227.5,5.134) (230.0,5.268) (232.5,5.400) (235.0,5.532) (237.5,5.663) (240.0,5.793) (242.5,5.922) (245.0,6.050) (247.5,6.177) (250.0,6.304) (252.5,6.429) (255.0,6.554) (257.5,6.678) (260.0,6.802) (262.5,6.924) (265.0,7.046) (267.5,7.167) (270.0,7.287) (272.5,7.406) (275.0,7.525) (277.5,7.642) (280.0,7.759) (282.5,7.876) (285.0,7.991) (287.5,8.106) (290.0,8.221) (292.5,8.334) (295.0,8.447) (297.5,8.559) (300.0,8.671)};
+  \draw[black, line width=0.6pt, densely dashed] (axis cs:143.1,-4) -- (axis cs:143.1,0);
+  \fill[black] (axis cs:143.1,0) circle[radius=2.2pt];
+  \node[font=\footnotesize, anchor=north west, fill=white, inner sep=1.5pt, rounded corners=1pt] at (axis cs:103,-0.4) {stabili rispetto al decadimento $\alpha$};
+  \node[font=\footnotesize, anchor=south east, fill=white, inner sep=1.5pt, rounded corners=1pt, align=right] at (axis cs:297,-3.6) {curva: formula a goccia (slide 13)\\[-1pt]$\diamond$: valori misurati};
+  \node[draw=black, fill=white, diamond, inner sep=1.6pt, line width=0.6pt] at (axis cs:144,1.9032) {};
+  \node[draw=black, fill=white, diamond, inner sep=1.6pt, line width=0.6pt] at (axis cs:147,2.311) {};
+  \node[draw=black, fill=white, diamond, inner sep=1.6pt, line width=0.6pt] at (axis cs:210,5.4075) {};
+  \node[draw=black, fill=white, diamond, inner sep=1.6pt, line width=0.6pt] at (axis cs:238,4.2697) {};
+  \node[font=\scriptsize, anchor=north west, inner sep=1.5pt, fill=white, rounded corners=1pt, align=center] (144) at (axis cs:103,7.60) {$^{144}$\!Nd\\[-2pt]$t_{1/2}=2.3\cdot10^{15}\ \text{anni}$};
+  \draw[black!70, line width=0.4pt] (144.east) -- (axis cs:143.4,2.30);
+  \node[font=\scriptsize, anchor=north west, inner sep=1.5pt, fill=white, rounded corners=1pt, align=center] (147) at (axis cs:101.5,4.70) {$^{147}$\!Sm\\[-2pt]$t_{1/2}=1.1\cdot10^{11}\ \text{anni}$};
+  \draw[black!70, line width=0.4pt] (147.east) -- (axis cs:146.4,2.71);
+  \node[font=\scriptsize, anchor=south, inner sep=1.5pt, fill=white, rounded corners=1pt, align=center] (210) at (axis cs:210,5.85) {$^{210}$\!Po\\[-2pt]$t_{1/2}=138\ \text{giorni}$};
+  \node[font=\scriptsize, anchor=north, inner sep=1.5pt, fill=white, rounded corners=1pt, align=center] (238) at (axis cs:238,3.87) {$^{238}$\!U\\[-2pt]$t_{1/2}=4.5\cdot10^{9}\ \text{anni}$};
+  \end{groupplot}
+\end{tikzpicture}
+\end{center}
 
-Si aggiungono le curve per $Q = 4,8$ MeV e la riga che rappresenta la valle di stabilit\`a.
-Questa interseca la curva $Q = 0$ per $A = 140$, mentre incontra $Q=8$ per $A = 240$ circa.
-\end{boxenv}
 
-\subsubsection{Modello di Gamow-Gurney-Condon}
-Questo modello permette di spiegare perch\'e piccole differenze di $Q$ portano grandissime differenze di $\tau $.
-Questo si basa sull'effetto tunnel.
+\subsection{Modello di Gamow-Gurney-Condon}
 
-Si immagina che la particella $\alpha $ sia soggetta ad un potenziale del tipo 
+\begin{center}
+	\begin{minipage}
+		{.45\columnwidth}
+Questo fu il primo modello che permise di spiegare come sia possibile che una piccola variazione nel $Q$-valore potesse determinare una cos\`i elevata variazione nel tempo di decadimento.
+	\end{minipage}
+	\hfill
+	\begin{minipage}
+		{.45\columnwidth}
+	\centering
+	\begin{tikzpicture}[x=0.62cm, y=2.3cm, font=\small,
+    pot/.style={line width=1.1pt, line join=round},
+    guida/.style={densely dotted, line width=0.4pt}]
+  \def\E{0.31}            % E_alpha / B  (rapporto scelto come nella figura)
+  \def\rmax{8.9}          % estremo destro dell'asse r (in unita' di a)
+  \pgfmathsetmacro{\b}{1/\E}
+  % assi
+  \draw[line width=0.5pt] (0,-0.36) -- (0,1.17) node[above] {$V(r)$};
+  \draw[line width=0.5pt] (0,0) -- (\rmax+0.4,0);
+  % buca + barriera coulombiana
+  \draw[pot] (0,-0.36) -- (1,-0.36) -- (1,1);
+  \draw[pot] plot[domain=1:\rmax, samples=80, smooth] (\x,{1/\x});
+  % linee guida
+  \draw[guida] (0,1) -- (1,1);
+  \draw[guida] (\b,0) -- (\b,\E);
+  \draw[dashed, line width=0.6pt] (0,\E) -- (\rmax+0.4,\E);
+  % etichette asse verticale
+  \node[left] at (0,1)     {$B$};
+  \node[left] at (0,\E)    {$E_\alpha$};
+  \node[left] at (0,0)     {$0$};
+  \node[left] at (0,-0.36) {$-V_0$};
+  % etichette asse orizzontale
+  \node[below right, inner sep=2pt] at (1,0)  {$a$};
+  \node[below, inner sep=3pt]  at (\b,0)       {$b$};
+  \node[below, inner sep=3pt]  at (\rmax,0)    {$r$};
+  % nome della curva
+  \node at (3.0,0.62) {$V_C$};
+\end{tikzpicture}
+	\end{minipage}
+\end{center}
+Il modello \`e basato sull'effetto tunnel ed \`e stato concepito immaginando che la particella $\alpha $ fosse gi\`a formata all'interno del nucleo padre e soggetta ad un potenziale 
 \[
 V(r) = \begin{cases}
 	-V_0 &,\ r\le a\\
-	\frac{e^2 }{4\pi \varepsilon _0} \frac{Z_\alpha Z_r}{r} &,\ r> a
+	\\
+	\displaystyle \frac{e^2 }{4\pi \varepsilon _0} \frac{Z_\alpha Z_Y}{r} &,\ r> a
 \end{cases}
 \] 
-con $r$ distanza relativa tra i due nuclei, dovuto al fatto che, nel nucleo padre $X$, esistano gi\`a la particella $\alpha $ e il figlio $Y$ che interagiscono col potenziale descritto.
-Si ha $a = R_Y + R_\alpha  = 6\div 8$ fm e $V_0 = 35\div 40$ MeV.
-L'altezza massima della barriera coulombiana \`e 
+dovuto all'interazione coulombiana con il nucleo figlio $Y$.
+Per i parametri della buca, si possono prendere $a = R_Y + R_\alpha  = 6\div 8$ fm come raggio e $V_0 = 35\div 40$ MeV come profondit\`a; l'altezza massima della barriera coulombiana \`e 
 \[
 B = \frac{e^2}{4\pi \varepsilon _0} \frac{Z_\alpha  Z_r}{a} = \alpha \hbar c \frac{Z_\alpha Z_r}{a}
 \] 
-Si assume $Z_r = 90$ e $a = 7$ fm, per cui $B \approx 37.5$ MeV.
-Per $B = 40 \div 40$ MeV, si ha $Q = 4 \div 8$ MeV, per cui $Q < B$.
-Il decadimento pu\`o avvenire solo per effetto tunnel.
+Per stimare questo valore, si usano $Z_Y = 90$ e $a = 7$ fm, da cui $B \approx 37.5$ MeV.
+Visto che l'altezza $B$ della barriera \`e compresa nell'intervallo $30\div 40$ MeV e che $Q$ \`e tipicamente di $4\div 8$ MeV, si vede che vale sempre $Q < B$; si dimostrer\`a, quindi, che il decadimento avviene tramite effetto tunnel come annunciato.
 
-La costante del decadimento si indica con $\lambda  = 1 / \tau  = f P$, con $f = v_ \alpha  / a$ e $P$ penetrabilit\`a della barriera. 
-Vale 
+Si riscrive la costante di decadimento come $\lambda  = 1 / \tau  = f P$, dove $f = v_ \alpha  / a$ indica la frequenza con cui la particella $\alpha $ sbatte sulla barriera coulombiana e $P$ \`e la \textit{penetrabilit\`a} della barriera. 
+Potendo utilizzare l'energia cinetica classica, visto che il range del $Q$-valore rimane molto minore rispetto alle masse a riposo delle particelle, si ottiene che
 \[
 \frac{1}{2} m_\alpha  v_\alpha ^2 - V_0 = Q \implies v_\alpha = \sqrt{\frac{2 (Q+V_0)}{m_\alpha c^2}} c
 \] 
@@ -5717,36 +5942,81 @@ Si ha
 \[
 f = \left[ \frac{2 (Q+V_0)}{m_\alpha c^2} \right] ^{1 / 2} \frac{c}{a}
 \] 
-Con $Q = 5$ MeV $V_0 = 35$ MeV e $a= 7$ fm, si ha $v_ \alpha  \approx 0.15 c$ e $f = \ldots 10^{21} \text{ s}^{-1}$.
+Con $Q = 5$ MeV $V_0 = 35$ MeV e $a= 7$ fm, si ha $v_ \alpha  \approx 0.15~ c$ e $f \sim 10^{21} \text{ Hz}$.
 
-Si cerca il valore $b$ che rappresenta il raggio per cui $V(r)$ interseca $Q$, cio\`e $V(b) = Q$.
-In questo modo 
+Ora si vuole calcolare la larghezza della barriera coulombiana, data da $b-a$ perch\'e questa \`e la distanza tra il punto in cui la barriera coulombiana inizia, cio\`e il punto $a$, e il punto di inversione classica per il quale $V_C(b) = Q \equiv E_\alpha $\footnote{La particella $\alpha $ si trova in $b$ con velocit\`a nulla e il potenziale coulombiano (la cui curva \`e indicata con $V_C$ in figura) ne inverte il modo, cedendo tutta l'energia potenziale accumulata, pari a $E_\alpha $.}.
+Da $V_C(b) = Q$, si ottiene che
 \[
 b = \alpha  \hbar  c \frac{Z_\alpha  Z_r}{Q}
 \] 
-per $Q = 6$ MeV $Z_r= 90$ per cui $b\approx 44$ fm e $b-a \approx 37 $ fm.
+Usando $Q = 6$ MeV $Z_Y= 90$, si ottiene $b\approx 44$ fm, da cui $b-a \approx 37 $ fm.
 La zona tra $a$ e $b$ sarebbe quella classicamente proibita.
+Manca da calcolare $P$.
 
-Manca da calcolare $P$. Per farlo, si approssima il potenziale come nulla ovunque tranne che in una regione di larghezza $\Delta r$ in cui \`e costante e vale l'altezza massima della barriera coulombiana.
-Allora 
+
+\subsubsection{Penetrabilit\`a di una barriera rettangolare}
+
+\begin{center}
+	\begin{minipage}
+		{.45\columnwidth}
+Prima di procedere al calcolo di $P$ per la barriera coulombiana, se ne considera il calcolo per una barriera semplice.
+Si approssima il potenziale come nullo ovunque tranne che in una regione di larghezza $\Delta r$, in cui vale $V$ costante.
+	\end{minipage}
+	\hfill
+	\begin{minipage}
+		{.5\columnwidth}
+	\centering
+	\begin{tikzpicture}[font=\small, >={Stealth[length=5pt]}]
+  % ---------- Colori pastello ----------
+  \definecolor{pastRosso}{HTML}{D98C8C}  % potenziale
+  \definecolor{pastVerde}{HTML}{86B886}  % energia
+  \definecolor{pastBlu}{HTML}{7FA3CF}    % larghezza della barriera
+  \definecolor{assi}{HTML}{6B6B6B}       % asse r
+  % ---------- Parametri (in cm) ----------
+  \def\xA{1.7}   % parete sinistra della barriera
+  \def\xB{3.0}   % parete destra della barriera
+  \def\V{1.45}   % altezza della barriera
+  \def\E{0.55}   % energia della particella
+  \def\L{5.8}    % lunghezza dell'asse r
+  % asse r
+  \draw[assi, line width=0.5pt, ->] (0,0) -- (\L,0) node[right, text=black] {$r$};
+  % potenziale
+  \draw[pastRosso, line width=1.3pt, line join=round]
+       (0.4,0) -- (\xA,0) -- (\xA,\V) -- (\xB,\V) -- (\xB,0) -- (\L-0.25,0);
+  % energia
+  \draw[pastVerde, line width=1.1pt] (0.15,\E) -- (\L,\E) node[right, text=black] {$E$};
+  % larghezza della barriera
+  \draw[pastBlu, line width=0.8pt, <->] (\xA+0.06,0.92) -- (\xB-0.06,0.92)
+       node[midway, above, text=black, inner sep=2pt] {$\Delta r$};
+  % etichetta del potenziale
+  \node[anchor=south west, inner sep=1pt] at (\xB+0.15,\V-0.12) {$V=\text{cost}$};
+\end{tikzpicture}
+	\end{minipage}
+\end{center}
+Dalla meccanica quantistica, si sa che
 \[
 P = \left\{ 1 + \frac{1}{4} \frac{V^2}{E(V-E)} \operatorname{sinh} (k_b\Delta r)  \right\} ^{-1}
 \] 
 con $k_b = \frac{\sqrt{2m (V-E)} }{\hbar }$.
-Si trova dalla trattazione dell'effetto tunnel quantistico.
-Approssimando $m \sim m_\alpha = 3727$ MeV, considerando $V = 35$ MeV e $E = 5$ MeV (questo rappresenterebbe il $Q$-valore); poi, per $\Delta r = 30$ fm, si ha  $k_b \approx 2.4 \text{ fm}^{-1}$, si trova $k_b\Delta r \approx 72 \gg 1$, per cui si pu\`o vedere 
+Approssimando $m \sim m_\alpha = 3727$ MeV, considerando $V = 35$ MeV, $E = 5$ MeV (questo rappresenterebbe il $Q$-valore) e $\Delta r = 30$ fm, si ottiene un vettore d'onda  $k_b \approx 2.4 \text{ fm}^{-1}$.
+Visto che $k_b\Delta r \approx 72 \gg 1$ e che 
+\[
+\sinh x = \frac{e^{x} - e^{-x}}{2} \implies \sinh^2 x = \frac{e^{2x}-e^{-2x}}{4}
+\] 
+allora, asintoticamente, si ha
 \[
 P \sim e^{-2 k_b \Delta r} = e^{-2 \frac{\sqrt{2 m (V-E)} }{\hbar }\Delta r} 
 \] 
-trascurando i coefficienti di proporzionalit\`a e scrivendo il seno iperbolico con esponenziali per fare uso diretto del fatto che $k_b \Delta$ si pu\`o considerare molto maggiore di $1$.
-In questo modo, ricordando che $V$ \`e l'altezza massima della buca e $E$ \`e il $Q$-valore, si ritrova la \textit{legge di Geiger-Nuttal} nel caso della barriera semplificata trovata.
+In questo modo, ricordando che $V$ \`e l'altezza massima della buca, che $E$ \`e il $Q$-valore e che $P\propto \lambda = 1 / \tau $, si ritrova la \textit{legge di Geiger-Nuttal} stimata nel caso della barriera semplificata trovata.
 
-\subsubsection{Barriera 3D realistica}
-Si usa il metodo di WKB per approssimare il problema, tramite cui
+\subsubsection{Penetrabilit\`a di un potenziale generico}
+
+Nel caso di un potenziale generico tridimensionale, la trattazione passa attraverso il \textit{metodo WKB}.
+Si pu\`o scrivere 
 \[
 P = \frac{4 \sqrt{(B-Q)(Q+V_0)}}{B+V_0} e^{- 2 G}
 \] 
-con 
+dove
 \[
 G = \sqrt{\frac{2m}{ \hbar ^2}}  \int _a^b \left[ V(r) - Q \right]  ^{1 / 2} \dd r
 \] 
@@ -5754,49 +6024,50 @@ noto col nome di \textit{fattore di Gamow}.
 L'integrale si risolve riscrivendo
 \[
 \begin{split}
-	V(r) - Q & = \alpha  \hbar  c \frac{Z_\alpha Z_r}{r} - Q \\
-		 & = Q \left[ \frac{\alpha  \hbar  c Z_\alpha  Z_r}{ Q} \frac{1}{r} - 1 \right]  = Q \left[ \frac{b}{r} -1 \right] = Q \left[ \frac{1}{x} - 1 \right]  
+	V(r) - Q & = \alpha  \hbar  c \frac{Z_\alpha Z_Y}{r} - Q \\
+		 & = Q \left[ \frac{\alpha  \hbar  c Z_\alpha  Z_Y}{ Q} \frac{1}{r} - 1 \right]  = Q \left[ \frac{b}{r} -1 \right] = Q \left[ \frac{1}{x} - 1 \right]  
 \end{split}
 \] 
-con $x \equiv r / b$, quindi $\dd r = b \dd x$.
-Con questo cambio di variabile:
+con $x \equiv r / b$, quindi $\dd r = b \dd x$, per cui
 \[
 G = \frac{\sqrt{2m Q} }{\hbar } b \int _{x_0}^1 \left[ \frac{1}{x} - 1 \right] ^{1 / 2} \dd x
 \] 
-con $x_0 = a / b = Q / B$.
-Ora si cambia variabile nuovamente: $x = \cos ^2 \phi $, per cui $x^{1 / 2} = \cos \phi $ e $\dd x = -2 \cos \phi  \sin \phi  \dd \phi $.
+dove $x_0 = a / b = Q / B$.
+Si cambia variabile nuovamente: $x = \cos ^2 \phi $, quindi $x^{1 / 2} = \cos \phi $ e $\dd x = -2 \cos \phi  \sin \phi  \dd \phi $.
 In $x=x_0$, si ha $x_0^{1  / 2} = \cos \phi _0$ e $\phi _0 = \operatorname{arccos}( x_0^{1 / 2})$; in $x=1$, si ha $\cos \phi_b = 1 $, per cui $\phi _b = 0 $.
 Svolgendo i passaggi, si ha
 \[
 	\begin{split}
-		\int _{x_0}^1 \left[ \frac{1}{x} - 1 \right] \dd x &= -2 \int _{\phi _0}^ 0 \sin^2 \phi  \dd \phi  = -2 \left[ \frac{\phi }{2} - \frac{\sin 2\phi }{4} \right] _{\phi _0}^0 = \phi _0 - \sin \phi _0 \cos \phi _0\\
+		F(x_0)\equiv \int _{x_0}^1 \left[ \frac{1}{x} - 1 \right] \dd x &= -2 \int _{\phi _0}^0 \left[ \frac{1}{\cos^2 \phi } - 1 \right] ^{1 / 2} \cos \phi  \sin \phi  \dd \phi \\
+								   &=-2 \int _{\phi _0}^ 0 \sin^2 \phi  \dd \phi  = -2 \left[ \frac{\phi }{2} - \frac{\sin 2\phi }{4} \right] _{\phi _0}^0 = \phi _0 - \sin \phi _0 \cos \phi _0\\
 								  &= \operatorname{arccos} x_0^{1 / 2}- x_0 ^{1 / 2} \left(1 - x_0\right) ^{ 1 / 2}
 	\end{split} 
 \] 
-Usando 
-\[
-\sin \phi  _0 = (1 - \cos^2\phi _0)^{1 / 2} = (1 - x_0)^{1 / 2}
-\] 
+dove si \`e usato che $\sin \phi  _0 = (1 - \cos^2\phi _0)^{1 / 2} = (1 - x_0)^{1 / 2}$ per esprimere il risultato in termini di $x_0$.
 In definitiva
 \[
-f(x_0) \equiv \int_{x_0}^{1 } \left[ \frac{1}{x} - 1 \right]  \dd x = \operatorname{arccos} x_0^{1 / 2} - x_0^{1 / 2} \left(1 - x_0^{1 / 2}\right) 
+F(x_0) = \operatorname{arccos} x_0^{1 / 2} - x_0^{1 / 2} \left(1 - x_0^{1 / 2}\right) 
 \] 
-Usando $x_0 = a / b = Q / B$ si ha $x_0 = 0.12 \div 0.15$ si pu\`o considerare $x_0 \ll 1$, tramite cui si approssima 
+Usando $x_0 = a / b = Q / B$ si ha $x_0 = 0.12 \div 0.15$, per cui si pu\`o considerare $x_0 \ll 1$ e, di conseguenza, approssimare
 \[
-f(x_0) \simeq \frac{\pi}{2} - 2 \sqrt{\frac{Q}{B}} 
+F(x_0) \simeq \frac{\pi}{2} - 2 \sqrt{\frac{Q}{B}}
 \] 
-Mettendo tutto insieme, si ricava 
+In questo modo, il fattore di Gamow \`e
+\begin{equation}
+	G = \frac{\sqrt{2mQ} }{\hbar }b \int _{x_0}^1 \sqrt{\frac{1}{x} - 1}  \dd x \simeq \frac{\sqrt{2mQ} }{\hbar }b \left(\frac{\pi}{2} - 2 \sqrt{\frac{Q}{B}} \right) 
+\end{equation}
+Avendo ottenuto il fattore di Gamow, ora si vuole calcolare la vita media
 \[
-		\lambda = \tau ^{-1} = f p = \frac{c}{a} \sqrt{\frac{2 (Q+V_0)}{mc^2}}  e^{- 2 G}\\
+		\lambda = \tau ^{-1} = f P = \frac{c}{a} \sqrt{\frac{2 (Q+V_0)}{mc^2}}  e^{- 2 G}\\
 \] 
-Per trovarne l'espressione, si ha
+Per trovarne l'espressione, si valuta che
 \[
 	\begin{split}
 		\ln \tau  &= -\ln \left[ \frac{c}{a} \sqrt{\frac{2(Q+V_0)}{mc^2}}  \right]  + 2 G\\
 			  & = \ln \left[ \frac{a}{c} \sqrt{\frac{mc^2}{2(Q+V_0)}}  \right] + 2 \alpha  Z_\alpha  Z_r \ldots 
 	\end{split}
 \] 
-\subsubsection{Decadimento del torio}
+\subsection{Decadimento del torio}
 
 Si usa il risultato trovato per spiegare le evidenze sui decadimenti.
 Si considera che:
@@ -5845,6 +6116,12 @@ Se $I_i = 0$, allora $\ell = I_f$.
 con $\pi _ \alpha  = 1$	, per cui $\pi_i = \pi_f \left(-1\right) ^{\ell }$.
 Allora, quando $\ell $ \`e pari, padre e figlio hanno stessa parit\`a, altrimenti hanno parit\`a opposta.
 \end{enumerate}
+
+
+
+\newpage
+
+\section{Astrofisica nucleare}
 
 
 \subsection{Fusione nucleare (24/11)}
