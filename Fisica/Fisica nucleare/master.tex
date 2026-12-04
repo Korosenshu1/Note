@@ -6046,7 +6046,7 @@ Svolgendo i passaggi, si ha
 dove si \`e usato che $\sin \phi  _0 = (1 - \cos^2\phi _0)^{1 / 2} = (1 - x_0)^{1 / 2}$ per esprimere il risultato in termini di $x_0$.
 In definitiva
 \[
-F(x_0) = \operatorname{arccos} x_0^{1 / 2} - x_0^{1 / 2} \left(1 - x_0^{1 / 2}\right) 
+F(x_0) = \operatorname{arccos} x_0^{1 / 2} - x_0^{1 / 2} \left(1 - x_0\right) ^{1 / 2}
 \] 
 Usando $x_0 = a / b = Q / B$ si ha $x_0 = 0.12 \div 0.15$, per cui si pu\`o considerare $x_0 \ll 1$ e, di conseguenza, approssimare
 \[
@@ -6060,36 +6060,54 @@ Avendo ottenuto il fattore di Gamow, ora si vuole calcolare la vita media
 \[
 		\lambda = \tau ^{-1} = f P = \frac{c}{a} \sqrt{\frac{2 (Q+V_0)}{mc^2}}  e^{- 2 G}\\
 \] 
-Per trovarne l'espressione, si valuta che
+Per trovarne l'espressione, si considera che
 \[
 	\begin{split}
-		\ln \tau  &= -\ln \left[ \frac{c}{a} \sqrt{\frac{2(Q+V_0)}{mc^2}}  \right]  + 2 G\\
-			  & = \ln \left[ \frac{a}{c} \sqrt{\frac{mc^2}{2(Q+V_0)}}  \right] + 2 \alpha  Z_\alpha  Z_r \ldots 
+		&-\ln \tau  = \ln \left[ \frac{c}{a} \sqrt{\frac{2 (Q+V_0)}{mc^2}}  \right] - 2G \implies\ln \tau = \ln \left[ \frac{a}{c} \sqrt{\frac{mc^2}{2(Q+V_0)}} \right] +2G\\
+		& \begin{split}
+			G &= \frac{\sqrt{2mQ} }{\hbar } b \left[ \frac{\pi}{2} - 2 \sqrt{\frac{Q}{B}} \right] = \alpha Z_\alpha Z_Y \sqrt{2mc^2} \left[ \frac{\pi}{2}\frac{1}{\sqrt{Q} }- \frac{2}{\sqrt{B} } \right] 
+		\end{split}	   
 	\end{split}
 \] 
-\subsection{Decadimento del torio}
+Mettendo tutto insieme, si ottiene 
+\begin{equation}
+	\ln \tau  = \ln \left[ \frac{a}{c}\sqrt{\frac{mc^2}{2(Q+V_0)}} \right] + 2 \alpha  Z_\alpha  Z_Y \sqrt{2mc^2} \left(\frac{\pi}{2} \frac{1}{\sqrt{Q} } - \frac{2}{\sqrt{B} }\right) 
+\end{equation}
+\begin{osservazione}
+Nel calcolare $\ln\tau $, nell'espressione della penetrabilit\`a della baerriera, il fattore davanti all'esponenziale vale circa $1$ (come ordine di grandezza), per cui lo si \`e trascurato nel passaggio al logaritmo.
+\end{osservazione}
 
-Si usa il risultato trovato per spiegare le evidenze sui decadimenti.
-Si considera che:
+\noindent Questo risultato ottenuto per $\tau $ \`e in grado di spiegare, a meno di qualche ordine di grandezza, l'andamento descritto dalla legge empirica di Geiger-Nuttal.
+
+\subsubsection{Decadimento del torio}
+
+Tramite la teoria sviluppata, si analizza il caso di un decadimento che produce $\ce{^{12}C}$ analogamente al decadimento $\ce{^{232}_{92}U}\to \ce{^{220}_{86}Rn} + \ce{^{12}_{6}C}$ accennato in precedenza.
+Si prendono in esame i decadimenti
+\begin{align}
+	& \ce{^{220}Th} \to  \ce{^{216}_{88}Ra + \alpha }\tag{$\tau _\alpha  = 9.7 ~\mu\text{s}$, \ $Q_\alpha  = 8.95$ MeV}\\
+	& \ce{^{220}Th} \to \ce{^{208}_{84}Po + ^{12} C}\tag{$\tau _C = 3 \times 10^{6}$~s,\ $Q_C = 32.14$ MeV}
+\end{align}
+Si vuole capire perch\'e il decadimento $\alpha $ \`e favorito, nonostante il $Q$-valore del decadimento che produce carbonio-12 \`e nettamente maggiore.
+
+Il motivo di questo fenomeno \`e spiegabile tramite due argomentazioni.
+Intanto va notato che la barriera coulombiana che deve attraversare una particella $\alpha $ \`e nettamente inferiore rispetto a quella che deve attraversare il carbonio-12; infatti
 \[
-\begin{split}
-	& \ce{^{220}Th} \to  \ce{^{216}_{88}Ra + \alpha }\\
-	& \ce{^{220}Th} \to \ce{^{208}Po + ^{12} C}
-\end{split} 
+B_\alpha = 176 \hspace{0.5cm}B_C = 504 \implies B_C \sim 3 B_\alpha 
 \] 
-con $\tau _\alpha  = 9.7 ~\mu s$, mentre $\tau _C = 3 \times 10^{6}$ s.
-Si vuole capire perch\'e il decadimento $\alpha $ \`e favorito.
-La barriera si trova essere $B_\alpha = 176$ e $B_C = 504$, quindi $B_C \sim 3 B_\alpha $.
-Un ulteriore effetto che favorisce il decadimento $\alpha $ \`e legato al fatto che, nel modello di Gamow, si \`e ipotizzato che la particella $\alpha $ fosse pronta nel nucleo per attraversare la barriera coulombiana.
-In questo senso, si introduce una probabilit\`a $w$ che questo cluster di particelle prodotto sia gi\`a pronto:
-\[
-\lambda  = w f P
-\] 
-con $0\le w \le  1$. 
-In maniera approssimativa, visti gli elementi di cui sono prodotti, si considera $w(\ce{^{12}C}) \sim \left[ w(\alpha ) \right] ^3$.
+Si ricorda, inoltre, che, secondo il modello utilizzato, il decadimento avviene quando, nel nucleo, la particella prodotto \`e gi\`a formata e riesce ad attraversare la barriera coulombiana.
+Questo significa che, oltre all'attraversamento della barriera, bisogna considerare anche la probabilit\`a che il prodotto si formi nel nucleo; a questo proposito si scrive la costante di decadimento in termini di una probabilit\`a $w$ che il cluster di particelle prodotto sia gi\`a pronto:
+\begin{equation}
+	\lambda  = w f P\, , \ w \in [0,1]
+\end{equation}
+In maniera approssimativa, visti gli elementi che compongono un nucleo di $\ce{^{12}C}$ e una particella $\alpha $, si pu\`o stimare che $w(\ce{^{12}C}) \sim \left[ w(\alpha ) \right] ^3$.
+Questo evidenzia il fatto intuitivo che sar\`a molto pi\`u probabile avere un'aggregazione di particelle a formare un nucleo di elio-4, che a formare un nucleo di carbonio-12, sfavorendo ancor pi\`u la possibilit\`a di produrre l'ultimo.
 
 
 \subsection{Struttura fine degli spettri $\alpha $}
+
+\begin{boxenv}[]
+\centering Riprendere da 1:12:00
+\end{boxenv}
 
 Visto che il decadimento $\alpha $ consiste nel prodotto di due corpi, le particelle $\alpha $ emesse hanno sempre stessa energia nello stesso decadimento, al contrario dei decadimenti $\beta $ in cui la presenza del neutrino porta uno spettro continuo.
 Riportando $\log \mathcal{N} _\alpha $ in funzione di $E_\alpha $ si osservano righe continue. 
