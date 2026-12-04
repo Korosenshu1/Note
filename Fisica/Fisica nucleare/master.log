@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.10.22)  4 DEC 2026 19:16
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.10.22)  4 DEC 2026 22:42
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -719,6 +719,10 @@ Class scrartcl Info: amsthm's \deferred@thm@head patched.
 Package: import 2020/04/01  v 6.2
 ) (/usr/share/texmf-dist/tex/latex/cancel/cancel.sty
 Package: cancel 2013/04/12 v2.2 Cancel math terms
+) (/usr/share/texmf-dist/tex/latex/base/inputenc.sty
+Package: inputenc 2024/02/08 v1.3d Input encoding file
+\inpenc@prehook=\toks52
+\inpenc@posthook=\toks53
 ) (/usr/share/texmf-dist/tex/latex/nicematrix/nicematrix.sty
 Package: nicematrix 2026/02/22 v7.7 Enhanced arrays with the help of PGF/TikZ
  (/usr/share/texmf-dist/tex/latex/tools/array.sty
@@ -728,7 +732,7 @@ Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
 \col@sep=\dimen308
 \ar@mcellbox=\box80
 \extrarowheight=\dimen309
-\NC@list=\toks52
+\NC@list=\toks54
 \extratabsurround=\skip77
 \backup@length=\skip78
 \ar@cellbox=\box81
@@ -847,18 +851,18 @@ Package: mhsetup 2021/03/18 v1.4 programming setup (MH)
 \l_MT_below_shortintertext_sep=\dimen365
 \xmathstrut@box=\box83
 \xmathstrut@dim=\dimen366
-) (/usr/share/texmf-dist/tex/latex/tools/enumerate.sty
-Package: enumerate 2023/07/04 v3.00 enumerate extensions (DPC)
-\@enLab=\toks53
 )
-(/usr/share/texmf-dist/tex/latex/braket/braket.sty) (/usr/share/texmf-dist/tex/latex/tikz-feynman/tikz-feynman.sty
+(/usr/share/texmf-dist/tex/latex/tools/enumerate.sty
+Package: enumerate 2023/07/04 v3.00 enumerate extensions (DPC)
+\@enLab=\toks55
+) (/usr/share/texmf-dist/tex/latex/braket/braket.sty) (/usr/share/texmf-dist/tex/latex/tikz-feynman/tikz-feynman.sty
 Package: tikz-feynman 2016/02/05v1.1.0Feynman diagrams with TikZ
  (/usr/share/texmf-dist/tex/generic/iftex/ifluatex.sty
 Package: ifluatex 2019/10/25 v1.5 ifluatex legacy package. Use iftex instead.
 ) (/usr/share/texmf-dist/tex/latex/pgfopts/pgfopts.sty
 Package: pgfopts 2014/07/10 v2.1a LaTeX package options with pgfkeys
-\pgfopts@list@add@a@toks=\toks54
-\pgfopts@list@add@b@toks=\toks55
+\pgfopts@list@add@a@toks=\toks56
+\pgfopts@list@add@b@toks=\toks57
 ) (/usr/share/texmf-dist/tex/latex/tikz-feynman/tikzlibraryfeynman.code.tex (/usr/share/texmf-dist/tex/generic/pgf/libraries/pgflibraryarrows.meta.code.tex
 File: pgflibraryarrows.meta.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgfarrowinset=\dimen367
@@ -902,7 +906,7 @@ Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
 Package: makecell 2009/08/03 V0.1e Managing of Tab Column Heads and Cells
 \rotheadsize=\dimen384
 \c@nlinenum=\count394
-\TeXr@lab=\toks56
+\TeXr@lab=\toks58
 ) (/usr/share/texmf-dist/tex/latex/mhchem/mhchem.sty
 Package: mhchem 2024/01/29 v4.10 for typesetting chemical formulae
  (/usr/share/texmf-dist/tex/latex/l3packages/l3keys2e/l3keys2e.sty
@@ -960,7 +964,7 @@ Language: italian 2026/01/13 v.1.5.02 Italian support for the babel system
 \it@ISOcompliance=\count404
 )) (/usr/share/texmf-dist/tex/latex/footmisc/footmisc.sty
 Package: footmisc 2025/05/09 v7.0b a miscellany of footnote facilities
-\FN@temptoken=\toks57
+\FN@temptoken=\toks59
 \footnotemargin=\dimen390
  (/usr/share/texmf-dist/tex/latex/bigfoot/perpage.sty
 Package: perpage 2014/10/25 2.0 Reset/sort counters per page
@@ -986,8 +990,8 @@ Package: setspace 2022/12/04 v6.7b set line spacing
 \c@assunzione=\count414
 \c@notazione=\count415
 \c@esercizio=\count416
-Package hyperref Info: Option `colorlinks' set `true' on input line 108.
-Package hyperref Info: Option `breaklinks' set `true' on input line 108.
+Package hyperref Info: Option `colorlinks' set `true' on input line 109.
+Package hyperref Info: Option `breaklinks' set `true' on input line 109.
 
 
 Class scrartcl Warning: Usage of package `tocloft' together
@@ -1008,7 +1012,7 @@ Class scrartcl Warning: Usage of package `tocloft' together
 (scrartcl)              `part', `chapter', `section', `subsection',
 (scrartcl)              `subsubsection', `paragraph' and `subparagraph'.
 (scrartcl)              Nevertheless, using requested
-(scrartcl)              package `tocloft' on input line 150.
+(scrartcl)              package `tocloft' on input line 151.
 
 (/usr/share/texmf-dist/tex/latex/tocloft/tocloft.sty
 Package: tocloft 2017/08/31 v2.3i parameterised ToC, etc., typesetting
@@ -1061,7 +1065,7 @@ Class scrartcl Info: loading recommended package `bookmark'.
 (scrartcl)           `bookmarkpackage=false' before \begin{document} and
 (scrartcl)           you can avoid this message adding:
 (scrartcl)             \usepackage{bookmark}
-(scrartcl)           before \begin{document} on input line 164.
+(scrartcl)           before \begin{document} on input line 165.
  (/usr/share/texmf-dist/tex/latex/bookmark/bookmark.sty
 Package: bookmark 2023-12-10 v1.31 PDF bookmarks (HO)
  (/usr/share/texmf-dist/tex/latex/bookmark/bkm-pdftex.def
@@ -1070,24 +1074,24 @@ File: bkm-pdftex.def 2023-12-10 v1.31 bookmark driver for pdfTeX and luaTeX (HO)
 )) (./master.aux)
 \openout1 = `master.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 164.
-LaTeX Font Info:    ... okay on input line 164.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 164.
-LaTeX Font Info:    ... okay on input line 164.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 164.
-LaTeX Font Info:    ... okay on input line 164.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 164.
-LaTeX Font Info:    ... okay on input line 164.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 164.
-LaTeX Font Info:    ... okay on input line 164.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 164.
-LaTeX Font Info:    ... okay on input line 164.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 164.
-LaTeX Font Info:    ... okay on input line 164.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 164.
-LaTeX Font Info:    ... okay on input line 164.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 164.
-LaTeX Font Info:    ... okay on input line 164.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 165.
+LaTeX Font Info:    ... okay on input line 165.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 165.
+LaTeX Font Info:    ... okay on input line 165.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 165.
+LaTeX Font Info:    ... okay on input line 165.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 165.
+LaTeX Font Info:    ... okay on input line 165.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 165.
+LaTeX Font Info:    ... okay on input line 165.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 165.
+LaTeX Font Info:    ... okay on input line 165.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 165.
+LaTeX Font Info:    ... okay on input line 165.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 165.
+LaTeX Font Info:    ... okay on input line 165.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 165.
+LaTeX Font Info:    ... okay on input line 165.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -1130,19 +1134,19 @@ LaTeX Font Info:    ... okay on input line 164.
 \scratchbox=\box84
 \nofMPsegments=\count421
 \nofMParguments=\count422
-\everyMPshowfont=\toks58
+\everyMPshowfont=\toks60
 \MPscratchCnt=\count423
 \MPscratchDim=\dimen393
 \MPnumerator=\count424
 \makeMPintoPDFobject=\count425
-\everyMPtoPDFconversion=\toks59
+\everyMPtoPDFconversion=\toks61
 ) (/usr/share/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
 Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
  (/usr/share/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
 File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
 ))
-Package hyperref Info: Link coloring ON on input line 164.
+Package hyperref Info: Link coloring ON on input line 165.
 
 Package pgfplots notification 'compat/show suggested version=true': document has been generated with the most recent feature set (\pgfplotsset{compat=1.18}).
 
@@ -1151,43 +1155,43 @@ Package caption Info: End \AtBeginDocument code.
 \c__nicematrix_shift_Ldots_last_row_dim=\dimen394
 \c__nicematrix_innersep_middle_dim=\dimen395
 
-Package tikz-feynman Warning: LuaTeX is required if you wish to have vertices automatically placed. You can disable this warning by setting /tikzfeynman/warn luatex=false on input line 164.
+Package tikz-feynman Warning: LuaTeX is required if you wish to have vertices automatically placed. You can disable this warning by setting /tikzfeynman/warn luatex=false on input line 165.
 
 
-Package chemgreek Info: Activating mapping `default' on line 164.
+Package chemgreek Info: Activating mapping `default' on line 165.
 
-LaTeX Info: Redefining \it@ocap on input line 164.
-LaTeX Info: Redefining \it@ccap on input line 164.
+LaTeX Info: Redefining \it@ocap on input line 165.
+LaTeX Info: Redefining \it@ccap on input line 165.
 
 File italian.ldf warning: 
 italian.ldf    With OT1 encoding guillemets are poorly faked
 italian.ldf    Use T1 encoding
 italian.ldf    or specify a font with command \CaporaliFrom
 italian.ldf    See the documentation concerning the babel-italian typesetting
-italian.ldf    on input line 164.
+italian.ldf    on input line 165.
 
 
 LaTeX Font Warning: Font shape `OT1/cmss/m/n' in size <20> not available
-(Font)              size <20.74> substituted on input line 165.
+(Font)              size <20.74> substituted on input line 166.
 
 
 LaTeX Font Warning: Font shape `OT1/cmss/m/sc' in size <12> not available
-(Font)              Font shape `OT1/cmr/m/sc' tried instead on input line 165.
+(Font)              Font shape `OT1/cmr/m/sc' tried instead on input line 166.
 
 [1
 
 {/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}]
 
 LaTeX Font Warning: Font shape `OT1/cmss/m/n' in size <15> not available
-(Font)              size <14.4> substituted on input line 167.
+(Font)              size <14.4> substituted on input line 168.
 
 
 LaTeX Font Warning: Font shape `OT1/cmss/m/sc' in size <15> not available
-(Font)              Font shape `OT1/cmr/m/sc' tried instead on input line 167.
+(Font)              Font shape `OT1/cmr/m/sc' tried instead on input line 168.
 
 
 LaTeX Font Warning: Font shape `OT1/cmr/m/sc' in size <15> not available
-(Font)              size <14.4> substituted on input line 167.
+(Font)              size <14.4> substituted on input line 168.
 
 (./master.toc
 LaTeX Font Info:    Trying to load font information for U+msa on input line 3.
@@ -1212,160 +1216,160 @@ File: ursfs.fd 1998/03/24 rsfs font definition file (jk)
  [4]
 
 LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <15> not available
-(Font)              size <14.4> substituted on input line 169.
+(Font)              size <14.4> substituted on input line 170.
 
 
 LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <20> not available
-(Font)              size <20.74> substituted on input line 169.
+(Font)              size <20.74> substituted on input line 170.
 
 
 LaTeX Font Warning: Font shape `OT1/cmr/bx/n' in size <13> not available
-(Font)              size <12> substituted on input line 177.
+(Font)              size <12> substituted on input line 178.
 
 
 LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <13> not available
-(Font)              size <12> substituted on input line 177.
+(Font)              size <12> substituted on input line 178.
 
 [5{/usr/share/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc}] [6]
-<cd1.jpg, id=274, 334.24875pt x 221.82875pt>
+<cd1.jpg, id=276, 334.24875pt x 221.82875pt>
 File: cd1.jpg Graphic file (type jpg)
 <use cd1.jpg>
-Package pdftex.def Info: cd1.jpg  used on input line 298.
+Package pdftex.def Info: cd1.jpg  used on input line 299.
 (pdftex.def)             Requested size: 187.57352pt x 124.49063pt.
  [7 <./cd1.jpg>] [8] [9]
-<BA.jpg, id=293, 394.1124pt x 277.5168pt>
+<BA.jpg, id=295, 394.1124pt x 277.5168pt>
 File: BA.jpg Graphic file (type jpg)
 <use BA.jpg>
-Package pdftex.def Info: BA.jpg  used on input line 399.
+Package pdftex.def Info: BA.jpg  used on input line 400.
 (pdftex.def)             Requested size: 229.25935pt x 161.43411pt.
  [10 <./BA.jpg>] [11] [12] [13] [14]
-<fission-yield.png, id=333, 1461.46pt x 1129.21875pt>
+<fission-yield.png, id=335, 1461.46pt x 1129.21875pt>
 File: fission-yield.png Graphic file (type png)
 <use fission-yield.png>
-Package pdftex.def Info: fission-yield.png  used on input line 567.
+Package pdftex.def Info: fission-yield.png  used on input line 568.
 (pdftex.def)             Requested size: 250.10226pt x 193.2397pt.
  [15] [16 <./fission-yield.png>]
-<stab-valley.png, id=352, 1003.75pt x 702.625pt>
+<stab-valley.png, id=354, 1003.75pt x 702.625pt>
 File: stab-valley.png Graphic file (type png)
 <use stab-valley.png>
-Package pdftex.def Info: stab-valley.png  used on input line 615.
+Package pdftex.def Info: stab-valley.png  used on input line 616.
 (pdftex.def)             Requested size: 291.78174pt x 204.2492pt.
 
-Overfull \hbox (31.86243pt too wide) in paragraph at lines 821--822
+Overfull \hbox (31.86243pt too wide) in paragraph at lines 822--823
  [][] 
  []
 
 
-Overfull \hbox (11.0195pt too wide) in paragraph at lines 978--979
+Overfull \hbox (11.0195pt too wide) in paragraph at lines 979--980
  [][] 
  []
 
 [17 <./stab-valley.png>] [18] [19] [20] [21]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 1191.
+(hyperref)                removing `math shift' on input line 1192.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\lambda' on input line 1191.
+(hyperref)                removing `\lambda' on input line 1192.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `subscript' on input line 1191.
+(hyperref)                removing `subscript' on input line 1192.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\to' on input line 1191.
+(hyperref)                removing `\to' on input line 1192.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\lambda' on input line 1191.
+(hyperref)                removing `\lambda' on input line 1192.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `subscript' on input line 1191.
+(hyperref)                removing `subscript' on input line 1192.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 1191.
+(hyperref)                removing `math shift' on input line 1192.
 
 [22] [23]
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1.10.10}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1278 \begin{equation}
+l.1279 \begin{equation}
                        \tag{{\color{orange}$\oplus$}}
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1.10.10}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1278 \begin{equation}
+l.1279 \begin{equation}
                        \tag{{\color{orange}$\oplus$}}
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1.10.10}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1278 \begin{equation}
+l.1279 \begin{equation}
                        \tag{{\color{orange}$\oplus$}}
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1.10.10}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1278 \begin{equation}
+l.1279 \begin{equation}
                        \tag{{\color{orange}$\oplus$}}
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1.10.10}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1282 \begin{equation}
+l.1283 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1.10.10}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1282 \begin{equation}
+l.1283 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1.10.10}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1282 \begin{equation}
+l.1283 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1.10.10}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1282 \begin{equation}
+l.1283 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1.10.10}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1298 \begin{equation}
+l.1299 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1.10.10}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1298 \begin{equation}
+l.1299 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1.10.10}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1298 \begin{equation}
+l.1299 \begin{equation}
                        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1.10.10}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1298 \begin{equation}
+l.1299 \begin{equation}
                         [24
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1.10.10}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.1324 
+l.1325 
        ] [25] [26] [27] [28
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1.12.1}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.1468 
+l.1469 
        
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1.12.1}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.1468 
+l.1469 
        ] [29] [30] [31] [32] [33]
-Overfull \hbox (13.60562pt too wide) in paragraph at lines 1666--1667
+Overfull \hbox (13.60562pt too wide) in paragraph at lines 1667--1668
  [][] 
  []
 
@@ -1374,269 +1378,271 @@ Overfull \hbox (13.60562pt too wide) in paragraph at lines 1666--1667
 LaTeX Warning: `!h' float specifier changed to `!ht'.
 
 [40] [41] [42] [43] [44] [45] [46] [47] [48]
-Overfull \hbox (34.41171pt too wide) detected at line 2238
+Overfull \hbox (34.41171pt too wide) detected at line 2239
 []
  []
 
 
-Overfull \hbox (27.37506pt too wide) detected at line 2238
+Overfull \hbox (27.37506pt too wide) detected at line 2239
 []
  []
 
 [49] [50] [51] [52] [53] [54] [55] [56] [57]
-<sigma-np.png, id=656, 699.61375pt x 337.26pt>
+<sigma-np.png, id=658, 699.61375pt x 337.26pt>
 File: sigma-np.png Graphic file (type png)
 <use sigma-np.png>
-Package pdftex.def Info: sigma-np.png  used on input line 2858.
+Package pdftex.def Info: sigma-np.png  used on input line 2859.
 (pdftex.def)             Requested size: 208.41644pt x 100.4686pt.
  [58
 pdfTeX warning (ext4): destination with the same identifier (name{equation.3.3.6}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.2860 \end{center}
+l.2861 \end{center}
                    ] [59 <./sigma-np.png>] [60] [61] [62] [63]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 3189.
+(hyperref)                removing `math shift' on input line 3190.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\Psi' on input line 3189.
+(hyperref)                removing `\Psi' on input line 3190.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 3189.
+(hyperref)                removing `math shift' on input line 3190.
 
 [64] [65] [66] [67] [68]
-Overfull \hbox (42.7581pt too wide) detected at line 3450
+Overfull \hbox (42.7581pt too wide) detected at line 3451
 []
  []
 
-<shift-swave1.png, id=749, 446.66875pt x 341.275pt>
+<shift-swave1.png, id=751, 446.66875pt x 341.275pt>
 File: shift-swave1.png Graphic file (type png)
 <use shift-swave1.png>
-Package pdftex.def Info: shift-swave1.png  used on input line 3469.
+Package pdftex.def Info: shift-swave1.png  used on input line 3470.
 (pdftex.def)             Requested size: 187.57352pt x 143.31369pt.
-<shift-swave2.png, id=750, 356.33125pt x 426.59375pt>
+<shift-swave2.png, id=752, 356.33125pt x 426.59375pt>
 File: shift-swave2.png Graphic file (type png)
 <use shift-swave2.png>
-Package pdftex.def Info: shift-swave2.png  used on input line 3475.
+Package pdftex.def Info: shift-swave2.png  used on input line 3476.
 (pdftex.def)             Requested size: 150.05937pt x 179.64333pt.
 [69] [70 <./shift-swave1.png> <./shift-swave2.png>] [71] [72] [73] [74] [75] [76]
-<np-cs.png, id=813, 513.92pt x 391.4625pt>
+<np-cs.png, id=815, 513.92pt x 391.4625pt>
 File: np-cs.png Graphic file (type png)
 <use np-cs.png>
-Package pdftex.def Info: np-cs.png  used on input line 3821.
+Package pdftex.def Info: np-cs.png  used on input line 3822.
 (pdftex.def)             Requested size: 150.05937pt x 114.3037pt.
  [77]
 
-Package tikz-feynman Warning: The key you tried to use '/graph drawing/node distance' requires LuaTeX. It will be ignored. on input line 3833.
+Package tikz-feynman Warning: The key you tried to use '/graph drawing/node distance' requires LuaTeX. It will be ignored. on input line 3834.
 
 
-Package tikz-feynman Warning: The key you tried to use '/graph drawing/level distance' requires LuaTeX. It will be ignored. on input line 3833.
+Package tikz-feynman Warning: The key you tried to use '/graph drawing/level distance' requires LuaTeX. It will be ignored. on input line 3834.
 
 
-Package tikz-feynman Warning: The key you tried to use '/graph drawing/sibling distance' requires LuaTeX. It will be ignored. on input line 3833.
+Package tikz-feynman Warning: The key you tried to use '/graph drawing/sibling distance' requires LuaTeX. It will be ignored. on input line 3834.
 
 
-Package tikz-feynman Warning: The key you tried to use '/graph drawing/node distance' requires LuaTeX. It will be ignored. on input line 3839.
+Package tikz-feynman Warning: The key you tried to use '/graph drawing/node distance' requires LuaTeX. It will be ignored. on input line 3840.
 
 
-Package tikz-feynman Warning: The key you tried to use '/graph drawing/level distance' requires LuaTeX. It will be ignored. on input line 3839.
+Package tikz-feynman Warning: The key you tried to use '/graph drawing/level distance' requires LuaTeX. It will be ignored. on input line 3840.
 
 
-Package tikz-feynman Warning: The key you tried to use '/graph drawing/sibling distance' requires LuaTeX. It will be ignored. on input line 3839.
+Package tikz-feynman Warning: The key you tried to use '/graph drawing/sibling distance' requires LuaTeX. It will be ignored. on input line 3840.
 
 
-Package tikz-feynman Warning: The key you tried to use '/graph drawing/node distance' requires LuaTeX. It will be ignored. on input line 3855.
+Package tikz-feynman Warning: The key you tried to use '/graph drawing/node distance' requires LuaTeX. It will be ignored. on input line 3856.
 
 
-Package tikz-feynman Warning: The key you tried to use '/graph drawing/level distance' requires LuaTeX. It will be ignored. on input line 3855.
+Package tikz-feynman Warning: The key you tried to use '/graph drawing/level distance' requires LuaTeX. It will be ignored. on input line 3856.
 
 
-Package tikz-feynman Warning: The key you tried to use '/graph drawing/sibling distance' requires LuaTeX. It will be ignored. on input line 3855.
+Package tikz-feynman Warning: The key you tried to use '/graph drawing/sibling distance' requires LuaTeX. It will be ignored. on input line 3856.
 
 
-Package tikz-feynman Warning: The key you tried to use '/graph drawing/node distance' requires LuaTeX. It will be ignored. on input line 3861.
+Package tikz-feynman Warning: The key you tried to use '/graph drawing/node distance' requires LuaTeX. It will be ignored. on input line 3862.
 
 
-Package tikz-feynman Warning: The key you tried to use '/graph drawing/level distance' requires LuaTeX. It will be ignored. on input line 3861.
+Package tikz-feynman Warning: The key you tried to use '/graph drawing/level distance' requires LuaTeX. It will be ignored. on input line 3862.
 
 
-Package tikz-feynman Warning: The key you tried to use '/graph drawing/sibling distance' requires LuaTeX. It will be ignored. on input line 3861.
+Package tikz-feynman Warning: The key you tried to use '/graph drawing/sibling distance' requires LuaTeX. It will be ignored. on input line 3862.
 
 [78 <./np-cs.png>] [79] [80] [81] [82] [83] [84] [85] [86] [87] [88] [89] [90] [91] [92] [93] [94] [95] [96] [97]
-<ra-z.jpg, id=953, 1304.875pt x 959.585pt>
+<ra-z.jpg, id=955, 1304.875pt x 959.585pt>
 File: ra-z.jpg Graphic file (type jpg)
 <use ra-z.jpg>
-Package pdftex.def Info: ra-z.jpg  used on input line 4692.
+Package pdftex.def Info: ra-z.jpg  used on input line 4693.
 (pdftex.def)             Requested size: 187.57352pt x 137.92828pt.
-<ion-z.jpg, id=954, 1304.875pt x 922.44624pt>
+<ion-z.jpg, id=956, 1304.875pt x 922.44624pt>
 File: ion-z.jpg Graphic file (type jpg)
 <use ion-z.jpg>
-Package pdftex.def Info: ion-z.jpg  used on input line 4698.
+Package pdftex.def Info: ion-z.jpg  used on input line 4699.
 (pdftex.def)             Requested size: 187.57352pt x 132.59006pt.
  [98 <./ra-z.jpg> <./ion-z.jpg>] [99] [100] [101] [102] [103] [104] [105] [106]
-LaTeX Font Info:    Calculating math sizes for size <15> on input line 5591.
+LaTeX Font Info:    Calculating math sizes for size <15> on input line 5592.
 
 
 LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <10.49995> not available
-(Font)              size <10.95> substituted on input line 5591.
+(Font)              size <10.95> substituted on input line 5592.
 
 
 LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <7.5> not available
-(Font)              size <7> substituted on input line 5591.
+(Font)              size <7> substituted on input line 5592.
 
 
 LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <15> not available
-(Font)              size <14.4> substituted on input line 5591.
+(Font)              size <14.4> substituted on input line 5592.
 
 
 LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <10.49995> not available
-(Font)              size <10.95> substituted on input line 5591.
+(Font)              size <10.95> substituted on input line 5592.
 
 
 LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <7.5> not available
-(Font)              size <7> substituted on input line 5591.
+(Font)              size <7> substituted on input line 5592.
 
 
 LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <15> not available
-(Font)              size <14.4> substituted on input line 5591.
+(Font)              size <14.4> substituted on input line 5592.
 
 
 LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <10.49995> not available
-(Font)              size <10.95> substituted on input line 5591.
+(Font)              size <10.95> substituted on input line 5592.
 
 
 LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <7.5> not available
-(Font)              size <7> substituted on input line 5591.
+(Font)              size <7> substituted on input line 5592.
 
 
 LaTeX Font Warning: Font shape `OT1/cmr/bx/n' in size <15> not available
-(Font)              size <14.4> substituted on input line 5591.
+(Font)              size <14.4> substituted on input line 5592.
 
 
 LaTeX Font Warning: Font shape `OT1/cmr/bx/n' in size <10.49995> not available
-(Font)              size <10.95> substituted on input line 5591.
+(Font)              size <10.95> substituted on input line 5592.
 
 
 LaTeX Font Warning: Font shape `OT1/cmr/bx/n' in size <7.5> not available
-(Font)              size <7> substituted on input line 5591.
+(Font)              size <7> substituted on input line 5592.
 
 
 LaTeX Font Warning: Font shape `U/rsfs/m/n' in size <15> not available
-(Font)              size <14.4> substituted on input line 5591.
+(Font)              size <14.4> substituted on input line 5592.
 
 
 LaTeX Font Warning: Font shape `U/rsfs/m/n' in size <10.49995> not available
-(Font)              size <10.95> substituted on input line 5591.
+(Font)              size <10.95> substituted on input line 5592.
 
 
 LaTeX Font Warning: Font shape `U/rsfs/m/n' in size <7.5> not available
-(Font)              size <7> substituted on input line 5591.
+(Font)              size <7> substituted on input line 5592.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 5591.
+(hyperref)                removing `math shift' on input line 5592.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\alpha' on input line 5591.
+(hyperref)                removing `\alpha' on input line 5592.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 5591.
+(hyperref)                removing `math shift' on input line 5592.
 
 [107]
 LaTeX Font Info:    Font shape `OT1/cmss/m/it' in size <9> not available
-(Font)              Font shape `OT1/cmss/m/sl' tried instead on input line 5668.
+(Font)              Font shape `OT1/cmss/m/sl' tried instead on input line 5669.
 
 
 LaTeX Font Warning: Font shape `OT1/cmss/bx/it' undefined
-(Font)              using `OT1/cmss/bx/n' instead on input line 5669.
+(Font)              using `OT1/cmss/bx/n' instead on input line 5670.
 
-LaTeX Font Info:    Calculating math sizes for size <13> on input line 5734.
+LaTeX Font Info:    Calculating math sizes for size <13> on input line 5735.
 
 LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <6.5> not available
-(Font)              size <6> substituted on input line 5734.
+(Font)              size <6> substituted on input line 5735.
 
 
 LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <13> not available
-(Font)              size <12> substituted on input line 5734.
+(Font)              size <12> substituted on input line 5735.
 
 
 LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <6.5> not available
-(Font)              size <6> substituted on input line 5734.
+(Font)              size <6> substituted on input line 5735.
 
 
 LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <13> not available
-(Font)              size <12> substituted on input line 5734.
+(Font)              size <12> substituted on input line 5735.
 
 
 LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <6.5> not available
-(Font)              size <6> substituted on input line 5734.
+(Font)              size <6> substituted on input line 5735.
 
 
 LaTeX Font Warning: Font shape `OT1/cmr/bx/n' in size <6.5> not available
-(Font)              size <6> substituted on input line 5734.
+(Font)              size <6> substituted on input line 5735.
 
 
 LaTeX Font Warning: Font shape `U/rsfs/m/n' in size <13> not available
-(Font)              size <12> substituted on input line 5734.
+(Font)              size <12> substituted on input line 5735.
 
 
 LaTeX Font Warning: Font shape `U/rsfs/m/n' in size <6.5> not available
-(Font)              size <6> substituted on input line 5734.
+(Font)              size <6> substituted on input line 5735.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 5734.
+(hyperref)                removing `math shift' on input line 5735.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\alpha' on input line 5734.
+(hyperref)                removing `\alpha' on input line 5735.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 5734.
+(hyperref)                removing `math shift' on input line 5735.
 
 [108] [109]
-Overfull \hbox (2.37999pt too wide) in paragraph at lines 5916--5917
+Overfull \hbox (2.37999pt too wide) in paragraph at lines 5917--5918
  [][] 
  []
 
 [110] [111] [112] [113]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 6106.
+(hyperref)                removing `math shift' on input line 6107.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\alpha' on input line 6106.
+(hyperref)                removing `\alpha' on input line 6107.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 6106.
+(hyperref)                removing `math shift' on input line 6107.
 
 [114]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 6116.
+(hyperref)                removing `math shift' on input line 6121.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\alpha' on input line 6116.
+(hyperref)                removing `\alpha' on input line 6121.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 6116.
+(hyperref)                removing `math shift' on input line 6121.
 
-[115] [116] [117] [118] [119] [120] [121] [122] [123]
-Overfull \hbox (0.99184pt too wide) detected at line 6476
+[115]
+Package pgfplots info on input line 6215: Using 'lua backend=false' for axis: ymode=log unsupported (yet).
+ [116] [117] [118] [119] [120] [121] [122] [123] [124] [125] [126]
+Overfull \hbox (0.99184pt too wide) detected at line 6636
 \OML/cmm/m/it/10.95 ^^[[]^^[[] \OT1/cmr/m/n/10.95 = \OML/cmm/m/it/10.95 ^^N[] \OT1/cmr/m/n/10.95 + \OML/cmm/m/it/10.95 i"[]^^[[] ^^[[] \OT1/cmr/m/n/10.95 = [] \OML/cmm/m/it/10.95 ^^[[]^^[[] \OT1/cmr/m/n/10.95 = \OML/cmm/m/it/10.95 i^^[[] \OT1/cmr/m/n/10.95 = \OMS/cmsy/m/n/10.95 ^^@\OML/cmm/m/it/10.95 ^^[[]^^[[] [] \OT1/cmr/m/n/10.95 = \OML/cmm/m/it/10.95 ^^[[] \OT1/cmr/m/n/10.95 + \OML/cmm/m/it/10.95 ^^[[] \OT1/cmr/m/n/10.95 + \OML/cmm/m/it/10.95 ^^[[] \OT1/cmr/m/n/10.95 = 3 \OMS/cmsy/m/n/10.95 ^^A []
  []
 
-[124] (./master.aux)
+[127] (./master.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2020/03/25>
@@ -1651,13 +1657,16 @@ LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
  ) 
 Here is how much of TeX's memory you used:
- 57368 strings out of 469504
- 1337817 string characters out of 5470378
- 2049195 words of memory out of 5000000
- 84805 multiletter control sequences out of 15000+600000
+ 57477 strings out of 469504
+ 1340045 string characters out of 5470378
+ 2050271 words of memory out of 5000000
+ 84901 multiletter control sequences out of 15000+600000
  652296 words of font info for 146 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
  124i,27n,121p,11245b,2395s stack positions out of 10000i,1000n,20000p,200000b,200000s
+
+pdfTeX warning (dest): name{Hfootnote.22} has been referenced but does not exist, replaced by a fixed one
+
 
 pdfTeX warning (dest): name{Hfootnote.21} has been referenced but does not exist, replaced by a fixed one
 
@@ -1722,11 +1731,11 @@ pdfTeX warning (dest): name{Hfootnote.2} has been referenced but does not exist,
 pdfTeX warning (dest): name{Hfootnote.1} has been referenced but does not exist, replaced by a fixed one
 
 </usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx6.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx9.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmcsc10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmex8.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmex9.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi5.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr5.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmss17.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmss8.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmss9.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmssbx10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmssi9.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy5.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pf
-b></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmti9.pfb></usr/share/texmf-dist/fonts/type1/public/esint-type1/esint10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/latxfont/line10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm7.pfb></usr/share/texmf-dist/fonts/type1/public/rsfs/rsfs10.pfb></usr/share/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb>
-Output written on master.pdf (124 pages, 3441491 bytes).
+b></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmti9.pfb></usr/share/texmf-dist/fonts/type1/public/esint-type1/esint10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/latxfont/line10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm7.pfb></usr/share/texmf-dist/fonts/type1/public/rsfs/rsfs10.pfb></usr/share/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb>
+Output written on master.pdf (127 pages, 3469385 bytes).
 PDF statistics:
- 1718 PDF objects out of 1728 (max. 8388607)
- 1477 compressed objects within 15 object streams
- 495 named destinations out of 1000 (max. 500000)
- 939 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 1755 PDF objects out of 2073 (max. 8388607)
+ 1508 compressed objects within 16 object streams
+ 505 named destinations out of 1000 (max. 500000)
+ 947 words of extra memory for PDF output out of 10000 (max. 10000000)
 

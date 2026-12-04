@@ -20,6 +20,7 @@
 \usepackage{import}
 \usepackage{cancel}
 \usepackage{caption}
+\usepackage[utf8]{inputenc}
 \usepackage{nicematrix}
 \usepackage{mathrsfs} % mathscr
 \usepackage{mathtools}
@@ -31,7 +32,7 @@
 \usepackage{makecell}
 \usepackage{tikz}
 \usepackage[version=4]{mhchem}
-\usetikzlibrary{arrows.meta, calc ,positioning, angles,quotes,patterns,patterns.meta,intersections, decorations.markings, shapes.geometric}
+\usetikzlibrary{arrows.meta, calc ,positioning, angles,quotes,patterns,patterns.meta,intersections, decorations.markings, shapes.geometric, decorations.pathmorphing}
 \usepackage[italian]{babel}
 
 
@@ -6105,35 +6106,194 @@ Questo evidenzia il fatto intuitivo che sar\`a molto pi\`u probabile avere un'ag
 
 \subsection{Struttura fine degli spettri $\alpha $}
 
-\begin{boxenv}[]
-\centering Riprendere da 1:12:00
-\end{boxenv}
+Nel sistema del centro di massa, in cui il nucleo padre \`e fermo, il
+decadimento $\alpha$ produce nello stato finale due soli corpi: il nucleo figlio e la particella $\alpha$. La conservazione dell'impulso impone che i due abbiano impulsi uguali e opposti; la conservazione dell'energia fissa allora in modo univoco il modulo di tale impulso. Ne segue che, per una data transizione, la particella $\alpha$ emessa ha \textit{sempre} la stessa energia: lo spettro \`e costituito da righe discrete.
+Ci\`o non accade, ad esempio, nel decadimento $\beta$, che produce tre corpi (nucleo figlio, elettrone e antineutrino): in questo caso le leggi di conservazione non determinano come l'energia disponibile si ripartisce fra i prodotti, e lo spettro dell'elettrone risulta continuo.
 
-Visto che il decadimento $\alpha $ consiste nel prodotto di due corpi, le particelle $\alpha $ emesse hanno sempre stessa energia nello stesso decadimento, al contrario dei decadimenti $\beta $ in cui la presenza del neutrino porta uno spettro continuo.
-Riportando $\log \mathcal{N} _\alpha $ in funzione di $E_\alpha $ si osservano righe continue. 
+Sperimentalmente, per\`o, si osserva una cosa diversa.
+Avendo a disposizione un emettitore di particelle $\alpha $, l'energia registrata per ciascuna non \`e sempre la stessa: la maggior parte si trova avere energia $E_0$, ma si possono osservare anche particelle $\alpha $ con energia $E_1^*$, $E_2^*$, eccetera.
+\begin{osservazione}
+I valori di energia che una particella $\alpha $ pu\`o avere a seguito di un decadimento \`e in un intervallo discreto.
+\end{osservazione}
 
-La spiegazione della popolazione di queste righe si pu\`o spiegare facendo uso delle regole di selezione del decadimento $\alpha $.
+\noindent Il numero di particelle $\alpha $ che si registra avere energia $E_i$ decresce esponenzialmente; di fatto, quello che si osserva \`e un andamento come quello in figura \ref{sfaph}(b).
+
 \subsubsection{Regole di selezione per il decadimento $\alpha $}
+La struttura discreta dello spettro delle particelle $\alpha $ si spiega dall'analisi delle regole di selezione del decadimento: non viene popolato sempre lo stato fondamentale del nucleo figlio, ma il decadimento pu\`o produrre un suo livello eccitato e, da questo, dipende l'energia riservata alla particella $\alpha $.
+Infatti, dopo aver registrato una particella $\alpha $ con energia $E_i^* < E_0$, si osserva anche l'emissione di fotoni la cui energia \`e proprio pari al gap $\Delta E = E_0 - E_i$.
+Le regole di selezione da tenere a mente per la descrizione del decadimento $\alpha $ sono le seguenti.
 \begin{enumerate}[(a).]
-	\item Conservazione del momento angolare.
+	\item Conservazione del momento angolare totale.
 	\[
 	\vec{I}_i = \vec{I}_f + \vec{I}_\alpha  + \vec{\ell }
 	\] 
-	Per la particella $\alpha $ si ha $I_\alpha = 0 $, quindi si ha $\vec{I}_i = \vec{I}_f + \vec{\ell }$; allora
+	con $\vec{I}_f$ momento angolare totale del nucleo figlio $Y$ e $\vec{\ell }$ momento angolare orbitale della particella $\alpha $ rispetto a $Y$.
+	La particella $\alpha $ ha spin nullo\footnote{Questo perch\'e i suoi due neutroni e due protoni sono accoppiati a zero.}, quindi $I_\alpha = 0 $, e si rimane con $\vec{I}_i = \vec{I}_f + \vec{\ell }$.
+	Allora, per le regole di somma dei momenti angolari, si ottiene che
 	\[
-	\ell  = (I_f + I_i) , \, (I_f + I_i - 1) ,\, \ldots , \, \lvert I_f - I_i \rvert 
+	\ell  = \lvert I_f-I_i \rvert ,\ldots, I_f+I_i
 	\] 
-con $\ell $ momento angolare orbitale che la particella $\alpha $ si porta via. 
-Se $I_i = 0$, allora $\ell = I_f$.
+	Nel caso pi\`u comune, cio\`e con nucleo padre pari-pari, si ha che anche $I_i = 0$, per cui l'unica possibilit\`a \`e $\ell =I_f$.
+
 \item Conservazione della parit\`a.
 
-	Si deve avere
-	\[
-	\pi_i = \pi_f \pi_\alpha  \left(-1\right) ^{\ell }
-	\] 
-con $\pi _ \alpha  = 1$	, per cui $\pi_i = \pi_f \left(-1\right) ^{\ell }$.
-Allora, quando $\ell $ \`e pari, padre e figlio hanno stessa parit\`a, altrimenti hanno parit\`a opposta.
+	Considerando che la parit\`a dello stato finale \`e data dal prodotto della parit\`a di $Y$, di quella della particella $\alpha $ e del contributo del moto orbitale relativo $(-1)^{\ell }$, la conservazione impone che $\pi_i = \pi_f \pi_\alpha  \left(-1\right) ^{\ell }$.
+Visto che $\pi_\alpha =1$, si rimane con $\pi_i = \pi_f \left(-1\right) ^{\ell }$.
+Si conclude che: $\pi_i = \pi_f \iff \ell $ \`e pari; $\pi_i = - \pi_f\iff \ell $ \`e dispari.
 \end{enumerate}
+\begin{center}
+	\begin{tikzpicture}[font=\small, >={Stealth[length=5pt]}]
+  % ---------- Colori: uno per ciascun livello finale ----------
+  \definecolor{blu}{HTML}{257DE0}
+  \definecolor{aran}{HTML}{F47230}
+  \definecolor{acqua}{HTML}{00B894}
+  \definecolor{giallo}{HTML}{F2A600}
+  \definecolor{magenta}{HTML}{EE7FAC}
+  \definecolor{testo2}{HTML}{666666}
+
+  % =============== (a) Schema dei livelli ===============
+  \node[anchor=west, font=\small\bfseries] at (-0.3,8.4) {(a) Schema di decadimento};
+  % nucleo padre
+  \draw[line width=1.2pt] (0,7.6) -- (3.4,7.6);
+  \node[anchor=south west, inner sep=2pt] at (0,7.6) {$^{238}_{\;94}$Pu \quad $0^+$};
+  \node[anchor=west, inner sep=3pt, text=testo2, font=\footnotesize] at (3.4,7.6) {$T_{1/2}=87.7$ a};
+  % Q con scala interrotta
+  \draw[testo2, densely dotted] (-0.75,0) -- (5.4,0);
+  \draw[testo2, densely dotted] (-0.75,7.6) -- (0,7.6);
+  \draw[testo2, <-] (-0.55,0) -- (-0.55,2.55);
+  \draw[testo2, ->] (-0.55,3.05) -- (-0.55,7.6);
+  \draw[testo2, decorate, decoration={zigzag, amplitude=1.2pt, segment length=3pt}] (-0.55,2.55) -- (-0.55,3.05);
+  \node[rotate=90, anchor=south, text=testo2, font=\footnotesize, align=center] at (-0.6,1.3) {$Q=5.59$ MeV};
+  \node[rotate=90, anchor=south, text=testo2, font=\scriptsize] at (-0.6,5.4) {(scala interrotta)};
+  % livello 0^+
+  \draw[line width=0.9pt] (5.4,0.000) -- (9.2,0.000);
+  \node[anchor=west, inner sep=2pt] at (9.2,0.000) {$0^+$\quad 0 keV};
+  \draw[blu, line width=1.1pt, ->] (0.5,7.6) -- (5.42,0.020);
+  \node[anchor=south west, inner sep=1.5pt, font=\scriptsize] at (5.45,0.000) {$\ell=0$,\; $72\,\%$};
+  % livello 2^+
+  \draw[line width=0.9pt] (5.4,0.435) -- (9.2,0.435);
+  \node[anchor=west, inner sep=2pt] at (9.2,0.435) {$2^+$\quad 43.5 keV};
+  \draw[aran, line width=1.1pt, ->] (1.1,7.6) -- (5.42,0.455);
+  \node[anchor=south west, inner sep=1.5pt, font=\scriptsize] at (5.45,0.435) {$\ell=2$,\; $28\,\%$};
+  % livello 4^+
+  \draw[line width=0.9pt] (5.4,1.435) -- (9.2,1.435);
+  \node[anchor=west, inner sep=2pt] at (9.2,1.435) {$4^+$\quad 143.51 keV};
+  \draw[acqua, line width=1.1pt, ->] (1.7,7.6) -- (5.42,1.455);
+  \node[anchor=south west, inner sep=1.5pt, font=\scriptsize] at (5.45,1.435) {$\ell=4$,\; $9\times10^{-4}$};
+  % livello 6^+
+  \draw[line width=0.9pt] (5.4,2.966) -- (9.2,2.966);
+  \node[anchor=west, inner sep=2pt] at (9.2,2.966) {$6^+$\quad 296.6 keV};
+  \draw[giallo, line width=1.1pt, ->] (2.3,7.6) -- (5.42,2.986);
+  \node[anchor=south west, inner sep=1.5pt, font=\scriptsize] at (5.45,2.966) {$\ell=6$,\; $5\times10^{-5}$};
+  % livello 8^+
+  \draw[line width=0.9pt] (5.4,4.990) -- (9.2,4.990);
+  \node[anchor=west, inner sep=2pt] at (9.2,4.990) {$8^+$\quad 499 keV};
+  \draw[magenta, line width=1.1pt, ->] (2.9,7.6) -- (5.42,5.010);
+  \node[anchor=south west, inner sep=1.5pt, font=\scriptsize] at (5.45,4.990) {$\ell=8$,\; $7\times10^{-8}$};
+  \draw[testo2, line width=0.6pt, ->, decorate, decoration={snake, amplitude=1pt, segment length=4pt, post length=4pt}] (8.95,4.990) -- (8.95,2.966);
+  \node[anchor=east, inner sep=1pt, font=\scriptsize, text=testo2] at (8.899999999999999,3.978) {202};
+  \draw[testo2, line width=0.6pt, ->, decorate, decoration={snake, amplitude=1pt, segment length=4pt, post length=4pt}] (8.55,2.966) -- (8.55,1.435);
+  \node[anchor=east, inner sep=1pt, font=\scriptsize, text=testo2] at (8.5,2.201) {153};
+  \draw[testo2, line width=0.6pt, ->, decorate, decoration={snake, amplitude=1pt, segment length=4pt, post length=4pt}] (8.15,1.435) -- (8.15,0.435);
+  \node[anchor=east, inner sep=1pt, font=\scriptsize, text=testo2] at (8.1,0.935) {100};
+  \draw[testo2, line width=0.6pt, ->, decorate, decoration={snake, amplitude=1pt, segment length=4pt, post length=4pt}] (7.75,0.435) -- (7.75,0.000);
+  \node[anchor=east, inner sep=1pt, font=\scriptsize, text=testo2] at (7.7,0.217) {44};
+  \node[anchor=north, font=\scriptsize, text=testo2, align=center] at (8.35,-0.15) {cascata $\gamma$ E2 (keV)};
+  \node[anchor=north, inner sep=2pt] at (6.25,-0.15) {$^{234}_{\;92}$U};
+
+  % =============== (b) Spettro delle alpha ===============
+  \node[anchor=west, font=\small\bfseries] at (-0.3,-0.95) {(b) Spettro delle particelle $\alpha$ emesse};
+  \begin{axis}[at={(0cm,-7.3cm)}, anchor=south west, width=11.2cm, height=4.6cm, scale only axis,
+      xmin=4.95, xmax=5.55, ymode=log, ymin=1e-9, ymax=40,
+      xlabel={$T_\alpha$ (MeV)}, ylabel={frazione dei decadimenti},
+      xtick={4.95,5.05,...,5.55}, xticklabel style={/pgf/number format/.cd, fixed, precision=2, zerofill},
+      ytick={1e-8,1e-6,1e-4,1e-2,1}, minor ytick={1e-7,1e-5,1e-3,1e-1},
+      axis x line*=bottom, axis y line*=left, tick align=outside,
+      tick style={black!60}, axis line style={black!70},
+      ymajorgrids, grid style={black!10},
+      every axis label/.append style={font=\small}, ticklabel style={font=\footnotesize},
+      clip=false]
+    \draw[blu, line width=2.2pt] (axis cs:5.4961,1e-9) -- (axis cs:5.4961,0.72);
+    \node[anchor=south west, inner sep=2pt, font=\footnotesize, align=center] at (axis cs:5.4961,0.72) {$\to0^+$\\[-2pt]5.496};
+    \draw[aran, line width=2.2pt] (axis cs:5.4533,1e-9) -- (axis cs:5.4533,0.28);
+    \node[anchor=south east, inner sep=2pt, font=\footnotesize, align=center] at (axis cs:5.4533,0.28) {$\to2^+$\\[-2pt]5.453};
+    \draw[acqua, line width=2.2pt] (axis cs:5.3550,1e-9) -- (axis cs:5.3550,0.0009);
+    \node[anchor=south, inner sep=2pt, font=\footnotesize, align=center] at (axis cs:5.3550,0.0009) {$\to4^+$\\[-2pt]5.355};
+    \draw[giallo, line width=2.2pt] (axis cs:5.2044,1e-9) -- (axis cs:5.2044,5e-05);
+    \node[anchor=south, inner sep=2pt, font=\footnotesize, align=center] at (axis cs:5.2044,5e-05) {$\to6^+$\\[-2pt]5.204};
+    \draw[magenta, line width=2.2pt] (axis cs:5.0054,1e-9) -- (axis cs:5.0054,7e-08);
+    \node[anchor=south, inner sep=2pt, font=\footnotesize, align=center] at (axis cs:5.0054,7e-08) {$\to8^+$\\[-2pt]5.005};
+  \end{axis}
+  % asse superiore: energia del livello finale
+  \begin{axis}[at={(0cm,-7.3cm)}, anchor=south west, width=11.2cm, height=4.6cm, scale only axis,
+      xmin=-54.87, xmax=555.38, x dir=reverse,
+      axis x line*=top, axis y line=none, ymin=0, ymax=1,
+      xtick={0,100,...,500}, tick align=outside, tick style={black!60}, axis line style={black!70},
+      xlabel={$E^*$ del livello finale di $^{234}$U (keV)}, every axis label/.append style={font=\small},
+      ticklabel style={font=\footnotesize}]
+  \end{axis}
+\end{tikzpicture}
+\captionof{figure}{Caratterizzazione dello spettro di emissione di particelle $\alpha $ a seguito del decadimento $\ce{^{238}_{94}Pu}\to \ce{^{234}_{92}U}+\alpha$, con $\tau _{1 / 2} \approx 87$~yr e $Q=5.6$ MeV.}
+\label{sfaph}
+\end{center}
+Il motivo per cui la frazione di particelle $\alpha $ emesse con momento angolare orbitale diverso da zero decresce rapidamente \`e legato al fatto che, nell'equazione di Schr\"odinger, oltre al potenziale coulombiano, figura anche il termine centrifugo $\frac{\hbar ^2 \ell (\ell +1)}{2mr^2}$.
+Per questa ragione, la barriera efficace che si genera diventa via via pi\`u alta e pi\`u larga, quindi il fattore di Gamow $G$ cresce e, essendo $P\propto e^{-2G}$, la penetrabilit\`a decresce esponenzialmente.
+L'allargamento della zona proibita, comunque, dipende anche dal fatto che, se il decadimento produce uno stato eccitato del nucleo figlio, il $Q$-valore della reazione decresce.
+
+\subsubsection{Bande rotazionali}
+Essendo il decadimento $\alpha $ un processo a due corpi, lo spettro di emissione delle particelle $\alpha $ permette di ottenere informazioni sugli stati del nucleo figlio: ogni valore dell'energia della particella $\alpha $ \`e legato univocamente all'energia dello stato eccitato del nucleo figlio.
+Per esempio, nel caso del $\ce{^{238}Pu}$ si ricava la serie dei livelli dell'$\ce{^{234}U}$ prodotto: $0$, $43.5$, $143.5$, $296.6$, $499$ keV.
+Il quesito che ci si pone ora \`e cercare di capire come sono organizzati questi livelli, cio\`e qual \`e l'organizzazione dei nucleoni che permette di restituire proprio questi valori di energia.
+Si ipotizza che gli stati eccitati siano stati di rotazione globale del nucleo, in cui l'energia \`e un'energia cinetica di rotazione che dipende solamente dal momento angolare:
+\begin{equation}
+	E_J = \frac{\hbar ^2}{2 \mathcal{I} }J (J+1)
+	\label{eq:rotore}
+\end{equation}
+dove $J$ \`e il momento angolare totale del livello e $\mathcal{I} $ \`e il \textit{momento di inerzia del nucleo}.
+Per verificare questa ipotesi, si considera l'analogia dei valori riportati nelle due colonne in tabella \ref{tab:rapporti-234U}: nel rapporto tra le energie di due livelli il momento di inerzia $\mathcal{I} $, non noto, si semplifica, e rimane un confronto con i soli valori di $J$.
+\begin{table}[htbp]
+  \centering
+  \renewcommand{\arraystretch}{1.35}
+  \begin{tabular}{@{}c c c c c@{}}
+    \toprule
+    Rapporto & Energie (keV) & Misurato & Rotore rigido & Scarto \\
+     & & $\dfrac{E_{J_n}}{E_{J_m}}$ & $\dfrac{J_n(J_n+1)}{J_m(J_m+1)}$ & \\
+    \midrule
+    $E_4/E_2$ & $143.51/43.5$  & $3.30$  & $20/6=3.33$  & $-1.0\,\%$ \\
+    $E_6/E_4$ & $296.6/143.51$ & $2.07$  & $42/20=2.10$ & $-1.6\,\%$ \\
+    $E_6/E_2$ & $296.6/43.5$   & $6.82$  & $42/6=7$     & $-2.6\,\%$ \\
+    $E_8/E_2$ & $499/43.5$     & $11.47$ & $72/6=12$    & $-4.4\,\%$ \\
+    \bottomrule
+  \end{tabular}
+  \caption{Rapporti fra le energie dei livelli $2^+,4^+,6^+,8^+$ di $^{234}$U,
+    ricavati dallo spettro $\alpha$ del $^{238}$Pu, confrontati con la previsione
+    del rotore rigido $E_J\propto J(J+1)$. Lo scarto \`e
+    $\big(E_{J_n}/E_{J_m}\big)\big/\big[J_n(J_n+1)/J_m(J_m+1)\big]-1$.}
+  \label{tab:rapporti-234U}
+\end{table}
+Gli scarti, tutti negativi e crescenti con $J$, indicano che il momento di inerzia aumenta leggermente con la rotazione (\textit{stiramento centrifugo}).
+
+Questi valori energetici, per i seguenti motivi, non sono spiegabili in termini di eccitazioni di singola particella.
+\begin{itemize}
+	\item Nei nuclei pari-pari come l'uranio-234 prodotto per decadimento del plutonio-238, l'eccitazione non pu\`o essere di particella singola perch\'e richiederebbe troppa energia: bisognerebbe rompere l'accoppiamento di una coppia di nucleoni.
+		L'energia richiesta per questo \`e di $2\Delta $, con $\Delta \approx 12 /\sqrt{A} $ MeV stimato empiricamente; nel caso dell'uranio-234, si avrebbe $2\Delta \approx 1.6$ MeV, che \`e di un fattore $3\div 40$ pi\`u grande rispetto alle energie osservate, al pi\`u dell'ordine delle centinaia di keV.
+	\item Le energie dei livelli di particella singola dipendono dagli orbitali del modello a shell, pertanto sono irregolari; anche spin e parit\`a sono ``casuali'': dipendono da quale orbitale viene occupato e possono risultare sia pari che dispari.
+		Al contrario, nel caso dell'uranio-234, si osservano stati con solo $J$ pari e $\pi=+1$ (in parte imposto dalle regole di selezione, poich\'e da un padre $0^+$ si raggiungono solo stati con $\pi=(-1)^J$); inoltre, seguono con una precisione di $1\div 4\%$ una legge del tipo $E_J\propto J(J+1)$, con un solo parametro $\mathcal{I} $ che descrive cinque livelli.
+	\item Dalla pendenza di $\hbar ^2 / 2 \mathcal{I} \approx 7.25$ keV si ricava un momento di inerzia empirico che \`e pari a circa il $56\%$ di quello di $234$ nucleoni che ruotano come fossero un corpo rigido sferico: un singolo nucleone che orbita darebbe un valore di ordini di grandezza pi\`u piccolo.
+		Questo suggerisce che, alla rotazione, partecipi gran parte del nucleo.
+\end{itemize}
+Inoltre, si possono escludere moti collettivi vibrazionali per due motivi principali:
+\begin{itemize}
+	\item per un oscillatore armonico, il rapporto $E_4 / E_2 = 2\hbar  \omega  / \hbar \omega  = 2$, mentre nel caso dell'uranio-234 si osserva $3.30$ e la previsione tramite moto rotazionale restituisce $3.33$;
+	\item in un oscillatore armonico, i livelli sono equidistanti con $\Delta E = \hbar \omega $, mentre in un rotore questa differenza cresce linearmente con $J$ e quest'ultimo andamento \`e in accordo con la progressione dei livelli energetici dell'uranio-234.
+\end{itemize}
+Infine, nei nuclei vibrazionali, il $2^+$ si trova in range energetici delle centinaia di keV o pi\`u, mentre nei rotori si trova a decine di keV.
+\begin{osservazione}
+Essendo sfericamente simmetrici, i nuclei prossimi a numeri magici presentano tipicamente eccitazioni di tipo vibrazionale: moti rotatori presumono la presenza di una deformazione permanente del nucleo, cosa non vera nel caso dei nuclei prossimi a numeri magici.
+\end{osservazione}
+
+\noindent In conclusione, la somiglianza tra i valori della tabella d\`a credito all'ipotesi che gli stati eccitati siano stati di rotazione globale del nucleo, descritti dalla \eqref{eq:rotore}.
+
 
 
 
