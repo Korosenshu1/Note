@@ -5,6 +5,7 @@
 \usepackage{amsbsy} % Bold math symbols
 \makeindex
 \usepackage{tcolorbox}
+\tcbset{shield externalize}
 \usepackage{varwidth}
 \usepackage{amsmath, amssymb}
 \usepackage{esint}
@@ -32,9 +33,9 @@
 \usepackage{makecell}
 \usepackage{tikz}
 \usepackage[version=4]{mhchem}
-\usetikzlibrary{arrows.meta, calc ,positioning, angles,quotes,patterns,patterns.meta,intersections, decorations.markings, shapes.geometric, decorations.pathmorphing}
+\usetikzlibrary{arrows.meta, calc ,positioning, angles,quotes,patterns,patterns.meta,intersections, decorations.markings, shapes.geometric, decorations.pathmorphing, external}
+\tikzexternalize[prefix=tikz-cache/]
 \usepackage[italian]{babel}
-
 
 % Font
 %\usepackage{fontspec}
@@ -392,13 +393,16 @@ In questo modo, l'espressione di $B(A,Z)$ dipende dalla massa atomica, misurabil
 	Si osserva che, per $A\gtrsim 20$, $B / A \sim \text{cost.}$; infatti $B / A \approx 8.2 \pm 0.6$ MeV.
 Questo suggerisce che la forza forte sia una forza a corto raggio.
 	In figura, \`e evidenziato un nucleo prossimo al massimo della curva: il ferro-56 \`e indicato come il pi\`u stabile, con un $B / A \approx 8.790$; in realt\`a sono pi\`u stabili il ferro-58 e nichel-62, con $B/A$ di, rispettivamente, $8.792$ e $8.795$.
+Chiamando $\mathcal{N} $ il numero di coppie di nucleoni per un atomo di numero di massa $A$, si osserva che $B\sim \mathcal{N}$, mentre per $A$ pi\`u grandi si arriva ad una saturazione. 
 	\end{minipage}
 	\hfill
 	\begin{minipage}
 		{.55\columnwidth}
 	\centering
 	\includegraphics[width=\columnwidth]{BA.jpg}
+	\captionof{figure}{Andamento di $B / A$ in funzione di $A$ ad evidenziare il nucleo pi\`u legato e le regioni di fusione e fissione.}
 	\end{minipage}
+	\label{baa}
 \end{center}
 \begin{table}[htbp]
 \centering
@@ -434,7 +438,6 @@ ${}^{238}\mathrm{U}$ & 238 & 1801.69 & 7.570 & 28203 & 0.0639 \\
 \end{tabular}
 \caption{Si elencano le energie di legame per diversi elementi, i rapporti $B / A$ e $B / \mathcal{N} $, dove $\mathcal{N} = \frac{1}{2} A(A-1) $ \`e il \textit{numero di coppie}, cio\`e quante coppie di nucleoni si possono formare a partire da un numero totale di nucleoni $A$.}
 \end{table}
-Chiamando $\mathcal{N} $ il numero di coppie di nucleoni per un atomo di numero di massa $A$, si osserva che $B\sim \mathcal{N}$, mentre per $A$ pi\`u grandi si arriva ad una saturazione. 
 Questo \`e un altro indizio importante per poter concludere che la forza forte \`e una forza a corto raggio, in quanto se i nucleoni interagissero tutti fra loro, $B $ continuerebbe a crescere con $\mathcal{N} $.
 	Dai dati sperimentali, si osserva che il rapporto $B / \mathcal{N} $ inizia a decrescere per nuclei il cui raggio si aggira nell'intervallo $2\div 3$ fm; in base a questa osservazione, si pu\`o stimare che il raggio d'azione della forza forte deve essere di circa $1$ fm.
 
@@ -6301,10 +6304,146 @@ Essendo sfericamente simmetrici, i nuclei prossimi a numeri magici presentano ti
 
 \section{Astrofisica nucleare}
 
+L'obiettivo principale sar\`a quello di spiegare come avvengono le reazioni di fusione nucleare all'interno delle stelle e, successivamente, di elencarne gli sviluppi storici.
+A questo proposito, sar\`a utile tenere a mente la regione di nuclei che fondono in figura \ref{baa}
+Si inizia con l'introdurre le reazioni di fusione che avvengono con i nuclei pi\`u semplici, per poi dare spiegare come queste possano avvenire, nonostante l'agitazione termica non fornisca, di per s\'e, energia sufficiente.
 
-\subsection{Fusione nucleare (24/11)}
+\subsection{Reazioni di fusione base}
 
+Di seguito, si elencano le fusioni pi\`u semplici che possono avvenire.
+\begin{itemize}
+	\item \textbf{Reazione pp.} 
+		La reazione in questione \`e 
+		\[
+			\ce{p + p} \to  \ce{^{2}H + e+ + \nu_e}
+		\] 
+		Il $Q$-valore di questa reazione \`e $Q = 0.42$ MeV, per\`o il positrone emesso annichila all'interno del plasma, liberando un $Q = 1.02$ MeV, per un totale di energia liberata pari a $1.44$ MeV.
+		Tuttavia, la sezione d'urto all'energia termica del Sole \`e di soli $10^{-33}$~b, con una barriera coulombiana da attraversare che \`e data da 
+		\[
+		B_{pp} = \alpha  \hbar  c \frac{1}{2R_p} \approx 900~\text{keV}
+		\] 
+		dove $R_p = 0.8$ fm.
+	\item \textbf{Reazione DD.} 
+		Questa consiste nella fusione tra due deutoni:
+		\[
+			\ce{^{2}H + ^{2}H}\to \ce{^{4}He + \gamma}
+		\] 
+		con un $Q = 23.8$ MeV.
+		Si osserva che $Q > S_n(\ce{^{4}He}),\, S_p (\ce{^{4}He})$, le quali sono rispettivamente pari a $20.58$ e $19.81$ MeV.
+		Altre reazioni che coinvolgono la fusione di due deutoni sono:
+	\begin{align}
+			&\ce{^{2}H + ^{2}H} \to \ce{^{3}He + n}\tag{$Q = 3.3$~MeV}\\
+			&\ce{^{2}H + ^{2}H} \to \ce{^{3}H + p}\tag{$Q = 4.0$~MeV}
+	\end{align}	
+	Il raggio del deutone \`e di circa $R_D = 2$~fm, quindi la barriera coulombiana da attraversare \`e 
+	\[
+	B_{DD} = \alpha  \hbar  c  \frac{1}{2R_D} \approx 360~\text{keV}
+	\] 
+\item \textbf{Reazione DT.} 
+	Si considera la reazione
+	\begin{equation}
+		\ce{^{2}H + ^{3}H} \to \ce{^{4}He + n}\tag{$Q=17.6$~MeV}
+	\end{equation}
+	L'energia cinetica con cui esce il neutrone \`e data da
+	\[
+		T_n = \frac{Q}{1 + m_n / M(\ce{^{4}He})}\approx \frac{4}{5} Q \approx 14.1~\text{MeV}
+	\] 
+\item \textbf{Reazione D-$^3$He.} 
+	La reazione \`e 
+\begin{equation}
+	\ce{^{2}H + ^{3}He} \to \ce{^{4}He + ^{1}H} \tag{$Q = 18.4$~MeV}
+\end{equation}	
+\end{itemize}
+\begin{center}
+	\begin{minipage}
+		{.45\columnwidth}
+	Si riporta un grafico delle sezioni d'urto dei vari processi in termini dell'energia.
+	Si vede che la fusione DT \`e, a parit\`a di energia, di gran lunga favorito rispetto gli altri due.
+	L'aumento della sezione d'urto di diversi ordini di grandezza tra i $10\div 100$ keV \`e strettamente legato all'effetto tunnel, fenomeno che verr\`a quantificato in seguito.
+	Fra i vari elementi, comunque, il deuterio \`e quello pi\`u abbondante, mentre il trizio \`e instabile e decade con un tempo di dimezzamento di $\tau _{1 / 2} = 12.3$ yr tramite la reazione $\ce{^{3}H} \to \ce{^{3}He + e- + \overline{\nu }_e}$, con $Q = 18.6$~MeV.
+	\end{minipage}
+	\hfill
+	\begin{minipage}
+		{.5\columnwidth}
+	\centering
+	\begin{tikzpicture}
+  \definecolor{curva}{RGB}{0,0,0}
+  % larghezza dell'area del grafico = larghezza disponibile meno lo spazio
+  % occupato a sinistra da etichetta e numeri dell'asse y
+  \pgfmathsetlengthmacro{\larghezzaassi}{\linewidth-1.5cm}
+  \pgfmathsetlengthmacro{\altezzaassi}{1.25*\larghezzaassi}
 
+  \begin{axis}[
+      scale only axis,
+      width=\larghezzaassi,
+      height=\altezzaassi,
+      xmin=0, xmax=120,
+      ymin=1e-5, ymax=10,
+      ymode=log,
+      log basis y=10,
+      xtick={20,40,60,80,100},
+      extra x ticks={120}, extra x tick labels={},
+      ytick={1e-5,1e-4,1e-3,1e-2,1e-1,1,10},
+      yticklabels={$10^{-5}$,$10^{-4}$,$10^{-3}$,$10^{-2}$,$10^{-1}$,$1$,$10$},
+      minor ytick={2e-5,3e-5,4e-5,5e-5,6e-5,7e-5,8e-5,9e-5,
+                   2e-4,3e-4,4e-4,5e-4,6e-4,7e-4,8e-4,9e-4,
+                   2e-3,3e-3,4e-3,5e-3,6e-3,7e-3,8e-3,9e-3,
+                   2e-2,3e-2,4e-2,5e-2,6e-2,7e-2,8e-2,9e-2,
+                   0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,2,3,4,5,6,7,8,9},
+      tick align=inside,
+      tick pos=both,
+      major tick length=5pt,
+      minor tick length=2.5pt,
+      ymajorgrids=true,
+      major grid style={curva, line width=0.3pt},
+      axis line style={curva, line width=0.9pt},
+      every major tick/.style={curva, line width=0.5pt},
+      every minor tick/.style={curva, line width=0.3pt},
+      tick label style={font=\scriptsize},
+      label style={font=\scriptsize},
+      xlabel={$E_d\,(\mathrm{keV})$},
+      ylabel={$\sigma\,(\mathrm{b})$},
+      xlabel style={yshift=3pt},
+      ylabel style={yshift=-4pt},
+      samples=200,
+      no markers,
+      declare function={
+        % T(d,n)4He
+        SDT(\E) = (6.927e4 + \E*(7.454e8 + \E*(2.050e6 + \E*5.2002e4)))
+                  /(1 + \E*(6.38e1 + \E*(-9.95e-1 + \E*(6.981e-5 + \E*1.728e-4))));
+        sDT(\E) = 1e-3*SDT(\E)/(\E*exp(34.3827/sqrt(\E)));
+        % D(d,p)T e D(d,n)3He
+        SDDp(\E) = 5.5576e4 + \E*(2.1054e2 + \E*(-3.2638e-2 + \E*(1.4987e-6 + \E*1.8181e-10)));
+        SDDn(\E) = 5.3701e4 + \E*(3.3027e2 + \E*(-1.2706e-1 + \E*(2.9327e-5 + \E*(-2.5151e-9))));
+        sDD(\E) = 1e-3*(SDDp(\E) + SDDn(\E))/(\E*exp(31.3970/sqrt(\E)));
+        % 3He(d,p)4He
+        SDHe(\E) = (5.7501e6 + \E*(2.5226e3 + \E*4.5566e1))
+                   /(1 + \E*(-3.1995e-3 + \E*(-8.5530e-6 + \E*5.9014e-8)));
+        sDHe(\E) = 1e-3*SDHe(\E)/(\E*exp(68.7508/sqrt(\E)));
+      },
+    ]
+
+    \addplot[curva, line width=0.8pt, domain=5.8:100]   {sDT(0.6*x)};   % D-T
+    \addplot[curva, line width=0.8pt, domain=10.35:100] {sDD(0.5*x)};   % D-D
+    \addplot[curva, line width=0.8pt, domain=29.5:100]  {sDHe(0.6*x)};  % D-3He
+
+    % etichette, nelle posizioni della figura originale
+    \begin{scope}[every node/.style={curva, font=\scriptsize, align=center, inner sep=1pt}]
+      \node at (axis cs:82,1.45)    {T(d,n)He$^4$};
+      \node at (axis cs:37,0.2)    {D-T};
+      \node at (axis cs:55,0.042)   {D(d,p)T +\\ D(d,n)He$^3$};
+      \node at (axis cs:26,5e-3)    {D-D};
+      \node at (axis cs:95,3e-3)    {He$^3$(d,p)\\He$^4$};
+    \end{scope}
+  \end{axis}
+\end{tikzpicture}
+\end{minipage}
+\end{center}
+Il trizio viene prodotto tramite i seguenti processi:
+\begin{align}
+	& \ce{n + ^{6}_{3}Li} \to  \ce{^{4}He + ^{3}H}\tag{$Q=4.8$~MeV}\\
+	& \ce{n + ^{7}_{3}Li} \to  \ce{^{4}He + ^{3}H + n}\tag{$Q=-2.5$~MeV}
+\end{align}
 Le reazioni termonucleari avvengono a temperature alte per cui la materia \`e nello stato di plasma.
 L'energia termica che si osserva \`e $E = \kappa _B T = 1$ keV, con $T \sim 10^7$ K; per\`o perch\'e la D-D possa avvenire, sono necessarie energie di $360$ keV, ma si deve considerare anche la possibilit\`a di effetto tunnel; per questa, sarebbero necessarie temperature di circa $10^9$ K.
 La temperatura del Sole \`e circa $10^7$ K.
