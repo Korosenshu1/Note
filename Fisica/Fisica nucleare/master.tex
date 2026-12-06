@@ -6444,149 +6444,695 @@ Il trizio viene prodotto tramite i seguenti processi:
 	& \ce{n + ^{6}_{3}Li} \to  \ce{^{4}He + ^{3}H}\tag{$Q=4.8$~MeV}\\
 	& \ce{n + ^{7}_{3}Li} \to  \ce{^{4}He + ^{3}H + n}\tag{$Q=-2.5$~MeV}
 \end{align}
-Le reazioni termonucleari avvengono a temperature alte per cui la materia \`e nello stato di plasma.
-L'energia termica che si osserva \`e $E = \kappa _B T = 1$ keV, con $T \sim 10^7$ K; per\`o perch\'e la D-D possa avvenire, sono necessarie energie di $360$ keV, ma si deve considerare anche la possibilit\`a di effetto tunnel; per questa, sarebbero necessarie temperature di circa $10^9$ K.
-La temperatura del Sole \`e circa $10^7$ K.
 
-L'energia termica tipica di un plasma in un reattore a fusione nucleare comprende energie $1\div 10$ keV.
+\subsection{Reazioni termonucleari nelle stelle}
 
+Le reazioni termonucleari sono indotte riscaldando il gas dei reagenti finch\'e non diventa un plasma: sono i moti termici a far urtare i nuclei.
+L'energia termica di ciascun nucleo del plasma ad una temperatura di $10^{7}$ K (temperatura del Sole) \`e di $E = \kappa _B T = 1$ keV; per\`o perch\'e la D-D possa avvenire, sono necessarie energie di $360$ keV, ossia temperature dell'ordine di $10^9$ K.
+\begin{osservazione}
+Neanche la coda della distribuzione di Boltzmann da sola basterebbe. 
+Questa va come $e^{-E / \kappa _B T}$, quindi la frazione di particelle con $E\gtrsim 900$ keV per $\kappa _B T \approx 1$ keV \`e $e^{-900}$; \`e un numero praticamente nullo anche se moltiplicato per il numero di protoni nel Sole ($\approx 10^{57}$).
+\end{osservazione}
+\subsubsection{Sezione d'urto di fusione}
 
-Si considera $a +X \to  Y + b$; la sezione d'urto di fusione si scrive come $\sigma _\text{fus} = \sigma _\text{nuc} P$, visto che, in base alle temperature osservate, questa pu\`o avvenire solamente per effetto tunenell.
-
-Per comprendere come descrivere la sezione d'urto nucleare, si considera quanto visto per lo scattering NN a bassa energia ($E\to 0$):
-\[
-	\begin{split}
-		&\sigma _{N N} (\ell =0) = \frac{4\pi}{k^2} \sin^2 \delta _0\\
-		& \Rightarrow \sigma _{\text{nuc}}\sim \frac{1}{k^2} \sim \frac{1}{v^2} \sim \frac{1}{E}\\
-		&\Rightarrow \sigma _\text{nuc} \equiv \frac{S(E)}{E}
-	\end{split}
-\] 
-dove $S(E)$ \`e una funzione debolmente dipendente dall'energia ed \`e detta \textbf{fattore astrofisico}.
-Allora
+Si considera un processo del tipo $a + X \to  Y  + b$.
+Avendo ormai appurato che il processo di fusione avviene in parte per effetto tunnel, si pu\`o scrivere direttamente
 \begin{equation}
-	\sigma _\text{fus} = \frac{S(E)}{E} e^{-2G}, \, G \simeq  \frac{\sqrt{2mE} }{\hbar } b \left(\frac{\pi}{2} - 2\sqrt{\frac{E}{B}} \right)
+	\sigma _\text{fus} = \sigma _\text{nuc} P
 \end{equation}
-dove la $E$ nel fattore di Gamow \`e il corrispondente del Q-valore della reazione.
-Le barriere nelle fusioni nucleari e le energie sono 
+dove $\sigma _\text{nuc}$ \`e la sezione d'urto del processo, mentre $P$ \`e il coefficiente di penetrabilit\`a della barriera coulombiana.
+Per ottenere un'espressione della sezione d'urto di fusione, si nota, intanto, che questi processi di fusione avvengono a basse energie ($E\to 0$), quindi si sa che la sezione d'urto nucleone-nucleone \`e data da
 \[
-B_{p p} = 900~\text{keV} \\ B_{D D} = 360~\text{keV} \hspace{1cm} \langle E \rangle _\odot = 1.35~\text{keV}
+\sigma _{NN} (\ell =0) = \frac{4\pi}{ k^2} \sin^2 \delta _0 
 \] 
-Visto che $\langle E \rangle_\odot  \ll B_{p p}$, risulta $\sqrt{E / B}  =0.03\div 0.05 \ll \pi / 2$, allora si pu\`o approssimare
+Ma allora si vede che 
 \[
-	G \simeq \frac{\sqrt{2mE}}{\hbar } b \frac{\pi }{2}
+\sigma _\text{nuc} \sim \frac{1}{k^2} \sim \frac{1}{v^2} \sim \frac{1}{E}
 \] 
-con $b = \alpha \hbar c \frac{Z_\alpha Z_X}{E}$ e $E = \frac{1}{2} mv^2$.
-Quindi
-\[
-G \simeq \pi \alpha  \frac{Z_a Z_X}{v / c}
-\] 
-e la sezione d'urto di fusione si pu\`o scrivere come
-\[
-	\sigma = \frac{S(E)}{E} e^{- \beta /\sqrt{E} } \, , \ \beta  = \pi \alpha  \sqrt{2 m c^2 } Z_a Z_X
-\] 
-L'andamento ottenuto \`e proprio quello tipico osservato nelle sezioni d'urto delle reazioni D-D, T-D, eccetera.
-
-Considerando un plasma di due specie nucleari, \`e importante il valore della sezione d'urto nucleare, ma \`e altrettanto importante il reaction rate 
+per cui si definisce $\sigma _\text{nuc} \equiv \frac{S(E)}{E}$ e, quindi
 \begin{equation}
-	E = \frac{\text{numero reazioni fusione}}{\text{Volume}\times \text{Tempo}}
+	\sigma _\text{fus} = \frac{S(E)}{E} e^{-2G}
 \end{equation}
-relativamente ad un certo processo $a + X \to  Y+b$.
-Si vuole schematizzare quello che succede, considerando due pitture differenti.
+dove $S(E)$ \`e detto \textit{fattore astrofisico}, mentre il fattore di Gamow si \`e visto essere
+\[
+G\simeq \frac{\sqrt{2mE} }{\hbar }b\left(\frac{\pi}{2} - 2 \sqrt{\frac{E}{B}} \right) 
+\] 
+dove $E$ inserita in $G$ \`e l'energia che, nel caso del decadimento $\alpha $, corrispondeva al $Q$-valore della reazione.
+\begin{osservazione}
+Mentre nella trattazione del decadimento $\alpha $ si aveva $M_\alpha \ll M_Y$, la massa ridotta era praticamente la massa del nucleo figlio; in questo caso, per\`o, le masse sono confrontabili: nel caso del processo DD, per esempio, $m = M_D / 2$.
+\end{osservazione}
+
+\noindent Ora, visto che, per esempio, $B_{pp} = 900$ keV e $B_{DD} = 360$ keV, si ha $\langle E \rangle_\odot = \kappa _B T _\odot = 1.35!\text{keV}\ll B$, motivo per cui $\sqrt{E / B} \sim 0.03 \div 0.05 \ll \pi /2$.
+Questo permette di approssimare
+\[
+G\simeq \frac{\sqrt{2mE}}{\hbar }  b \frac{\pi}{2} = \alpha  Z_a Z_X \sqrt{\frac{2m c^2}{E}} \frac{\pi}{2}
+\] 
+visto che $b = \alpha  \hbar  c \frac{Z_a Z_X}{E}$.
+\begin{osservazione}
+Usando $E = \frac{1}{2}m v^2$, si pu\`o scrivere anche $G \simeq \pi \alpha \frac{Z_a Z_X}{v / c}$.
+\end{osservazione}
+\begin{center}
+	\begin{minipage}
+		{.45\columnwidth}
+Definendo $\beta  = \pi \alpha  \sqrt{2 m c^2}  Z_a Z_X$, la sezione d'urto di fusione si pu\`o scrivere come
+\begin{equation}
+	\sigma_\text{fus} = \frac{S(E)}{E}e^{- \beta / \sqrt{E} }
+\end{equation}
+	\end{minipage}
+	\hfill
+	\begin{minipage}
+		{.5\columnwidth}
+	\centering
+	\begin{tikzpicture}[font=\footnotesize]
+  % colori (definiti qui dentro)
+  \definecolor{rossocurva}{RGB}{230,20,20}
+  \definecolor{assi}{RGB}{0,0,0}
+
+  % etichetta dell'asse verticale, come nella slide (orizzontale, a sinistra)
+  \def\etichettay{$\log\!\left(\displaystyle\frac{\sigma_{\mathrm{fus}}}{1\ \mathrm{barn}}\right)$}
+  \pgfmathsetmacro{\largetichetta}{width("\footnotesize\etichettay")}% in pt
+
+  % lunghezza dell'asse x (in cm) = larghezza disponibile
+  %   - etichetta y - 0.2 cm di distacco - 0.55 cm per la "E" a destra
+  \pgfmathsetmacro{\L}{(\linewidth - \largetichetta pt - 0.75cm)/1cm}
+  % altezza dell'asse y nelle proporzioni della slide (260/680)
+  \pgfmathsetmacro{\H}{0.382*\L}
+
+  % parametri della curva (unita' arbitrarie)
+  \pgfmathsetmacro{\betac}{10}
+  \pgfmathsetmacro{\Ezero}{0.06}   % E corrispondente all'origine dell'asse
+  \pgfmathsetmacro{\fa}{-\betac/sqrt(0.066+\Ezero) - ln(0.066+\Ezero)}
+  \pgfmathsetmacro{\fb}{-\betac/sqrt(0.824+\Ezero) - ln(0.824+\Ezero)}
+
+  \begin{scope}[x=\L cm, y=\H cm]
+    % assi (l'asse x sporge a sinistra dell'asse y, come nella slide)
+    \draw[assi, line width=0.6pt] (-0.076,0) -- (1,0)
+          node[right, inner sep=2pt] {$E$};
+    \draw[assi, line width=0.4pt] (0,-0.03) -- (0,1);
+
+    % curva: log sigma riscalato tra 0.115 e 1.085 dell'altezza dell'asse
+    \draw[rossocurva, line width=1pt, smooth, samples=120,
+          domain=0.066:0.824, variable=\u]
+      plot ({\u}, {0.115 + 0.97*((-\betac/sqrt(\u+\Ezero) - ln(\u+\Ezero)) - \fa)/(\fb - \fa)});
+
+    % etichetta dell'asse verticale
+    \node[assi, anchor=east, inner sep=0pt, xshift=-0.2cm] at (0,0.81) {\etichettay};
+  \end{scope}
+\end{tikzpicture}
+	\end{minipage}
+\end{center}
+\`E possibile scrivere $\beta $ in termini di unit\`a di massa atomica $m_u = 931.494$ MeV, in modo da poterlo calcolare rapidamente:
+\[
+\beta  = 31.29~\text{keV}^{1 /  2} \left(\frac{m}{m_u}\right) ^{1 / 2} Z_a Z_X
+\] 
+Talvolta, \`e possibile trovare scritta la sezione d'urto di fusione in termini del \textit{parametro di Sommerfeld} $\eta (E) \equiv \frac{\alpha  Z_a Z_X}{v / c}$ in modo che
+\[
+\sigma  = \frac{S(E)}{E} e^{- 2\pi \eta (E)}
+\] 
+
+\subsubsection{Reaction rate}
+
+Aldil\`a dell'importanza della sezione d'urto di un processo, altrettanta importanza \`e da attribuire al \textit{reaction rate} 
+\begin{equation}
+	R = \frac{\text{numero di reazioni di fusione}}{\text{volume}\times \text{tempo}}
+\end{equation}
+Per trovarne un'espressione, si considera prima un caso ideale e poi si estende il ragionamento a un caso realistico.
 \begin{enumerate}[(a).]
-	\item Situazione ideale.
+	\item \textit{Caso ideale.} 
+		\begin{center}
+			\begin{minipage}
+				{.45\columnwidth}
+			Si considera un insieme di nuclei $X$ fermi sul quale incide un fascio di particelle $a$ tutte alla stessa velocit\`a $v$.
+			Indicando con $n_a = N_a / V$ e $n_X = N_X / V$ le densit\`a numeriche delle due specie, il reaction rate si pu\`o scrivere come $R = n_x \sigma \Phi _a$.
+			\end{minipage}
+			\hfill
+			\begin{minipage}
+				{.45\columnwidth}
+			\centering
+			\begin{tikzpicture}
+  % colori (definiti qui dentro)
+  \definecolor{rossofascio}{RGB}{225,25,35}
+  \definecolor{blubersagli}{RGB}{10,45,170}
+  \definecolor{verdebordo}{RGB}{65,120,35}
+  \definecolor{verdecorpo}{RGB}{210,231,150}
+  \definecolor{verdefaccia}{RGB}{230,242,205}
 
-		Si indica con $\mathcal{N} = S vt$, $n_a = N_a / V$ e $n_X = N_X / V$; segue che 
-		\[
-		R = n_X \sigma \Phi _a
-		\] 
-	dove $\Phi _a$ \`e il flusso di particelle $A$ che attraversano la superficie $S$ in un certo tempo $t$, quindi
+  % unita': il disegno occupa 720 pixel della slide in orizzontale
+  \pgfmathsetmacro{\unita}{(\linewidth/1cm)/720}
+
+  \begin{scope}[x=\unita cm, y=\unita cm,
+                puntoa/.style={fill=rossofascio, draw=none},
+                puntox/.style={fill=blubersagli, draw=none}]
+
+    % ---------------- fascio di particelle a ----------------
+    \foreach \y in {257,227,195,160,127} {
+      \fill[puntoa] (62,\y)  circle (4.5);
+      \fill[puntoa] (138,\y) circle (4.5);
+    }
+    \foreach \y in {257,222,185,158,128}
+      \draw[rossofascio, line width=0.9pt, ->] (185,\y) -- (268,\y);
+    \node[rossofascio] at (155,318) {$a$};
+    \node[rossofascio] at (210,82)  {$v$};
+
+    % ---------------- cilindro dei bersagli X ----------------
+    % corpo (con la meta' destra dell'ellisse di fondo)
+    \filldraw[fill=verdecorpo, draw=verdebordo, line width=1pt]
+      (413,273) -- (708,273) arc[start angle=90, end angle=-90,
+                                 x radius=50, y radius=85.5]
+      -- (413,102) -- cycle;
+    % faccia d'ingresso, di area S
+    \filldraw[fill=verdefaccia, draw=verdebordo, line width=1pt]
+      (413,187.5) ellipse[x radius=50, y radius=85.5];
+    \node[blubersagli] at (312,330) {$S$};
+
+    % bersagli X sulla faccia d'ingresso
+    \foreach \p in {(398,247),(423,232),(380,212),(405,202),(433,192),
+                    (378,180),(407,167),(435,152),(390,143),(410,128)}
+      \fill[puntox] \p circle (5);
+    % bersagli X nel volume
+    \foreach \x/\y in {478/258,520/257,580/257,635/256,690/256,
+                       488/218,545/218,598/219,645/220,697/217,
+                       490/180,546/180,595/180,647/183,695/179,
+                       490/158,543/150,598/154,648/152,
+                       468/125,520/124,578/127,627/125,697/140}
+      \fill[puntox] (\x,\y) circle (5);
+
+    % lunghezza vt
+    \draw[rossofascio, line width=0.9pt,
+          <->] (403,288) -- (735,288);
+    \node[rossofascio] at (570,330) {$vt$};
+
+    % etichetta X con freccia ondulata verso un bersaglio
+    \node[blubersagli] at (595,30) {$X$};
+    \draw[blubersagli, line width=0.8pt, ->]
+      (593,52) .. controls (604,64) and (586,74) .. (600,86)
+               .. controls (612,96)  and (606,104) .. (622,115);
+  \end{scope}
+\end{tikzpicture}
+			\end{minipage}
+		\end{center}
+	In questa espressione, $\Phi _a$ \`e il flusso di particelle $a$ che attraversano la superficie $S$ in un tempo $t$; chiamando $\mathcal{V}  = S \cdot vt$, il flusso si pu\`o esprimere come
 	\[
-	\Phi _a = \frac{n_a \mathcal{N} }{St} = \frac{n_a vtS}{st} = n_a v
+	\Phi _a = \frac{n_a \mathcal{V} }{S\cdot t} = \frac{n_a vtS}{St} = n_a v
 	\] 
+	Si conclude che
+	\begin{equation}
+		R = n_a n_X \sigma v
+	\end{equation}
+\item \textit{Caso realistico.} 
+	In realt\`a, in un plasma, sia le particelle $a$, sia le $X$ sono in moto con velocit\`a diverse.
+	La distribuzione delle veloci\`a si descrive tramite la Maxwell-Boltzmann:
+	\[
+	f(v) = 4\pi \left(\frac{m}{2\pi \kappa _B T }\right)^{3 / 2} v^2 e^{- \frac{mv^2}{2 \kappa _B T}}
+	\] 
+	che \`e normalizzata ad $1$.
+	In questa espressione, $v \equiv \lvert \vec{v} \rvert = \lvert \vec{v}_a - \vec{v}_X \rvert $ \`e il modulo della velocit\`a relativa delle due specie.
+	Allora il reaction rate sar\`a dato da
+	\[
+	\langle R \rangle = n_a n_X \langle \sigma v \rangle = n_a n_X \int _0^{+\infty} \sigma  v f (v) \dd v
+	\] 
+	Si nota che, nel caso particolare in cui $a = X$ (per esempio nella DD), si ha $\langle R \rangle = \frac{1}{2} n_a^2 \langle \sigma v \rangle$, dove il fattore $\frac{1}{2}$ \`e per evitare doppi conteggi.
+\end{enumerate}
+\begin{center}
+	\begin{minipage}
+		{.45\columnwidth}
+	L'integrando di $\langle \sigma v \rangle$ \`e dato dal prodotto di due contributi, uno relativo alla distribuzione energetica per agitazione termica (la Maxwell-Boltzmann), uno relativo all'effetto tunnel:
+	\[
+	\langle \sigma v \rangle \propto \int_0^\infty S(E)\;
+\underbrace{e^{-E/k_B T}}_{\text{Maxwell-Boltzmann}}\;
+\underbrace{e^{-\beta/\sqrt{E}}}_{\text{tunnel}}\; dE
+	\] 
+	
+\end{minipage}
+	\hfill
+	\begin{minipage}
+		{.45\columnwidth}
+	\centering
+	\begin{tikzpicture}[line cap=round, line join=round]
+  % ---------------- colori (definiti qui dentro) ----------------
+  \definecolor{nero}{RGB}{0,0,0}
+  \definecolor{grigiopicco}{RGB}{205,205,205}
+  \definecolor{verdesv}{RGB}{0,150,60}
+
+  % ---------------- dimensioni ----------------
+  % larghezza della cornice = larghezza disponibile meno l'etichetta verticale
+  \pgfmathsetmacro{\W}{(\linewidth - 0.6cm)/1cm}
+  % altezza nelle proporzioni della slide (415/573)
+  \pgfmathsetmacro{\Hc}{0.724*\W}
+
+  % ---------------- parametri (frazioni della larghezza della cornice) -------
+  \pgfmathsetmacro{\xzero}{0.0873}   % origine delle energie
+  \pgfmathsetmacro{\Ep}{0.0227}      % picco di Maxwell-Boltzmann ("kT")
+  \pgfmathsetmacro{\pMB}{0.36}       % esponente che fissa la larghezza della coda
+  \pgfmathsetmacro{\Ezero}{0.2147}   % energia del picco di Gamow
+  \pgfmathsetmacro{\kg}{0.01525}     % fissa la larghezza del picco di Gamow
+  \pgfmathsetmacro{\bg}{2*\Ezero^1.5/\kg}
+  \pgfmathsetmacro{\Et}{0.7818}      % fine della curva di tunnel
+  \pgfmathsetmacro{\bt}{2.8}
+  \tikzset{declare function={
+    mb(\x)  = 0.77*exp(\pMB*ln((\x-\xzero)/\Ep) + \pMB*(1-(\x-\xzero)/\Ep));
+    gam(\x) = 0.62*exp(-(\x-\xzero)/\kg - \bg/sqrt(\x-\xzero) + 3*\Ezero/\kg);
+    tun(\x) = 0.71*exp(-\bt/sqrt(\x-\xzero) + \bt/sqrt(\Et));
+  }}
+
+  \begin{scope}[x=\W cm, y=\Hc cm]
+    % picco di Gamow, area ombreggiata
+    \filldraw[fill=grigiopicco, draw=nero, line width=0.8pt]
+      plot[smooth, samples=90, domain=0.189:0.505] (\x,{gam(\x)}) -- cycle;
+
+    % distribuzione di Maxwell-Boltzmann
+    \draw[nero, line width=0.8pt]
+      (\xzero,0) -- plot[smooth, samples=60, domain=0.0874:0.12] (\x,{mb(\x)})
+      -- plot[smooth, samples=80, domain=0.12:0.57] (\x,{mb(\x)});
+
+    % penetrazione della barriera Coulombiana
+    \draw[nero, line width=0.8pt]
+      plot[smooth, samples=80, domain=0.19:0.87] (\x,{tun(\x)});
+
+    % larghezza Delta E_0 a meta' altezza
+    \draw[nero, line width=0.5pt, <->] (0.2525,0.31) -- (0.3630,0.31);
+    \node[nero, font=\tiny, inner sep=1pt] at (0.3078,0.245) {$\Delta E_0$};
+
+    % cornice e tacche
+    \draw[nero, line width=1.1pt] (0,0) rectangle (1,1);
+    \draw[nero, line width=0.9pt] (0.1100,0) -- (0.1100,0.035)
+      node[pos=0, below=1pt, font=\scriptsize] {$kT$};
+    \draw[nero, line width=0.9pt] (0.3020,0) -- (0.3020,0.035)
+      node[pos=0, below=1pt, font=\scriptsize] {$E_0$};
+
+    % etichette con linee di richiamo
+    \begin{scope}[every node/.style={nero, font=\tiny, align=center,
+                                     inner sep=1pt}]
+      \node[anchor=north] at (0.27,0.975)
+        {Maxwell-Boltzmann\\distribution\\$\propto \exp(-E/kT)$};
+      \draw[nero, line width=0.4pt] (0.168,0.815) -- (0.142,0.636);
+
+      \node at (0.47,0.615) {Gamow peak};
+      \draw[nero, line width=0.4pt] (0.405,0.590) -- (0.345,0.450);
+
+      \node[align=right, anchor=north east] at (0.985,0.275)
+        {Tunneling through\\Coulomb barrier\\$\propto \exp(-\beta/E^{1/2})$};
+      \draw[nero, line width=0.4pt] (0.735,0.285) -- (0.690,0.440);
+    \end{scope}
+
+    % annotazione del docente sulla curva di tunnel
+    \node[verdesv, font=\footnotesize] at (0.79,0.78) {$\sigma v$};
+
+    % titoli degli assi
+    \node[nero, font=\scriptsize\bfseries, anchor=north east, inner sep=1pt]
+      at (1,-0.03) {Energy};
+    \node[nero, font=\scriptsize\bfseries, rotate=90, anchor=south, inner sep=3pt]
+      at (0,0.5) {Relative Probability};
+  \end{scope}
+\end{tikzpicture}
+	\end{minipage}
+\end{center}
+Usando che $\kappa _B T \approx 1 \div 3$ keV, si trova che $E_0\approx 10\div 30$ keV: il centro della distribuzione dei nuclei che fondono corrisponde alla coda della distribuzione di Maxwell-Boltzmann, con $E_0 \sim 10 \kappa _B T$.
+
+\subsection{Misura della sezione d'urto di fusione}
+
+Ricavare la sezione d'urto di fusione per energie dell'ordine dei $10\div 30$ keV \`e molto difficile: il segnale si confonde con la radiazione cosmica di fondo.
+Per misurarla, si possono adottare due diverse strategie:
+\begin{itemize}
+	\item estrapolazione del fattore astrofisico;
+	\item riduzione della radiazione di fondo.
+\end{itemize}
+Per il primo punto, si considerano i grafici (a), (b) e (c) riportati di seguito. 
+Da tutti e tre \`e evidente che, mentre la sezione d'urto decresce rapidamente a valori estremamente bassi, il fattore astrofisico per basse energie, cio\`e nel range del picco di Gamow, \`e una funzione quasi lineare e lentamente variabile con l'energia che si attesta sugli $1\div 2~\text{keV}\cdot \text{b}$.
+
+Per quanto riguarda il grafico (d), questo rappresenta il risultato di esperimenti svolti sotto il Gran Sasso che, trovandosi molti metri sotto terra, permette di schermare la radiazione di fondo in maniera tale da poter effettuare misure nella regione del picco di Gamow.
+\begin{figure}[htbp]
+\centering
+% ===== slide 24 =====
+\begin{minipage}[t]{0.48\linewidth}
+\vspace{0pt}\centering
+\begin{tikzpicture}
+  \pgfplotsset{compat=1.18}
+  \definecolor{nero}{RGB}{0,0,0}
+  \definecolor{grigiodati}{RGB}{120,120,120}
+  % dimensioni comuni ai quattro grafici (nessun ridimensionamento):
+  % riquadro totale = \linewidth x \linewidth; margini fissi per le etichette
+  \pgfmathsetlengthmacro{\W}{\linewidth-1.45cm}      % larghezza dell'area dati
+  \pgfmathsetlengthmacro{\H}{\linewidth-1.0cm}   % altezza dell'area dati
+  \begin{axis}[
+      scale only axis, width=\W, tick align=inside,
+      every tick label/.append style={font=\tiny},
+      label style={font=\scriptsize},
+      axis line style={nero, line width=0.6pt},
+      every tick/.style={nero, line width=0.5pt},
+      major tick length=4pt, minor tick length=2pt,
+      xticklabel style={/pgf/number format/1000 sep={}},
+      height=\H,
+      axis lines=left, axis line style={-},
+      xmin=0, xmax=0.72, ymin=1e-13, ymax=1e-3, ymode=log,
+      xtick={0,0.1,0.2,0.3,0.4,0.5,0.6,0.7},
+      xticklabels={0,0.10,0.20,0.30,0.40,0.50,0.60,0.70},
+      minor xtick={0.05,0.15,0.25,0.35,0.45,0.55,0.65},
+      ytick={1e-12,1e-11,1e-10,1e-9,1e-8,1e-7,1e-6,1e-5,1e-4,1e-3},
+      yticklabels={$10^{-12}$,$10^{-11}$,$10^{-10}$,$10^{-9}$,$10^{-8}$,$10^{-7}$,$10^{-6}$,$10^{-5}$,$10^{-4}$,$10^{-3}$},
+      yminorticks=false,
+      every y tick label/.append style={font=\tiny},
+      xlabel={Lab proton energy, Mev},
+      ylabel={Cross section, barns},
+      ylabel style={yshift=-3pt},
+      xlabel style={yshift=3pt},
+    ]
+    \addplot[nero, line width=0.7pt, smooth] coordinates {(0.055,4.5658e-13) (0.06,9.1813e-13) (0.065,1.7866e-12) (0.07,3.3682e-12) (0.075,6.159e-12) (0.08,1.0936e-11) (0.085,1.8877e-11) (0.09,3.1715e-11) (0.095,5.192e-11) (0.1,8.2915e-11) (0.11,1.9723e-10) (0.12196,4.9733e-10) (0.13391,1.1277e-09) (0.14587,2.336e-09) (0.15783,4.4887e-09) (0.16978,8.0801e-09) (0.18174,1.3709e-08) (0.1937,2.2056e-08) (0.20565,3.3855e-08) (0.21761,4.9876e-08) (0.22957,7.0954e-08) (0.24152,9.8063e-08) (0.25348,1.3247e-07) (0.26543,1.7596e-07) (0.27739,2.3122e-07) (0.28935,3.0242e-07) (0.3013,3.9607e-07) (0.31326,5.2258e-07) (0.32522,6.9882e-07) (0.33717,9.5288e-07) (0.34913,1.3329e-06) (0.36109,1.9244e-06) (0.37304,2.885e-06) (0.385,4.5183e-06) (0.393,6.0256e-06) (0.408,1e-05) (0.423,1.6218e-05) (0.428,2.3442e-05) (0.438,3.6308e-05) (0.444,4.6774e-05) (0.449,6.3096e-05) (0.453,9.5499e-05) (0.457,0.00012589) (0.461,0.00012023) (0.464,0.00011482) (0.469,0.00010965) (0.473,9.3325e-05) (0.478,7.7625e-05) (0.483,6.3096e-05) (0.488,4.7863e-05) (0.492,3.8905e-05) (0.495,3.4322e-05) (0.505,2.2515e-05) (0.515,1.5495e-05) (0.525,1.1313e-05) (0.535,8.6746e-06) (0.545,6.9088e-06) (0.555,5.6472e-06) (0.565,4.714e-06) (0.575,3.9674e-06) (0.585,3.3946e-06) (0.595,2.9547e-06) (0.605,2.5987e-06) (0.615,2.3256e-06) (0.625,2.0953e-06) (0.635,1.8732e-06) (0.645,1.6859e-06) (0.655,1.5346e-06) (0.665,1.393e-06) (0.675,1.2543e-06) (0.685,1.1122e-06)};
+    \addplot[only marks, mark=|, mark size=1.6pt, nero, mark options={line width=0.5pt}]
+      coordinates {(0.085,1.8877e-11) (0.09,3.1715e-11) (0.095,5.192e-11) (0.1,8.2915e-11) (0.105,1.2788e-10) (0.11,1.9723e-10) (0.115,2.9036e-10) (0.12,4.2748e-10) (0.125,6.1256e-10) (0.13,8.6265e-10) (0.14,1.6339e-09) (0.15,2.9273e-09) (0.16,4.9951e-09) (0.17,8.1581e-09) (0.19,1.9041e-08) (0.22,5.3519e-08) (0.25,1.2137e-07) (0.27,1.953e-07) (0.29,3.0691e-07) (0.3,3.8459e-07) (0.31,4.8453e-07) (0.32,6.1559e-07) (0.33,7.911e-07) (0.34,1.0316e-06) (0.35,1.369e-06) (0.36,1.8613e-06) (0.37,2.6025e-06) (0.38,3.7454e-06) (0.39,5.409e-06) (0.4,7.6325e-06) (0.41,1.0666e-05) (0.42,1.4723e-05)};
+    \node[nero, font=\scriptsize] at (axis cs:0.38,3.3e-9) {C$^{12}$(p,$\gamma$)N$^{13}$};
+    \node[nero, font=\tiny, anchor=south] at (axis cs:0.47,2.0e-4) {460 kev res.};
+  \end{axis}
+  % riquadro di ingombro identico per i quattro grafici
+  \pgfresetboundingbox
+  \pgfmathsetlengthmacro{\Wr}{\W+0.15cm}
+  \pgfmathsetlengthmacro{\Hr}{\H+0.05cm}
+  \path (-1.3cm,-0.95cm) rectangle (\Wr,\Hr);
+  % lettera per richiamare il grafico nel testo
+  % (stessa quota in tutti e quattro i grafici, cosi' le lettere restano allineate)
+  \pgfmathsetlengthmacro{\Hl}{\H+0.42cm}
+  \node[anchor=north west, inner sep=0pt, font=\small\bfseries] at (-1.3cm,\Hl) {(a)};
+\end{tikzpicture}
+\end{minipage}\hfill
+% ===== slide 25 =====
+\begin{minipage}[t]{0.48\linewidth}
+\vspace{0pt}\centering
+\begin{tikzpicture}
+  \pgfplotsset{compat=1.18}
+  \definecolor{nero}{RGB}{0,0,0}
+  \definecolor{grigiodati}{RGB}{120,120,120}
+  % dimensioni comuni ai quattro grafici (nessun ridimensionamento):
+  % riquadro totale = \linewidth x \linewidth; margini fissi per le etichette
+  \pgfmathsetlengthmacro{\W}{\linewidth-1.45cm}      % larghezza dell'area dati
+  \pgfmathsetlengthmacro{\H}{\linewidth-1.0cm}   % altezza dell'area dati
+  \begin{axis}[
+      scale only axis, width=\W, tick align=inside,
+      every tick label/.append style={font=\tiny},
+      label style={font=\scriptsize},
+      axis line style={nero, line width=0.6pt},
+      every tick/.style={nero, line width=0.5pt},
+      major tick length=4pt, minor tick length=2pt,
+      xticklabel style={/pgf/number format/1000 sep={}},
+      height=\H,
+      axis lines=left, axis line style={-},
+      xmin=0, xmax=455, ymin=1, ymax=300, ymode=log,
+      xtick={0,100,200,300,400}, minor xtick={50,150,250,350},
+      ytick={1,10,100}, yticklabels={1,10,100},
+      log ticks with fixed point,
+      xlabel={Laboratory proton energy (kev)},
+      ylabel={$S(E)$, kev barn},
+      ylabel style={yshift=-3pt},
+      xlabel style={yshift=3pt},
+    ]
+    % intervallo delle energie stellari (barre tratteggiate)
+    \draw[nero, line width=0.5pt] (axis cs:24.6,1) -- (axis cs:24.6,8) (axis cs:31.0,1) -- (axis cs:31.0,8);
+    \draw[nero, line width=0.5pt] (axis cs:52.0,1) -- (axis cs:52.0,8) (axis cs:58.5,1) -- (axis cs:58.5,8);
+    \draw[nero, line width=0.35pt] (axis cs:29.386,1) -- (axis cs:31,1.0498);
+    \draw[nero, line width=0.35pt] (axis cs:24.6,1.0572) -- (axis cs:31,1.2817);
+    \draw[nero, line width=0.35pt] (axis cs:24.6,1.2908) -- (axis cs:31,1.5649);
+    \draw[nero, line width=0.35pt] (axis cs:24.6,1.5761) -- (axis cs:31,1.9107);
+    \draw[nero, line width=0.35pt] (axis cs:24.6,1.9243) -- (axis cs:31,2.3329);
+    \draw[nero, line width=0.35pt] (axis cs:24.6,2.3495) -- (axis cs:31,2.8483);
+    \draw[nero, line width=0.35pt] (axis cs:24.6,2.8686) -- (axis cs:31,3.4777);
+    \draw[nero, line width=0.35pt] (axis cs:24.6,3.5024) -- (axis cs:31,4.2461);
+    \draw[nero, line width=0.35pt] (axis cs:24.6,4.2763) -- (axis cs:31,5.1843);
+    \draw[nero, line width=0.35pt] (axis cs:24.6,5.2212) -- (axis cs:31,6.3298);
+    \draw[nero, line width=0.35pt] (axis cs:24.6,6.3748) -- (axis cs:31,7.7284);
+    \draw[nero, line width=0.35pt] (axis cs:24.6,7.7833) -- (axis cs:25.509,7.9992);
+    \draw[nero, line width=0.35pt] (axis cs:55.929,1) -- (axis cs:58.5,1.0805);
+    \draw[nero, line width=0.35pt] (axis cs:52,1.0849) -- (axis cs:58.5,1.3192);
+    \draw[nero, line width=0.35pt] (axis cs:52,1.3246) -- (axis cs:58.5,1.6107);
+    \draw[nero, line width=0.35pt] (axis cs:52,1.6173) -- (axis cs:58.5,1.9666);
+    \draw[nero, line width=0.35pt] (axis cs:52,1.9746) -- (axis cs:58.5,2.4011);
+    \draw[nero, line width=0.35pt] (axis cs:52,2.4109) -- (axis cs:58.5,2.9317);
+    \draw[nero, line width=0.35pt] (axis cs:52,2.9436) -- (axis cs:58.5,3.5794);
+    \draw[nero, line width=0.35pt] (axis cs:52,3.594) -- (axis cs:58.5,4.3703);
+    \draw[nero, line width=0.35pt] (axis cs:52,4.3882) -- (axis cs:58.5,5.336);
+    \draw[nero, line width=0.35pt] (axis cs:52,5.3577) -- (axis cs:58.5,6.515);
+    \draw[nero, line width=0.35pt] (axis cs:52,6.5415) -- (axis cs:58.5,7.9545);
+    \draw[nero, line width=0.35pt] (axis cs:52,7.9869) -- (axis cs:52.052,7.9994);
+    \draw[nero, line width=0.5pt] (axis cs:24.6,9.6) -- (axis cs:58.5,9.6);
+    \draw[nero, line width=0.5pt] (axis cs:24.6,8.9) -- (axis cs:24.6,10.4) (axis cs:58.5,8.9) -- (axis cs:58.5,10.4);
+    \draw[nero, line width=0.4pt, ->] (axis cs:66,15) to[bend right=25] (axis cs:41,10.1);
+    \node[nero, font=\tiny, anchor=west] at (axis cs:62,15.5) {Range of stellar energies};
+    % curva
+    \addplot[nero, line width=0.7pt, smooth] coordinates {(0,1.1652) (10,1.2098) (20,1.2563) (30,1.3049) (40,1.3557) (50,1.409) (60,1.465) (70,1.524) (80,1.5863) (90,1.6523) (100,1.7224) (110,1.7969) (120,1.8765) (130,1.9618) (140,2.0534) (150,2.1521) (160,2.2589) (170,2.3748) (180,2.5013) (190,2.6397) (200,2.7919) (210,2.96) (220,3.1467) (230,3.3551) (240,3.5891) (250,3.8534) (260,4.1539) (270,4.498) (280,4.8952) (290,5.3577) (300,5.9011) (310,6.5463) (320,7.3214) (330,8.2649) (340,9.4303) (350,10.895) (360,12.772) (370,15.235) (380,18.558) (390,23.197) (400,29.955) (405,34.559) (410,40.359) (415,47.81) (420,57.602) (425,70.834) (430,89.326) (435,116.29) (440,157.82) (445,226.66)};
+    % dati di cinque esperimenti
+    \addplot[only marks, mark=triangle, mark size=1.3pt, nero] coordinates {(81.271,1.7996) (87.076,1.9874) (93.432,1.9677) (90.678,1.7433) (95.551,1.4874) (96.61,1.2842) (93.962,1.222) (106.14,1.9874) (108.79,2.1093) (110.38,1.6491) (100.85,1.5975) (126.27,1.6491) (119.92,1.7642) (115.68,1.8725)};
+    \addplot[only marks, mark=x, mark size=1.2pt, nero] coordinates {(100.32,2.7033) (115.15,2.2387) (120.97,2.0112) (113.03,1.7854)};
+    \addplot[only marks, mark=*, mark size=1.1pt, nero] coordinates {(132.63,2.4237) (128.81,1.7642) (140.57,1.6788) (145.76,1.7433) (153.81,1.8357) (160.17,1.91) (167.58,2.0926) (175,2.1774) (180.83,3.0152) (193.01,2.9209) (197.25,2.9209)};
+    \addplot[only marks, mark=triangle*, mark size=1.3pt, nero] coordinates {(211.74,2.713) (228.69,3.9496) (246.31,3.4867) (263.26,4.8823) (278.81,5.6145)};
+    \addplot[only marks, mark=diamond*, mark size=1.1pt, nero] coordinates {(295.04,5.4693) (296.48,5.8419) (303.52,6.4977) (303.52,6.0017) (311.99,7.2214) (313.43,6.6702) (319.79,7.8181) (319.79,6.9403) (328.26,8.0257) (330.38,7.616) (336.02,8.9267) (344.49,10.125) (352.97,11.459) (362.5,13.797) (370.97,15.615) (379.45,17.312) (387.92,21.279) (397.03,28.406) (404.24,34.915) (412.71,44.724) (420.76,64.838) (429.66,89.088) (436.02,139.11) (445.13,223.6)};
+    \node[nero, font=\scriptsize] at (axis cs:355,2.6) {C$^{12}$(p,$\gamma$)N$^{13}$};
+  \end{axis}
+  % riquadro di ingombro identico per i quattro grafici
+  \pgfresetboundingbox
+  \pgfmathsetlengthmacro{\Wr}{\W+0.15cm}
+  \pgfmathsetlengthmacro{\Hr}{\H+0.05cm}
+  \path (-1.3cm,-0.95cm) rectangle (\Wr,\Hr);
+  % lettera per richiamare il grafico nel testo
+  % (stessa quota in tutti e quattro i grafici, cosi' le lettere restano allineate)
+  \pgfmathsetlengthmacro{\Hl}{\H+0.42cm}
+  \node[anchor=north west, inner sep=0pt, font=\small\bfseries] at (-1.3cm,\Hl) {(b)};
+\end{tikzpicture}
+\end{minipage}
+
+\vspace{4mm}
+
+% ===== slide 26 =====
+\begin{minipage}[t]{0.48\linewidth}
+\vspace{0pt}\centering
+\begin{tikzpicture}
+  \pgfplotsset{compat=1.18}
+  \definecolor{nero}{RGB}{0,0,0}
+  \definecolor{grigiodati}{RGB}{120,120,120}
+  % dimensioni comuni ai quattro grafici (nessun ridimensionamento):
+  % riquadro totale = \linewidth x \linewidth; margini fissi per le etichette
+  \pgfmathsetlengthmacro{\W}{\linewidth-1.45cm}      % larghezza dell'area dati
+  \pgfmathsetlengthmacro{\H}{\linewidth-1.0cm}   % altezza dell'area dati
+  \pgfmathsetlengthmacro{\Hb}{0.32*\H}   % pannello S(E)
+  \pgfmathsetlengthmacro{\Ht}{\H-\Hb}    % pannello sigma
+  \pgfplotsset{pann26/.style={scale only axis, width=\W, tick align=inside,
+      every tick label/.append style={font=\tiny},
+      label style={font=\scriptsize},
+      axis line style={nero, line width=0.6pt},
+      every tick/.style={nero, line width=0.5pt},
+      major tick length=4pt, minor tick length=2pt,
+      xticklabel style={/pgf/number format/1000 sep={}},
+      xmin=0, xmax=1304,
+      xtick={0,300,600,900,1200}, minor xtick={100,200,400,500,700,800,1000,1100},
+      tick pos=both,
+      error bars/y dir=both, error bars/y explicit,
+      error bars/error bar style={nero, line width=0.4pt},
+      error bars/error mark options={draw=none}}}
+  \begin{axis}[pann26, at={(0,\Hb)}, height=\Ht,
+      ymode=log, ymin=0.2, ymax=2900,
+      ytick={1,10,100,1000}, yticklabels={$10^0$,$10^1$,$10^2$,$10^3$},
+      xticklabels={},
+      ylabel={CROSS SECTION $\sigma$ (nb)}, ylabel style={yshift=-3pt, font=\tiny},
+    ]
+    \addplot[nero, line width=0.7pt, smooth] coordinates {(100,0.225) (105,0.317) (110,0.43561) (115,0.58547) (120,0.77146) (125,0.99864) (130,1.2722) (135,1.5974) (140,1.9796) (145,2.4239) (150,2.9357) (155,3.5201) (160,4.1819) (165,4.9261) (170,5.7572) (175,6.6797) (180,7.6977) (185,8.8152) (190,10.036) (195,11.363) (200,12.8) (210,16.015) (230.19,23.952) (250.37,33.911) (270.56,45.939) (290.74,60.028) (310.93,76.124) (331.11,94.141) (351.3,113.97) (371.48,135.47) (391.67,158.5) (411.85,182.92) (432.04,208.59) (452.22,235.35) (472.41,263.06) (492.59,291.6) (512.78,320.83) (532.96,350.65) (553.15,380.94) (573.33,411.62) (593.52,442.59) (613.7,473.77) (633.89,505.11) (654.07,536.53) (674.26,568.01) (694.44,599.48) (714.63,630.92) (734.81,662.31) (755,693.63) (775.19,724.85) (795.37,755.98) (815.56,787.01) (835.74,817.95) (855.93,848.81) (876.11,879.59) (896.3,910.32) (916.48,941.01) (936.67,971.68) (956.85,1002.4) (977.04,1033.1) (997.22,1063.9) (1017.4,1094.8) (1037.6,1125.8) (1057.8,1157) (1078,1188.4) (1098.1,1220.1) (1118.3,1252) (1138.5,1284.3) (1158.7,1316.9) (1178.9,1349.9) (1199.1,1383.4) (1219.3,1417.4) (1239.4,1451.9) (1259.6,1487) (1279.8,1522.7) (1300,1559.1)};
+    \addplot[only marks, mark=*, mark size=0.8pt, nero] coordinates {(109,0.49632) +- (0,0.087173) (122,0.7878) +- (0,0.14094) (140,2.2081) +- (0,0.30158) (165,4.8558) +- (0,0.92909) (191,10.725) +- (0,1.9737) (212,16.637) +- (0,3.8299) (232,24.641) +- (0,2.9422) (256,37.432) +- (0,6.7043) (277,51.391) +- (0,6.328) (297,74.667) +- (0,10.524) (311,84.524) +- (0,20.351) (337,107.49) +- (0,12.645) (360,107.25) +- (0,16.311) (382,151.37) +- (0,16.486) (405,163.05) +- (0,22.676) (421,200.37) +- (0,22.263) (446,223.43) +- (0,25.891) (466,253.03) +- (0,29.322) (511,318.52) +- (0,31.364) (554,381.15) +- (0,53.961) (570,409.67) +- (0,49.602) (593,469.61) +- (0,65.644) (635,516.8) +- (0,65.043) (680,582.76) +- (0,63.224) (695,621.92) +- (0,77.74) (721,655.72) +- (0,87.015) (759,746.05) +- (0,94.764) (804,801.07) +- (0,107.84) (851,821.31) +- (0,106.94) (935,992.93) +- (0,141.13) (1053,1167.5) +- (0,179.85) (1099,1290.2) +- (0,185.24) (1144,1353.5) +- (0,189.42) (1217,1354.5) +- (0,168.84) (1262,1378) +- (0,181.11)};
+    \node[nero, font=\small] at (axis cs:830,65) {$^3$He$\,(\alpha,\gamma)\,^7$Be};
+  \end{axis}
+  \begin{axis}[pann26, at={(0,0)}, height=\Hb,
+      ymin=0, ymax=0.502,
+      ytick={0,0.1,0.2,0.3,0.4}, yticklabels={0.0,0.1,0.2,0.3,0.4},
+      every y tick label/.append style={font=\tiny},
+      xlabel={ENERGY \ $E_{\mathrm{c.m.}}$ (keV)}, xlabel style={yshift=3pt},
+      ylabel={$S(E)$ - FACTOR\\(keV-b)}, ylabel style={yshift=-3pt, font=\tiny, align=center},
+    ]
+    \addplot[nero, line width=0.7pt, smooth] coordinates {(0,0.30812) (20,0.30812) (40,0.30455) (60,0.30063) (80,0.29677) (100,0.29297) (120,0.28923) (140,0.28554) (160,0.28191) (180,0.27834) (200,0.27482) (220,0.27137) (240,0.26798) (260,0.26465) (280,0.26138) (300,0.25817) (320,0.25503) (340,0.25195) (360,0.24893) (380,0.24598) (400,0.2431) (420,0.24028) (440,0.23752) (460,0.23484) (480,0.23222) (500,0.22967) (520,0.22719) (540,0.22478) (560,0.22243) (580,0.22016) (600,0.21796) (620,0.21584) (640,0.21378) (660,0.2118) (680,0.20989) (700,0.20806) (720,0.2063) (740,0.20461) (760,0.20301) (780,0.20148) (800,0.20002) (820,0.19865) (840,0.19735) (860,0.19613) (880,0.19499) (900,0.19394) (920,0.19296) (940,0.19206) (960,0.19125) (980,0.19052) (1000,0.18987) (1020,0.18931) (1040,0.18883) (1060,0.18844) (1080,0.18813) (1100,0.18791) (1120,0.18778) (1140,0.18773) (1160,0.18777) (1180,0.1879) (1200,0.18812) (1220,0.18843) (1240,0.18883) (1260,0.18932) (1280,0.1899) (1300,0.19058)};
+    \addplot[only marks, mark=*, mark size=0.8pt, nero] coordinates {(109,0.353) +- (0,0.062) (122,0.2655) +- (0,0.0475) (140,0.3185) +- (0,0.0435) (165,0.277) +- (0,0.053) (191,0.288) +- (0,0.053) (212,0.2715) +- (0,0.0625) (232,0.268) +- (0,0.032) (256,0.268) +- (0,0.048) (277,0.268) +- (0,0.033) (297,0.298) +- (0,0.042) (311,0.2845) +- (0,0.0685) (337,0.272) +- (0,0.032) (360,0.217) +- (0,0.033) (382,0.2525) +- (0,0.0275) (405,0.2265) +- (0,0.0315) (421,0.2475) +- (0,0.0275) (446,0.233) +- (0,0.027) (466,0.233) +- (0,0.027) (511,0.2285) +- (0,0.0225) (554,0.2225) +- (0,0.0315) (570,0.223) +- (0,0.027) (593,0.2325) +- (0,0.0325) (635,0.2185) +- (0,0.0275) (680,0.212) +- (0,0.023) (695,0.216) +- (0,0.027) (721,0.211) +- (0,0.028) (759,0.2165) +- (0,0.0275) (804,0.208) +- (0,0.028) (851,0.192) +- (0,0.025) (935,0.197) +- (0,0.028) (1053,0.1915) +- (0,0.0295) (1099,0.1985) +- (0,0.0285) (1144,0.1965) +- (0,0.0275) (1217,0.1805) +- (0,0.0225) (1262,0.175) +- (0,0.023)};
+  \end{axis}
+  % riquadro di ingombro identico per i quattro grafici
+  \pgfresetboundingbox
+  \pgfmathsetlengthmacro{\Wr}{\W+0.15cm}
+  \pgfmathsetlengthmacro{\Hr}{\H+0.05cm}
+  \path (-1.3cm,-0.95cm) rectangle (\Wr,\Hr);
+  % lettera per richiamare il grafico nel testo
+  % (stessa quota in tutti e quattro i grafici, cosi' le lettere restano allineate)
+  \pgfmathsetlengthmacro{\Hl}{\H+0.42cm}
+  \node[anchor=north west, inner sep=0pt, font=\small\bfseries] at (-1.3cm,\Hl) {(c)};
+\end{tikzpicture}
+\end{minipage}\hfill
+% ===== slide 27 =====
+\begin{minipage}[t]{0.48\linewidth}
+\vspace{0pt}\centering
+\begin{tikzpicture}
+  \pgfplotsset{compat=1.18}
+  \definecolor{nero}{RGB}{0,0,0}
+  \definecolor{grigiodati}{RGB}{120,120,120}
+  % dimensioni comuni ai quattro grafici (nessun ridimensionamento):
+  % riquadro totale = \linewidth x \linewidth; margini fissi per le etichette
+  \pgfmathsetlengthmacro{\W}{\linewidth-1.45cm}      % larghezza dell'area dati
+  \pgfmathsetlengthmacro{\H}{\linewidth-1.0cm}   % altezza dell'area dati
+  \pgfmathsetlengthmacro{\h}{(\H-1.3cm)/2}   % altezza di ciascuno dei due grafici
+  \pgfplotsset{pann27/.style={scale only axis, width=\W, tick align=inside,
+      every tick label/.append style={font=\tiny},
+      label style={font=\tiny},
+      axis line style={nero, line width=0.6pt},
+      every tick/.style={nero, line width=0.5pt},
+      major tick length=4pt, minor tick length=2pt,
+      xticklabel style={/pgf/number format/1000 sep={}},
+      height=\h, tick pos=both, clip mode=individual,
+      xlabel style={font=\fontsize{5}{5.5}\selectfont, at={(1,0)}, anchor=north east, yshift=-5pt},
+      ylabel style={font=\fontsize{5}{5.5}\selectfont, yshift=-3pt, align=center},
+      title style={font=\fontsize{5}{6}\selectfont, yshift=-4pt},
+      every tick label/.append style={font=\fontsize{5}{5.5}\selectfont},
+      error bars/y dir=both, error bars/y explicit,
+      error bars/error bar style={line width=0.35pt},
+      error bars/error mark options={rotate=90, mark size=1pt, line width=0.35pt},
+      legend style={font=\fontsize{4}{4.5}\selectfont, draw=none, fill=none, row sep=-3pt,
+                    nodes={inner sep=1pt}},
+      legend cell align=left}}
+  % ---- D(p,gamma)3He ----
+  \begin{axis}[pann27, at={(0,\h+1.0cm)},
+      xmin=0, xmax=55.5, ymin=0, ymax=0.6,
+      xtick={0,10,20,30,40,50}, minor x tick num=4,
+      ytick={0,0.1,0.2,0.3,0.4,0.5,0.6}, yticklabels={0,0.1,0.2,0.3,0.4,0.5,0.6},
+      minor y tick num=4,
+      title={D(p,$\gamma$)$^3$He},
+      xlabel={Center Mass Energy (keV)},
+      ylabel={Astrophysical S-factor\\(eV barn)},
+    ]
+    \fill[white] (axis cs:2.6,0) -- plot[smooth] coordinates {(2.6,0.0001489) (2.7508,0.00032196) (2.9017,0.00064167) (3.0525,0.0011908) (3.2034,0.0020755) (3.3542,0.0034215) (3.5051,0.0053674) (3.6559,0.0080542) (3.8068,0.011612) (3.9576,0.016148) (4.1085,0.02173) (4.2593,0.028383) (4.4102,0.036074) (4.561,0.044717) (4.7119,0.054171) (4.8627,0.064247) (5.0136,0.074721) (5.1644,0.085338) (5.3153,0.095836) (5.4661,0.10595) (5.6169,0.11543) (5.7678,0.12406) (5.9186,0.13164) (6.0695,0.13801) (6.2203,0.14308) (6.3712,0.14677) (6.522,0.14907) (6.6729,0.14998) (6.8237,0.14956) (6.9746,0.1479) (7.1254,0.1451) (7.2763,0.14129) (7.4271,0.1366) (7.578,0.13116) (7.7288,0.12514) (7.8797,0.11866) (8.0305,0.11185) (8.1814,0.10485) (8.3322,0.097767) (8.4831,0.090698) (8.6339,0.083731) (8.7847,0.076939) (8.9356,0.070384) (9.0864,0.064113) (9.2373,0.058161) (9.3881,0.052555) (9.539,0.047309) (9.6898,0.042433) (9.8407,0.037927) (9.9915,0.033786) (10.142,0.029999) (10.293,0.026554) (10.444,0.023434) (10.595,0.020621) (10.746,0.018095) (10.897,0.015836) (11.047,0.013823) (11.198,0.012035) (11.349,0.010453) (11.5,0.0090579)} -- (axis cs:11.5,0) -- cycle;
+    \draw[nero, line width=0.25pt] (axis cs:11.001,4.2865e-05) -- (axis cs:11.316,0.010685);
+    \draw[nero, line width=0.25pt] (axis cs:9.9385,0.00010174) -- (axis cs:10.562,0.021185);
+    \draw[nero, line width=0.25pt] (axis cs:8.8757,0.00016062) -- (axis cs:9.9207,0.035499);
+    \draw[nero, line width=0.25pt] (axis cs:7.807,1.8703e-05) -- (axis cs:9.3744,0.053027);
+    \draw[nero, line width=0.25pt] (axis cs:6.7442,7.7579e-05) -- (axis cs:8.8817,0.072361);
+    \draw[nero, line width=0.25pt] (axis cs:5.6815,0.00013645) -- (axis cs:8.4304,0.093101);
+    \draw[nero, line width=0.25pt] (axis cs:4.6187,0.00019533) -- (axis cs:7.9792,0.11384);
+    \draw[nero, line width=0.25pt] (axis cs:3.55,5.3417e-05) -- (axis cs:7.5042,0.13378);
+    \draw[nero, line width=0.25pt] (axis cs:5.3133,0.095688) -- (axis cs:6.8867,0.1489);
+    \draw[nero, line width=0.25pt] (axis cs:2.8256,0.00044277) -- (axis cs:2.8375,4.1191e-05);
+    \draw[nero, line width=0.25pt] (axis cs:3.6628,0.0081316) -- (axis cs:3.9003,0.00010007);
+    \draw[nero, line width=0.25pt] (axis cs:4.209,0.025659) -- (axis cs:4.963,0.00015894);
+    \draw[nero, line width=0.25pt] (axis cs:4.6187,0.047805) -- (axis cs:6.0318,1.703e-05);
+    \draw[nero, line width=0.25pt] (axis cs:4.9749,0.071757) -- (axis cs:7.0945,7.5905e-05);
+    \draw[nero, line width=0.25pt] (axis cs:5.3193,0.096112) -- (axis cs:8.1573,0.00013478);
+    \draw[nero, line width=0.25pt] (axis cs:5.6933,0.11946) -- (axis cs:9.2201,0.00019366);
+    \draw[nero, line width=0.25pt] (axis cs:6.1386,0.1404) -- (axis cs:10.289,5.1744e-05);
+    \draw[nero, line width=0.25pt] (axis cs:6.9877,0.14769) -- (axis cs:7.9792,0.11416);
+    \draw[nero, line width=0.25pt] (axis cs:10.883,0.015973) -- (axis cs:11.352,0.00011062);
+    \draw[nero, line width=0.5pt] plot[smooth] coordinates {(2.6,0.0001489) (2.7508,0.00032196) (2.9017,0.00064167) (3.0525,0.0011908) (3.2034,0.0020755) (3.3542,0.0034215) (3.5051,0.0053674) (3.6559,0.0080542) (3.8068,0.011612) (3.9576,0.016148) (4.1085,0.02173) (4.2593,0.028383) (4.4102,0.036074) (4.561,0.044717) (4.7119,0.054171) (4.8627,0.064247) (5.0136,0.074721) (5.1644,0.085338) (5.3153,0.095836) (5.4661,0.10595) (5.6169,0.11543) (5.7678,0.12406) (5.9186,0.13164) (6.0695,0.13801) (6.2203,0.14308) (6.3712,0.14677) (6.522,0.14907) (6.6729,0.14998) (6.8237,0.14956) (6.9746,0.1479) (7.1254,0.1451) (7.2763,0.14129) (7.4271,0.1366) (7.578,0.13116) (7.7288,0.12514) (7.8797,0.11866) (8.0305,0.11185) (8.1814,0.10485) (8.3322,0.097767) (8.4831,0.090698) (8.6339,0.083731) (8.7847,0.076939) (8.9356,0.070384) (9.0864,0.064113) (9.2373,0.058161) (9.3881,0.052555) (9.539,0.047309) (9.6898,0.042433) (9.8407,0.037927) (9.9915,0.033786) (10.142,0.029999) (10.293,0.026554) (10.444,0.023434) (10.595,0.020621) (10.746,0.018095) (10.897,0.015836) (11.047,0.013823) (11.198,0.012035) (11.349,0.010453) (11.5,0.0090579)};
+    \addplot[only marks, mark=o, mark size=1.1pt, nero, line width=0.35pt]
+      coordinates {(2.7074,0.23508) +- (0,0.015) (3.4061,0.24814) +- (0,0.015) (4.0175,0.25966) +- (0,0.015) (4.6725,0.24814) +- (0,0.015) (5.3275,0.25582) +- (0,0.015) (5.6769,0.2443) +- (0,0.015) (6.4629,0.25582) +- (0,0.015) (7.0742,0.2635) +- (0,0.015) (7.8603,0.27502) +- (0,0.015) (8.7336,0.27656) +- (0,0.015) (9.607,0.26734) +- (0,0.015) (10.393,0.28655) +- (0,0.015) (11.135,0.30575) +- (0,0.015) (11.79,0.30191) +- (0,0.015) (12.445,0.28885) +- (0,0.015) (13.1,0.28271) +- (0,0.015) (13.755,0.30191) +- (0,0.015) (14.41,0.31344) +- (0,0.015) (14.847,0.33264) +- (0,0.015) (15.502,0.30191) +- (0,0.015) (16.157,0.32112) +- (0,0.015) (17.031,0.33648) +- (0,0.015) (17.686,0.33264) +- (0,0.015) (18.341,0.34801) +- (0,0.015) (18.996,0.34032) +- (0,0.015) (19.651,0.33264) +- (0,0.015) (20.175,0.33264) +- (0,0.015) (20.742,0.3096) +- (0,0.015) (21.397,0.33034) +- (0,0.015) (10.699,0.29193) +- (0,0.06) (8.6463,0.27887) +- (0,0.09)};
+    \addplot[only marks, mark=square*, mark size=1.0pt, grigiodati, mark options={fill=grigiodati}]
+      coordinates {(2.7,0.164) +- (0,0.05) (9.4,0.244) +- (0,0.02) (16.8,0.287) +- (0,0.02) (23.6,0.352) +- (0,0.03) (30.2,0.4) +- (0,0.03) (36.9,0.45) +- (0,0.03) (43.6,0.478) +- (0,0.04) (50.4,0.488) +- (0,0.04)};
+    \addplot[only marks, mark=triangle*, mark size=1.3pt, nero]
+      coordinates {(16.3,0.44) +- (0,0.08) (16.3,0.4) +- (0,0.05) (18.25,0.408) +- (0,0.05) (20.2,0.398) +- (0,0.06) (22.8,0.419) +- (0,0.06) (23.6,0.429) +- (0,0.04) (24.4,0.419) +- (0,0.06) (27.6,0.478) +- (0,0.06) (28.3,0.449) +- (0,0.04) (29.6,0.438) +- (0,0.045) (31.7,0.478) +- (0,0.04) (32.3,0.408) +- (0,0.06)};
+    \node[inner sep=0pt] at (rel axis cs:0.420,0.330) {\tikz{\pgfsetlinewidth{0.35pt}\pgfsetplotmarksize{1.1pt}\pgfuseplotmark{o}}};
+    \node[nero, anchor=west, inner sep=0pt, font=\fontsize{5}{5.5}\selectfont] at (rel axis cs:0.455,0.330) {LUNA (2000)};
+    \node[inner sep=0pt] at (rel axis cs:0.420,0.245) {\tikz{\color{grigiodati}\pgfsetplotmarksize{1.0pt}\pgfuseplotmark{square*}}};
+    \node[nero, anchor=west, inner sep=0pt, font=\fontsize{5}{5.5}\selectfont] at (rel axis cs:0.455,0.245) {Schmid et al.\ (1997)};
+    \node[inner sep=0pt] at (rel axis cs:0.420,0.160) {\tikz{\pgfsetplotmarksize{1.3pt}\pgfuseplotmark{triangle*}}};
+    \node[nero, anchor=west, inner sep=0pt, font=\fontsize{5}{5.5}\selectfont] at (rel axis cs:0.455,0.160) {Griffiths et al.\ (1963)};
+  \end{axis}
+  % ---- 3He(3He,2p)4He ----
+  \begin{axis}[pann27, at={(0,0)},
+      xmode=log, xmin=9.07, xmax=1270, ymin=0, ymax=20,
+      xtick={10,100,1000}, xticklabels={10,$10^2$,$10^3$},
+      ytick={0,4,8,12,16,20}, minor ytick={2,6,10,14,18},
+      title={$^3$He($^3$He,2p)$^4$He},
+      xlabel={Center Mass Energy (keV)},
+      ylabel={Astrophysical S-factor\\(MeV barn)},
+    ]
+    \draw[nero, line width=0.25pt] (axis cs:26.82,0.0020774) -- (axis cs:27.226,0.19083);
+    \draw[nero, line width=0.25pt] (axis cs:24.372,0.0013876) -- (axis cs:25.711,0.67252);
+    \draw[nero, line width=0.25pt] (axis cs:22.148,0.00069784) -- (axis cs:24.659,1.3482);
+    \draw[nero, line width=0.25pt] (axis cs:20.127,8.0475e-06) -- (axis cs:23.818,2.113);
+    \draw[nero, line width=0.25pt] (axis cs:18.297,0.0045614) -- (axis cs:23.035,2.8936);
+    \draw[nero, line width=0.25pt] (axis cs:16.627,0.0038716) -- (axis cs:22.194,3.6269);
+    \draw[nero, line width=0.25pt] (axis cs:15.526,0.056011) -- (axis cs:15.591,0.0035791);
+    \draw[nero, line width=0.25pt] (axis cs:16.725,0.32272) -- (axis cs:17.157,0.0028893);
+    \draw[nero, line width=0.25pt] (axis cs:17.629,0.86208) -- (axis cs:18.88,0.0021995);
+    \draw[nero, line width=0.25pt] (axis cs:18.351,1.5587) -- (axis cs:20.776,0.0015097);
+    \draw[nero, line width=0.25pt] (axis cs:19.007,2.3183) -- (axis cs:22.863,0.00081995);
+    \draw[nero, line width=0.25pt] (axis cs:19.669,3.0884) -- (axis cs:25.159,0.00013016);
+    \draw[nero, line width=0.25pt] (axis cs:20.483,3.7798) -- (axis cs:24.362,1.6039);
+    \draw[nero, line width=0.25pt] (axis cs:27.283,0.18295) -- (axis cs:27.674,0.0046835);
+    \draw[nero, line width=0.5pt] plot[smooth] coordinates {(15.5,0.053725) (15.665,0.071188) (15.833,0.09347) (16.002,0.1216) (16.172,0.15675) (16.345,0.2002) (16.52,0.25333) (16.696,0.31759) (16.874,0.39444) (17.054,0.48529) (17.236,0.59147) (17.42,0.71408) (17.606,0.85395) (17.794,1.0115) (17.984,1.1867) (18.176,1.3788) (18.37,1.5867) (18.566,1.8082) (18.764,2.0406) (18.965,2.2804) (19.167,2.5233) (19.372,2.7646) (19.579,2.999) (19.788,3.2209) (19.999,3.4246) (20.212,3.6045) (20.428,3.7556) (20.646,3.8734) (20.866,3.954) (21.089,3.9949) (21.314,3.9947) (21.542,3.953) (21.772,3.871) (22.004,3.751) (22.239,3.5964) (22.476,3.4116) (22.716,3.2019) (22.959,2.9729) (23.204,2.7305) (23.452,2.4807) (23.702,2.2292) (23.955,1.9813) (24.211,1.7415) (24.469,1.5137) (24.73,1.3011) (24.994,1.1058) (25.261,0.92914) (25.531,0.77186) (25.803,0.63387) (26.079,0.51457) (26.357,0.41288) (26.638,0.32743) (26.923,0.25662) (27.21,0.19875) (27.501,0.1521) (27.794,0.11501) (28.091,0.085914) (28.391,0.063403) (28.694,0.04622) (29,0.03328)};
+    \addplot[only marks, mark=o, mark size=1.1pt, nero, line width=0.35pt,
+             error bars/y explicit]
+      coordinates {(17.218,13.279) += (0,5.7) -= (0,9.9) (16.623,7.7722) += (0,2.8) -= (0,2.8) (18.51,7.8974) += (0,3.4) -= (0,3.4) (19.437,8.3354) += (0,2.6) -= (0,3.3) (21.432,7.7096) += (0,1.5) -= (0,1.5) (22.07,7.0839) += (0,1.5) -= (0,1.5) (23.175,7.8348) += (0,1.5) -= (0,1.5) (23.865,6.0826) += (0,1.4) -= (0,1.4) (24.575,7.0839) += (0,1.5) -= (0,1.5) (24.336,5.5194) += (0,1.2) -= (0,1.2) (21.855,6.5832) += (0,1.3) -= (0,1.3) (20.611,5.7071) += (0,1.2) -= (0,1.2) (19.437,5.2065) += (0,1.2) -= (0,1.2) (21.432,4.781) += (0,1.1) -= (0,1.1) (28.178,5.0814) += (0,0.4) -= (0,0.4) (34.261,5.0814) += (0,0.3) -= (0,0.3) (46.295,6.2829) += (0,0.4) -= (0,0.4) (54.77,6.0826) += (0,0.3) -= (0,0.3) (69.248,5.8323) += (0,0.25) -= (0,0.25) (84.197,5.6571) += (0,0.25) -= (0,0.25)};
+    \addplot[only marks, mark=square*, mark size=1.0pt, grigiodati, mark options={fill=grigiodati}]
+      coordinates {(33.598,5.7071) +- (0,0.25) (42.48,5.2065) +- (0,0.25) (49.67,5.9574) +- (0,0.25) (58.077,5.5194) +- (0,0.25) (69.248,5.582) +- (0,0.25) (80.969,5.4568) +- (0,0.25) (106.45,4.8936) +- (0,0.25) (137.25,4.831) +- (0,0.25) (170.18,4.8936) +- (0,0.25) (219.41,4.4556) +- (0,0.25) (272.04,4.6433) +- (0,0.25) (330.77,4.5807) +- (0,0.25)};
+    \addplot[only marks, mark=triangle*, mark size=1.3pt, nero]
+      coordinates {(90.159,4.8936) +- (0,0.15) (125.7,5.0188) +- (0,0.15) (154.33,5.0188) +- (0,0.15) (197.05,4.6433) +- (0,0.15) (241.94,4.7059) +- (0,0.15) (288.47,4.5181) +- (0,0.15) (340.61,4.393) +- (0,0.15) (379.27,4.5807) +- (0,0.15) (430.65,4.2678) +- (0,0.15) (518.53,3.8924) +- (0,0.15) (583.05,4.0175) +- (0,0.15) (688.43,3.8298) +- (0,0.15) (781.7,3.5795) +- (0,0.15) (878.97,3.5795) +- (0,0.15) (988.34,3.7672) +- (0,0.15) (1068.7,3.5169) +- (0,0.15)};
+    \addplot[nero, line width=0.35pt, smooth] coordinates {(9.07,5.3247) (9.8624,5.3225) (10.724,5.3201) (11.661,5.3175) (12.68,5.3147) (13.788,5.3116) (14.992,5.3083) (16.302,5.3046) (17.726,5.3007) (19.275,5.2964) (20.959,5.2918) (22.79,5.2867) (24.781,5.2813) (26.946,5.2753) (29.3,5.2689) (31.86,5.2619) (34.644,5.2543) (37.671,5.246) (40.962,5.2371) (44.541,5.2274) (48.432,5.2169) (52.663,5.2055) (57.264,5.1931) (62.267,5.1797) (67.707,5.1652) (73.623,5.1495) (80.055,5.1326) (87.049,5.1142) (94.654,5.0944) (102.92,5.0729) (111.92,5.0498) (121.69,5.0248) (132.33,4.9979) (143.89,4.9689) (156.46,4.9376) (170.13,4.904) (184.99,4.868) (201.15,4.8293) (218.73,4.7878) (237.84,4.7435) (258.62,4.6961) (281.21,4.6456) (305.78,4.592) (332.49,4.5351) (361.54,4.4749) (393.13,4.4115) (427.48,4.3449) (464.82,4.2754) (505.44,4.203) (549.59,4.1283) (597.61,4.0517) (649.82,3.9739) (706.59,3.8958) (768.33,3.8185) (835.45,3.7436) (908.45,3.6729) (987.81,3.6087) (1074.1,3.5539) (1168,3.512) (1270,3.4875)};
+    \addplot[nero, line width=0.9pt, smooth] coordinates {(9.07,10.734) (9.8624,9.8772) (10.724,9.1778) (11.661,8.6013) (12.68,8.1222) (13.788,7.721) (14.992,7.3828) (16.302,7.0959) (17.726,6.8512) (19.275,6.6414) (20.959,6.4607) (22.79,6.3042) (24.781,6.1681) (26.946,6.0493) (29.3,5.945) (31.86,5.8531) (34.644,5.7716) (37.671,5.699) (40.962,5.6339) (44.541,5.5752) (48.432,5.5218) (52.663,5.4729) (57.264,5.4277) (62.267,5.3856) (67.707,5.3459) (73.623,5.308) (80.055,5.2716) (87.049,5.2362) (94.654,5.2014) (102.92,5.1668) (111.92,5.1321) (121.69,5.097) (132.33,5.0611) (143.89,5.0243) (156.46,4.9862) (170.13,4.9465) (184.99,4.9051) (201.15,4.8618) (218.73,4.8162) (237.84,4.7683) (258.62,4.7178) (281.21,4.6645) (305.78,4.6085) (332.49,4.5494) (361.54,4.4874) (393.13,4.4224) (427.48,4.3544) (464.82,4.2835) (505.44,4.2101) (549.59,4.1344) (597.61,4.057) (649.82,3.9785) (706.59,3.8997) (768.33,3.822) (835.45,3.7466) (908.45,3.6755) (987.81,3.6109) (1074.1,3.5558) (1168,3.5137) (1270,3.489)};
+    \node[inner sep=0pt] at (rel axis cs:0.162,0.930) {\tikz{\pgfsetlinewidth{0.35pt}\pgfsetplotmarksize{1.1pt}\pgfuseplotmark{o}}};
+    \node[nero, anchor=west, inner sep=0pt, font=\fontsize{5}{5.5}\selectfont] at (rel axis cs:0.197,0.930) {LUNA (1998)};
+    \node[inner sep=0pt] at (rel axis cs:0.162,0.843) {\tikz{\color{grigiodati}\pgfsetplotmarksize{1.0pt}\pgfuseplotmark{square*}}};
+    \node[nero, anchor=west, inner sep=0pt, font=\fontsize{5}{5.5}\selectfont] at (rel axis cs:0.197,0.843) {Krauss et al.\ (1987)};
+    \node[inner sep=0pt] at (rel axis cs:0.162,0.756) {\tikz{\pgfsetplotmarksize{1.3pt}\pgfuseplotmark{triangle*}}};
+    \node[nero, anchor=west, inner sep=0pt, font=\fontsize{5}{5.5}\selectfont] at (rel axis cs:0.197,0.756) {Dwarakanath et al.\ (1971)};
+    \draw[nero, line width=0.35pt] (rel axis cs:0.142,0.669) -- (rel axis cs:0.182,0.669);
+    \node[nero, anchor=west, inner sep=0pt, font=\fontsize{5}{5.5}\selectfont] at (rel axis cs:0.197,0.669) {LUNA (1998) Bare Nuclei Fit};
+    \draw[nero, line width=0.9pt] (rel axis cs:0.142,0.582) -- (rel axis cs:0.182,0.582);
+    \node[nero, anchor=west, inner sep=0pt, font=\fontsize{5}{5.5}\selectfont] at (rel axis cs:0.197,0.582) {LUNA (1998) Shielded Nuclei Fit};
+  \end{axis}
+  % riquadro di ingombro identico per i quattro grafici
+  \pgfresetboundingbox
+  \pgfmathsetlengthmacro{\Wr}{\W+0.15cm}
+  \pgfmathsetlengthmacro{\Hr}{\H+0.15cm}
+  \path (-1.3cm,-0.95cm) rectangle (\Wr,\Hr);
+  % lettera per richiamare il grafico nel testo
+  % (stessa quota in tutti e quattro i grafici, cosi' le lettere restano allineate)
+  \pgfmathsetlengthmacro{\Hl}{\H+0.42cm}
+  \node[anchor=north west, inner sep=0pt, font=\small\bfseries] at (-1.3cm,\Hl) {(d)};
+\end{tikzpicture}
+\end{minipage}
+% Per richiamare i grafici con \ref servono didascalia ed etichetta, ad esempio:
+% \caption{Sezioni d'urto e fattori astrofisici.}\label{fig:fattori-S}
+\end{figure}
+
+\subsection{Energia del picco di Gamow}
+
+L'idea \`e quella di approssimare la curva di Gamow ad una gaussiana in modo da calcolarne il valore di energia relativo al picco.
+Si considera, al solito, un processo $a+X \to  Y + b$.
+In termini dell'energia, si ha
+\[
+\langle \sigma v \rangle = \left(\frac{8}{\pi m}\right) ^{1 / 2} \frac{1}{(\kappa _B T )^{3 / 2}} \int _0^{+\infty} S(E) \exp\left(-\frac{E}{\kappa _B T} - \frac{\beta}{\sqrt{E} }\right)  \dd E
+\] 
+Si definisce $g(E) \equiv \frac{E}{\kappa _B T } + \frac{\beta }{\sqrt{E} }$; questa funzione ha un punti di minimo $E_0$ che si vedr\`a corrispondere con l'energia del picco.
+Ora, il fattore astrofisico \`e circa costante per basse energie, cio\`e attorno al picco di Gamow (per reazioni non-risonanti); in questo caso, si mostrer\`a che l'integranda si potr\`a scrivere come una gaussiana attorno al picco.
+Per quanto detto, si pu\`o assumere $S(E) \simeq \text{cost.} \equiv S_0$, per cui 
+\[
+\langle \sigma v \rangle = \left(\frac{8}{\pi m}\right) ^{1 / 2} \frac{1}{(\kappa _B T )^{3 / 2}} S_0\int _0^{+\infty} \exp\left(-\frac{E}{\kappa _B T} - \frac{\beta}{\sqrt{E} }\right)  \dd E
+\] 
+Si tratta il problema con il \textit{metodo di Laplace}: data 
+\[
+I = \int_{-\infty}^{+\infty} g(x) e^{-F(x)} \dd x
+\] 
+con $g(x)$ debolmente dipendente da $x$ e $F(X)$ con estremo in $x_0$, si pu\`o scrivere 
+\[
+	F(x) \simeq F(x_0) + \cancel{F'(x_0)} (x-x_0) + \frac{1}{2} F''(x_0) \frac{(x-x_0)^2}{2}
+\] 
 per cui
 \[
-R = n_a n_X \sigma v
+I \simeq g(x_0) e^{-F(x_0)} \int _{-\infty}^{+\infty}\exp\left[ -F''(x_0) \frac{(x-x_0)^2}{2} \right]  \dd x
 \] 
-dove si \`e espresso $V$ come $S vt$ in quanto il volume considerato \`e quello delle particelle che incidono nel tempo $t$ e che hanno una velocit\`a $v$, per cui la lunghezza del cilindro da considerare \`e $vt$.
+con
+\[
+\frac{\Delta}{2} = \left[ \frac{2}{F''(x_0)} \right] ^{1 / 2}
+\] 
+Applicando questo processo a $F(x) \equiv g(E)$, si vede che 
+\[
+	\frac{d }{d E}  g(E) = 0 \implies E_0=\left(\frac{\beta \kappa _B T}{2}\right) ^{2 / 3} = 1.220 \left(Z_a^2 Z_X^2 \frac{m}{m_u}T_6^2\right) ^{1 / 3} \text{ keV}
+\] 
+con $\beta = \pi \alpha  \sqrt{2m c^2} Z_a Z_X$ e $T_6\equiv \frac{T}{10^{6}~\text{K}}$.
 
-\item Situazione reale.
 
-	Sia le particelle a che le X sono in moto nel plasma con velocit\`a diverse: sono alla stessa temperatura, quindi avranno diversa velocit\`a.
-	La distribuzione delle loro velocit\`a si descrive tramite la distribuzione di Maxwell Boltzmann
-	\[
-	f_\text{mb} (v) = 4\pi \left(\frac{m}{2\pi \kappa _B T }\right) ^{3 / 2} v^2 e^{ - \frac{mv^2}{2\kappa _B T}} \, , \ \int _0^{+\infty} f_\text{mb}(v) \dd v = 1
-	\] 
-	dove $v$ \`e la velocit\`a relativa tra i due costituenti del plasma.
-	In questo caso
-	\[
-	\langle R \rangle = n_a n_X \langle \sigma v \rangle= n_a n_X \int _0^{+\infty} \sigma v f_\text{mb} (v) \dd v
-	\] 
-	per a e X specie differenti.
-	Se $a = X$, invece, si ha 
-	\[
-	\langle R \rangle = \frac{1}{2} n_a ^2 \langle \sigma v \rangle
-	\] 
-	dove il fattore $1 / 2$ \`e per evitare il doppio conteggio.
-	Si pu\`o scrivere 
-	\[
-		\sigma = \frac{S(E)}{E} e^{- \beta  / \sqrt{E}}
-	\] 
-	con $\beta $ che si pu\`o riscrivere come
-	\[
-	\beta = \pi \alpha  \sqrt{2 m c^2 }  Z_a Z_X = 31.29 \text{ keV}^{1/2} \left(\frac{m}{m_a}\right) ^{1 / 2} Z_a Z_X
-	\] 
-	In alternativa, la sezione d'urto si pu\`o scrivere come
-	\[
-	\sigma = \frac{S(E)}{E} e^{- 2 \pi \eta (E)}
-	\] 
-	dove si \`e definito $\eta (E) = \frac{\alpha  Z_a Z_X}{v / c}$, chiamato \textit{parametro di Sommerfeld}.
-\end{enumerate}
-Separare i contributi derivanti da $f_\text{mb}$ e da $\sigma v$ nell'integrale, comporta due funzioni che, rispettivamente, \`e piccata per basse velocit\`a e cresce per energie pi\`u alte.
-La loro convoluzione, invece, permette di indivudare il \textit{picco di Gamow} in corrispondenza della loro intersezione.
-Le particelle che permettono i processi di fusione sono proprio quelle attorno a questo valore energetico $E_0$ del picco del reaction rate.
-Queste corrispondono alle particelle che si trovano nella coda di Maxwell-Boltzmann, e non quelle attorno al suo picco.
-Nel Sole, per $\kappa _B T_\odot  = 1.35$ keV, si trova $E_0 = 10 \div 30$ keV.
 
-Per studiare il processo, \`e necessario conoscere la sezione d'urto per energie molto basse $E \sim E_0$; in questo range, per\`o, la sezione d'urto di fusione \`e molto piccola e difficile da misurare. 
-Ci sono due possibili metodi:
-\begin{itemize}
-	\item estrapolare la sezione d'urto misurata, o meglio il fattore astrofisico, visto che quest'ultimo ha un andamento pi\`u controllato con l'energia, al range energetico del picco di Gamow, rispetto alla sezione d'urto che varia di ordini di grandezza;
-	\item fare misure di sezione d'urto in laboratori sotterranei per ridurre la radiazione di fondo.
-\end{itemize}
 
-\subsubsection{Picco di Gamow}
 
-Si cerca un'espressione analitica del picco di Gamow.
-Si riporta $f_\text{mb}$ in termine dell'energia: 
-\[
-v^2 \exp \left(- \frac{mv^2}{2\kappa _B T }\right)  \to E e^{- E / \kappa _ BT }
-\] 
-equivalente a $\dd v = \frac{1}{\sqrt{2m} }\frac{1}{\sqrt{E} } \dd E$; quindi
-\[
-\langle \sigma  v \rangle = \left(\frac{8}{\pi m}\right)  ^{ 1 / 2} \frac{1}{\left(\kappa _B T \right) ^{3 / 2}} \int _0^{+\infty} S(E) \exp\left( - \frac{E}{\kappa _B T } - \frac{\beta }{\sqrt{E} }\right)  \dd E
-\] 
-dove si definisce $f(E) \equiv \frac{E}{\kappa _B T } + \frac{\beta }{\sqrt{E} }$.
-Per farlo, si usa il \textit{method of the steepest descent}: data
-\[
-I = \int g(x) e^{-f(x)} \dd x
-\] 
-con $g(x)$ che \`e debolmente dipendente da $x$, mentre $f(x)$ ha un estremo (minimo o massimo) in un certo punto $x_0$, si pu\`o espandere in serie
-\[
-	f(x) \simeq f(x_0) + \cancel{f'(x_0) (x-x_0)} + \frac{1}{2} f''(x_0) (x-x_0)^2
-\] 
-per scrivere che 
-\[
-I \simeq g(x_0) e^{-f(x_0)} \int \exp \left[ - f''(x_0) \frac{(x-x_0)^2}{2} \right] \dd x
-\] 
-Nel caso specifico del picco si Gamow, applicando questo metodo su $f(E) = \frac{E}{\kappa _B T } + \frac{\beta }{\sqrt{E} }$, cercandone il minimo 
-\[
-\frac{d }{d E} f(E) = 0 \implies E_0 = \left(\frac{\beta \kappa _B T}{2}\right) ^{2 / 3}
-\] 
-Espandendo $\beta $, si ha
-\[
-E_0 = 1.220\left(Z_a^2 Z_X^2 \frac{m}{m_X} T_6^2\right) ^{1 / 3} \text{ keV}
-\] 
-con $T_6 = T ~ 10^{-6}$ keV.
+
+
+
+\newpage
 
 \subsection{Teoria gravitazionale e meteoritica (26/11)}
 
