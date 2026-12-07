@@ -30,6 +30,7 @@
 \usepackage{graphicx}
 \usepackage[compat=1.1.0]{tikz-feynman}
 \usepackage{booktabs}
+\usepackage{tabularx}
 \usepackage{makecell}
 \usepackage{tikz}
 \usepackage[version=4]{mhchem}
@@ -38,6 +39,7 @@
 \usepackage[italian]{babel}
 
 % Font
+\usepackage{sansmath}
 %\usepackage{fontspec}
 %\setmainfont{Libertinus Serif}
 
@@ -7126,177 +7128,319 @@ Applicando questo processo a $F(x) \equiv g(E)$, si vede che
 con $\beta = \pi \alpha  \sqrt{2m c^2} Z_a Z_X$ e $T_6\equiv \frac{T}{10^{6}~\text{K}}$.
 
 
+\subsection{Storia delle ipotesi sulla produzione di energia nel Sole}
 
+La prima ipotesi \`e quella della \textbf{combustione}, cio\`e che il Sole si alimenti tramite reazioni chimiche. 
+Questo, tuttavia, stimerebbe un tempo di vita del Sole di $t_\odot \sim 3 \times 10^{3}$ yr.
 
-
-
-
-
-\newpage
-
-\subsection{Teoria gravitazionale e meteoritica (26/11)}
-
-L'energia gravitazionale di una sfera uniforme \`e 
+Nel 1837, si misur\`o la luminosit\`a del Sole $L_\odot \approx 3.6 \times 10^{33}~\text{erg}/\text{s}$\footnote{Il valore moderno \`e di $3.8\times 10^{33}~\text{erg}/\text{s}$.}.
+Usando, come esempio, la lignite come combustibile, il suo potere calorifico \`e di circa $K_\text{carb} \simeq 20~\text{MJ}/\text{kg}$, mentre, riportata in joule, la luminosit\`a \`e di $L_\odot \approx 3.8 \times 10^{26}~\text{J}/\text{s}$.
+L'energia prodotta complessivamente per combustione \`e data da $E_\odot = K_\text{carb}\cdot M_\odot \approx 4\times 10^{37}~\text{J}$.
+Ora, assumendo che $L_\odot $ sia costante nel tempo, si pu\`o calcolare il tempo di vita totale del Sole come
 \[
-U_ G= - \frac{3}{5} G \frac{M_\odot ^2}{R_\odot }
+t_\odot = \frac{E_\odot }{L_\odot }\simeq 3 \times 10^{3}~\text{yr}
 \] 
-Per stimarla, \`e necessario conoscere $G$; questo fu stimato da Cavendish.
-Il valore di massa e raggio del sole \`e 
-\[
-M_\odot  = 1.95 \times 10^{33} \text{ g} \hspace{1cm} R_\odot  = 6.96 \times 10^{8} \text{ cm}
-\] 
-Si ottiene 
-\[
-\lvert U_G \rvert  = 2.3 \times 10^{48} \text{ erg} \implies t_\odot  = \frac{\lvert U_G \rvert }{L_\odot } = 1.9 \times 10^{7} \text{ yr}
-\] 
-quindi circa 20 milioni di anni.
+Questo valore, per\`o, deve essere scartato, in quanto la vita complessiva del Sole risulterebbe inferiore alla storia umana scritta.
 
-Il valore della massa del Sole si pu\`o ricavare dalla terza legge di Keplero:
+Successivamente, attorno al 1850-1860 si propose una teoria basata sulla teoria gravitazionale.
+L'idea \`e questa: se il Sole si contrae, la sua energia potenziale diventa sempre pi\`u negativa e l'energia liberata corrisponde all'energia irradiata.
+L'energia potenziale gravitazionale di una sfera uniforme si calcola tramite
 \[
-\frac{d^3}{T^2} = \frac{GM_\odot }{(2\pi)^2} \implies M_\odot  = \frac{d(2\pi)^2}{G} \frac{d^3}{T^2}
+U_G=-\int _0^{R} \frac{Gm(r) 4 \pi r^2 \rho }{r}\dd r = -\frac{3}{5} \frac{GM_\odot ^2}{R_\odot }
 \] 
-Per il raggio, invece, si considera l'apertura angolare $\alpha $, che \`e molto piccolo, per cui $2R_\odot  \simeq \alpha  d_\text{TS}$, dove questa \`e la distanza Terra-Sole.
-Per il calcolo, quindi, \`e necessario conoscere la distanza Terra-Sole.
-La prima misura pi\`u accurata risale al 1672 da Cassini, ottenuta sfruttando una posizione favorevole tra Terra-Sole-Marte.
-Quando questi sono sulla stessa linea e Marte si trova alla pi\`u piccola distanza della Terra (dietro di essa sulla stessa congiungente Terra-Sole), si dice che sono in co-posizione; si misur\`o la parallasse di Marte usando come base Parigi e Cayenne, da cui la distanza minima Terra-Marte risult\`o di circa $70$ milioni di chilometri.
-Il piano orbitale di Marte \`e inclinato di soli $1.85^\circ$ rispetto al piano dell'eclittica, per cui in buona approssimazione si possono considerare co-planari.
-Per la terza legge di Keplero $d^3 = KT^2$, con $K = \frac{GM_\odot }{(2\pi)^2}$ e 
+dove $m(r) = \frac{4}{3}\pi r^3 \rho $.
+Per questo calcolo, sar\`a necessario conoscere la massa e il raggio del Sole e la costante di gravitazione universale $G$.
+I valori utilizzati sono quelli dell'epoca:
 \[
-	\begin{cases}
-		d_\text{MS} = \left(\frac{T_M}{T_T}\right) ^{2 / 3} d_\text{TS}\\
-		d_\text{MS} = d_\text{TS} + (d_\text{TM}) _\text{oppos}
-	\end{cases} \implies d_\text{TS} 138.370 \times 10^{6} \text{ km}
+M_\odot = 1.95 \times 10^{33}~\text{g} \hspace{1cm} L_\odot = 3.6 \times 10^{33}~\text{erg}/\text{s} \hspace{1cm} R_\odot = 6.96 \times 10^{8}~\text{m}
 \] 
-visto che sono noti $T_T = 365.5 \text{ giorni} \hspace{1cm} T_M = 686.98 \text{ giorni terrestri}$, valore vicino alla misura moderna $1 \text{ UA} \approx 149 \times {10}^{6}$ km.
-Allora si pu\`o ottenere il valore di vita complessiva del Sole riportato sopra.
+Da questi, si ottiene $\lvert U_G \rvert \approx 2.3 \times 10^{48}~\text{erg}$, da cui
+\[
+t_\odot = \frac{\lvert U_G \rvert }{L_\odot }\simeq 1.9 \times 10^{7}~\text{yr}
+\] 
+Nel 1859, per\`o, Charles Darwin, per giustificare la teoria dell'evoluzione, stim\`o, da dati geofisici, che l'et\`a della Terra fosse pi\`u di $10$ volte quella stimata, invalidando l'ipotesi appena discussa.
 
-Darwin, per\`o, stim\`o che l'et\`a della Terra dovesse necessariamente essere circa $300$ milioni di anni, tempo necessario perch\'e il meccanismo della selezione naturale fosse verificato, basato su dati geofisici riguardanti l'erosione di una valle in Inghilterra.
-Questo, per\`o, \`e in forte contrasto con l'et\`a stimata dall'et\`a del Sole basata sul fatto che la sola fonte energetica fosse quella gravitazionale.
-Di seguito, si elencano i successivi eventi fondamentali.
+A seguire, si elencano i seguenti passi che hanno portato alla corretta comprensione dei meccanismi di produzione di energia nelle stelle.
 \begin{itemize}
-	\item Nel 1868, dallo studio degli spettri solari durante un'eclisse venne scoperto l'elio.
-	\item Nel 1903-1904, venne ipotizzato che la sorgente energetica del Sole fosse legata al decadimento di atomi radioattivi (si parla di atomi perch\'e il nucleo fu scoperto una decina di anni dopo).
-	\item Nel 1920, Eddington ipotizz\`o che la sorgente potesse essere la conversione di idrogeno in elio; in quello stesso ano, Aston misur\`o il difetto di massa del nucleo di elio-4.
-	\item Nel 1938, Landau riprende l'idea del modello gravitazionale ed ipotizz\`o che la sorgente di energia del Sole possa essere legata all'energia gravitazionale rilasciata dall'accrescimento del materiale solare su un nocciolo (core) di materia neutronica situato nella regione centrale del Sole.
-	\item Nel 1938-1939, Bethe e Weizs\"acker ricavano le reazioni di fusione nucleare della catena protone-protone e del ciclo CNO.
+	\item 1868 -- Scoperta dell'elio.
+	\item 1903-1904 -- Si ipotizza che la sorgente di energia del Sole possa derivare dalla radioattivit\`a.
+	\item 1920 -- Ipotesi che la sorgente di energia del Sole derivi dalla conversione di idrogeno in elio; nello stesso anno, si era misurato il difetto di massa del nucleo di elio-4.
+	\item 1938 -- Si ipotizza che la sorgente di energia del Sole derivi dal rilascio dell'energia gravitazionale legata all'accrescimento di materiale solare su un nocciolo (core) di materia neutronica al centro del Sole stesso.
+	\item 1938-1939 -- Si ricavano le reazioni di fusione nucleare della catena protone-protone e del ciclo CNO.
 \end{itemize}
-\begin{boxenv}[]
-Tabella composizione elementi presenti nel Sole. 
 
-\noindent Elemento | percentuale numerica | massa in percenutale.
+\subsection{Catena protone-protone}
 
-Idrogeno, elio, carbonio, azoto, ossigeno, neon, magnesio, silicone, zolfo e ferro.
-\end{boxenv}
-\noindent Gli elementi che costituiscono il Sole non provengono dal Big Bang, ma furono sintetizzati da altre stelle pi\`u giovani durante la loro morte.
+Il primo passo della catena pp \`e la reazione
+\begin{equation}
+	\ce{^{1}H + ^{1}H} \to  \ce{^{2}H + e+ + \nu_e} \tag{$Q=0.42$~MeV}
+\end{equation} 
+Si ricorda che questa reazione avviene in un plasma, quindi l'energia totale prodotta deve essere comprensiva di quella di annichilazione $e^{+}e^{-}$, per un totale di $1.44$~MeV.
+In ogni caso, essendo una reazione mediata dall'interazione debole, la sezione d'urto \`e estremamente piccola: $\sigma _{pp}(1~\text{keV}) \sim 10^{-33}$~b.
+Nondimeno, essendo 
+\[
+\frac{\langle R_{pp} \rangle}{n_p} = \frac{1}{2} n_p \langle \sigma _{pp}v \rangle \approx 5\times 10^{-18}~\frac{\text{reazioni}}{\text{secondo}\cdot \text{protone}}
+\] 
+e che il numero di protoni nel core, cio\`e che partecipano alla fusione, si possono stimare essere $\mathcal{N} _p (\text{core})\sim \mathcal{N} _p / 10 \sim 10^{56}$, il numero di reazioni che avvengono per unit\`a di tempo \`e
+\[
+\mathcal{N} _\text{reaz} = 5\times 10^{-18} \times 10^{56} \sim 10^{38}~\frac{\text{reaz}}{\text{s}}
+\] 
+\begin{osservazione}
+Per questo calcolo, il numero di protoni nel Sole, essendo l'idrogeno l'elemento che costituisce la quasi totalit\`a della massa, \`e stato stimato come $\mathcal{N} _p = \frac{M_\odot }{m_p}\sim 10^{57}$.
+Questa \`e un'approssimazione, in quanto si \`e trascurata l'energia di legame, ma va bene per una stima.
+\end{osservazione}
+\noindent Da questo, si pu\`o anche calcolare la massa di idrogeno ``bruciato'' per unit\`a di tempo come $m_p \times 10^{38}~\text{reaz}/\text{s}\sim 10^{8}~\text{ton}/\text{s}$.
 
-\subsection{Processi di fusione}
-\subsubsection{Catena protone-protone}
-Si basa sulla reazione 
+Il secondo step \`e la reazione $\ce{^{2}H + ^{1}H}\to \ce{^{3}He + \gamma}$, che libera $Q=5.48$~MeV. 
+In realt\`a, questi stessi reagenti posso dare diversi prodotti; di seguito si elencano le reazioni alternative e perch\'e si possono trascurare.
+\begin{table}[htbp]
+  \centering
+  \renewcommand{\arraystretch}{1.3}
+  \begin{tabularx}{\linewidth}{@{}l >{\raggedright\arraybackslash}X@{}}
+    \toprule
+    \textbf{Reazione} & \textbf{Perché non conta} \\
+    \midrule
+    $d + p \to {}^{3}\mathrm{H} + e^{+} + \nu_e$
+      & è un processo debole, con $\sigma$ trascurabile rispetto al canale
+        elettromagnetico che porta a ${}^{3}\mathrm{He}$ \\
+    $d + d \to
+      \begin{cases}
+        {}^{4}\mathrm{He} + \gamma \\
+        {}^{3}\mathrm{He} + n \\
+        {}^{3}\mathrm{H} + p
+      \end{cases}$
+      & $n_d \ll n_p$ \\
+    ${}^{3}\mathrm{He} + p \to {}^{4}\mathrm{Li} + \gamma$
+      & il ${}^{4}\mathrm{Li}$ non è legato \\
+    ${}^{3}\mathrm{He} + p \to d + 2p$
+      & è endotermica, $Q \approx -5.5\ \mathrm{MeV}$ \\
+    \bottomrule
+  \end{tabularx}
+  \caption{Possibili processi di fusione alternativi nella catena pp
+           e motivo per cui sono trascurabili.}
+  \label{tab:pp-alternative}
+\end{table}
+Una reazione importante \`e la reazione \textit{hep} (coinvolge elio e protone) $\ce{^{3}He + ^{1}H}\to \ce{^{4}He + e+ + \nu_e}$, che libera $Q = 19.28$~MeV.
+In realt\`a, essendo mediata dall'interazione debole, questa \`e totalmente trascurabile, nonostante avvenga anche nel Sole. 
+La sua importanza, per\`o, \`e legata al fatto che questa produce i neutrini pi\`u energetici.
+Infine, l'elio-3 prodotto nella reazione precedente viene consumato tramite la reazione $\ce{^{3}He + ^{3}He}\to \ce{^{4}He + 2^{1}H}$, che libera $Q=12.86$~MeV.
+In totale, questa catena si pu\`o riassumere in
 \[
-	\ce{^1H + ^1H} \to  \ce{^2H + e+ + \nu_e}
+\ce{4^{1}H}\Longrightarrow \ce{^{4}He + 2e+ + 2\nu_e}
 \] 
-con $Q = 0.42$ MeV.
-Usando $\kappa _B T \approx 1.35$ keV, la sezione d'urto \`e $\sigma _{p p } = 10^{-33}$ barn, che \`e molto piccola perch\'e mediata dall'interazione debole.
-Il rate \`e 
-\[
-\frac{\langle R_{ p p} \rangle }{n_p} = \frac{1}{2} n_p \langle \sigma _{ p p} v \rangle \approx 5 \times 10^{-18}~ \frac{\text{reazioni}}{\text{secondo} \cdot  \text{protone}}
-\] 
-Per stimare quante reazioni avvengono per secondo, si deve stimare il numero di protoni presenti nel Sole, tenendo conto che non tutti possono contribuire perch\'e si sta usando la temperatura centrale.
-Si assume che i protoni utili siano soltano $1 / 10$ di quelli totali presenti nel Sole.
-Si stima il numero totale come
-\[
-\mathcal{N} _p = \frac{M_\odot }{m_p} = \frac{2\times 10^{33} \text{ g}}{1.67\times 10^{-24} \text{ g} } \sim 10^{57}
-\] 
-trascurando l'effetto di legame; quindi $\mathcal{N_p}  (\text{core}) \sim 10^{56}$, per cui il numero di reazioni che avvengono per secondo \`e 
-\[
-\mathcal{N} _\text{reaz}\sim 5\times 10^{-18} \cdot 10^{56} \sim 10^{38} ~ \frac{\text{reazioni}}{\text{s}}
-\] 
-Il quantitativo di idrogeno consumato \`e 
-\[
-\frac{\text{massa idrogeno bruciato}}{\text{s}} = m_p \times 10^{38} ~ \frac{\text{reazioni}}{\text{s}} \sim 10^{8}~ \text{ton}/\text{s}
-\] 
-Il prossimo step della catena \`e la seguente reazione:
-\[
-	\ce{^2H + ^1H} \to \ce{^3He + \gamma}
-\] 
-che libera $Q = 5.49$ MeV.
-Vi possono essere altri processi, ma questo \`e quello pi\`u frequente.
-Esempi di altri processi sono
-\[
-\begin{split}
-	&\ce{^2H + ^1H} \to \ce{^3H + e+ + \nu _e}\\
-	& \ce{^2H + ^2H} \to  \ldots 
-\end{split} 
-\] 
-il primo \`e sfavorito perch\'e coinvolge l'interazione debole, mentre quelle che coinvolgono la reazione di due atomi di deuterio \`e sfavorita per la concentrazione di deuterio, che \`e sempre molto minore di quella dell'idrogeno.
-Un altro processo \`e la reazione hep $\ce{^3He + ^1H}\to \ce{^4He + e+ + \nu _e}$ che libera $Q=19.28$ MeV, ma ha sezione d'urto piccola per interazione debole; in ogni caso, \`e importante perch\'e \`e la reazione che produce i neutrini pi\`u energetici di tutte le altre nel Sole (di energia $18.77$ MeV).
+per un bilancio energetico totale di $26.72$~MeV: 
+\begin{itemize}
+	\item dalla prima e dalla seconda reazione, si ha $1.44+5.49=6.93$~MeV;
+	\item per la terza, si deve considerare che servono due nuclei di $\ce{^{3}He}$, quindi si devono contare due volte le reazioni precedenti e si ha $2\times 6.93 + 12.86 = 26.72$~MeV.
+\end{itemize}
+Tuttavia, la catena protone-protone appena descritta \`e solo uno specifico ramo di quello che pu\`o avvenire ed \`e il pi\`u probabile. 
+Di seguito, si riporta lo schema completo.
+\begin{figure}[htpb]
+	\centering
+	\begin{tikzpicture}[
+  reac/.style={font=\normalsize, inner sep=3pt},
+  r/.style={-{Latex[length=2mm,width=1.6mm]}, line width=0.6pt, shorten >=2pt, shorten <=2pt},
+  pct/.style={font=\scriptsize, inner sep=2pt},
+  tag/.style={font=\scriptsize\scshape, inner sep=1pt},
+  branch/.style={font=\small\scshape, inner sep=2pt},
+]
+% --- reazioni ---
+\node[reac] (pp)   at (1.2, 0)    {$p + p \to {}^{2}\mathrm{H} + e^{+} + \nu_e$};
+\node[reac] (pep)  at (10.3, 0)   {$p + e^{-} + p \to {}^{2}\mathrm{H} + \nu_e$};
+\node[reac] (dp)   at (5.6, -1.5) {${}^{2}\mathrm{H} + p \to {}^{3}\mathrm{He} + \gamma$};
+\node[reac] (hep)  at (11.0, -1.5){${}^{3}\mathrm{He} + p \to {}^{4}\mathrm{He} + e^{+} + \nu_e$};
+\node[reac] (he34) at (5.6, -3.0) {${}^{3}\mathrm{He} + {}^{4}\mathrm{He} \to {}^{7}\mathrm{Be} + \gamma$};
+\node[reac] (be7e) at (5.6, -4.5) {${}^{7}\mathrm{Be} + e^{-} \to {}^{7}\mathrm{Li} + \nu_e$};
+\node[reac] (be7p) at (10.6, -4.5){${}^{7}\mathrm{Be} + p \to {}^{8}\mathrm{B} + \gamma$};
+\node[reac] (he33) at (0.6, -6.0) {${}^{3}\mathrm{He} + {}^{3}\mathrm{He} \to {}^{4}\mathrm{He} + 2p$};
+\node[reac] (li7)  at (5.6, -6.0) {${}^{7}\mathrm{Li} + p \to 2\,{}^{4}\mathrm{He}$};
+\node[reac] (b8)   at (10.6, -6.0){${}^{8}\mathrm{B} \to {}^{8}\mathrm{Be}^{*} + e^{+} + \nu_e$};
+\node[reac] (be8)  at (10.6, -7.5){${}^{8}\mathrm{Be}^{*} \to 2\,{}^{4}\mathrm{He}$};
 
-L'elio-3 formato nello step precedente \`e la seguente reazione:
-\[
-	\ce{^3He + ^1H} \to  \ce{^4He + 2^1H}
-\] 
-con $Q = 12.86$ MeV.
-In sostanza, sommando quello che entra e quello che esce, la catena consuma 4 protoni (primo step 2; uno nel secondo step e tre nell'ultimo, ma ne vengono riemessi 2) e restituisce $\ce{^4He + e+ + \nu _e}$.
-In energia, viene prodotto un totale di $26.72$ MeV.
-Questo appena discusso \`e uno dei possibili rami della catena protone protone, detto ramo p-p 1, che si verifica per il $69\%$ circa.
-Per il $31\%$, invece, si pu\`o avere 
-\[
-	\ce{^{3}He + ^4He} \to  \ce{^7Be + \gamma}
-\] 
-che si divide ancora e, per il $99\%$ circa, termina con 
-\[
-	\begin{split}
-		&\ce{^7Be + e-} \to \ce{^7Li +\nu _e}\\
-		& \ce{^7Li + ^1H} \to 2\ce{^4He}
-	\end{split} 
-\] 
-detta catena p-p 2.
-\begin{boxenv}[]
-Inserire p-p 3.
-\end{boxenv}
-\noindent Si pu\`o calcolare il $Q$-valore efficace che tiene conto della perdita di energia per via dei neutrini in base alla percenutale persa dalle varie catene.
-\begin{boxenv}[]
-Spettro dei neutrini.
-\end{boxenv}
-\subsubsection{Stima del tempo di vita del Sole}
+% --- etichette delle sorgenti di neutrini ---
+\node[tag, anchor=south] at (pp.north)   {pp};
+\node[tag, anchor=south] at (pep.north)  {pep};
+\node[tag, anchor=south] at (hep.north)  {hep};
 
-Considerando che
-\[
-	\begin{split}
-		&L_\odot = 3.846 \times 10^{33} \text{ erg} / \text{s}\\
-		&M_\odot  = 2 \times 10^{33} \text{ g}
-	\end{split}
-\] 
-poi che $4p \implies \ce{^4He + 2e+ + 2\nu_e}$ con $Q = 26.7$ MeV e che il numero di processi $\mathcal{N} _\text{reaz} \sim 10^{56}$, si ha $E_\odot \simeq 10^{51}$ erg, da cui
-\[
-t_\odot = \frac{E_\text{tot}}{L_\odot } \sim 2.6 \times 10^{17} \text{ s} \sim 8\times 10^{9} \text{ anni}
-\] 
-che \`e una stima coerente con quanto effettivamente verificato.
+% --- frecce e rapporti di diramazione ---
+\draw[r] (pp.east)  -| node[pct, pos=0.3, above]{99.77\,\%} ([xshift=-12pt]dp.north);
+\draw[r] (pep.west) -| node[pct, pos=0.3, above]{0.23\,\%}  ([xshift=12pt]dp.north);
+\draw[r] (dp.east)  -- node[pct, above]{$10^{-5}$\,\%} (hep.west);
+\draw[r] (dp.west)  -| node[pct, pos=0.25, above]{84.92\,\%} (he33.north);
+\draw[r] (dp.south) -- node[pct, right]{15.08\,\%} (he34.north);
+\draw[r] (he34.south) -- node[pct, right]{99.9\,\%} (be7e.north);
+\draw[r] (he34.east)  -| node[pct, pos=0.3, above]{0.1\,\%} (be7p.north);
+\draw[r] (be7e.south) -- (li7.north);
+\draw[r] (be7p.south) -- (b8.north);
+\draw[r] (b8.south)   -- (be8.north);
 
-\subsubsection{Ciclo CNO}
-\begin{boxenv}[]
-Reazioni \ldots
-\end{boxenv}
-\noindent Sia la catena p-p che il CNO possono avvenire nel Sole, ma la catena p-p \`e di gran lunga il pi\`u dominante; il ciclo CNO, invece, \`e molto pi\`u rilevante per stelle poco pi\`u massicce del Sole che, avendo una temperatura maggiore, aumentano significativamente il rate del CNO.
-\begin{boxenv}[]
-Grafico curve energia liberata dai due cicli in funzione della temperatura.
-\end{boxenv}
+% --- nomi dei rami ---
+\node[branch, below=2pt of he33] {pp i};
+\node[branch, below=2pt of li7]  {pp ii};
+\node[branch, below=2pt of be8]  {pp iii};
+\end{tikzpicture}
+\caption{Schema della catena protone-protone.}
+\end{figure}
 
-\subsubsection{Stima neutrini solari che arrivano sulla Terra}
-Si stima
+\noindent Tenendo conto dell'energia media persa per via dei neutrini, il $Q_\text{eff}= Q - \langle E_\nu  \rangle$ per ciascun ramo \`e di $26.20$~MeV per la ppI; di $25.66$~MeV per la ppII; di $19.17$~MeV per la ppIII.
+
+Tramite il valore di energia prodotto dalla catena, si pu\`o dare una stima del tempo di vita del Sole, immaginando che la sua vita termini una volta terminati i protoni nel core.
+Riprendendo i valori 
 \[
-\frac{d \mathcal{N} _\odot }{d t}  = 2 \frac{L_\odot }{Q} \sim 2 \times 10^{38}~ \frac{\text{neutrini}}{\text{s}}
+L_\odot = 3.8\times 10^{33}~\text{erg}/\text{s} \hspace{1cm} M_\odot = 2\times 10^{33}~\text{g} \hspace{1cm} Q = 26.7~\text{MeV}  \hspace{1cm} \mathcal{N} _p^{\text{core}} \sim 10^{56}
 \] 
-dove il fattore $2$ \`e legato al fatto che, ogni volta, sono prodotti due neutrini.
-Allora
+e tenendo conto del fatto che l'energia liberata fa riferimento alla combustione di $4$ protoni, si pu\`o stimare che
 \[
-\phi _\odot  = \frac{1}{4\pi d^2} \frac{d \mathcal{N} _\odot }{d t}  \sim 10^{11} ~ \frac{\text{neutrini}}{\text{cm}^2 \cdot \text{s}}
+E_\odot ^{\text{tot}} \sim \frac{1}{4} 10^{56} \times 26.7~\text{MeV}\simeq 6.7 \times 10^{56}~\text{MeV}
+\] 
+Tramite la conversione $1~\text{MeV}=1.6\times 10^{-13}~\text{J}=1.6\times {10}^{-6}~\text{erg}$, si ha $E_\odot ^\text{tot}\sim 10^{51}~\text{erg}$, per cui
+\[
+t_\odot = \frac{E_\odot ^\text{tot}}{L_\odot }\sim 8\times 10^{9}~\text{yr}
 \] 
 
 
+\subsection{Ciclo CNO}
+Di seguito, si riporta lo schema del ciclo CNO.
+\begin{figure}[htpb]
+	\centering
+	\begin{tikzpicture}
+	\node (C1) at (0,0) {$\ce{^{12}C}$};
+	\node (C2) at (1,1) {$\ce{^{13}N}$};
+	\node (C3) at (1,0) {$\ce{^{13}C}$};
+	\node (C4) at (2,1) {$\ce{^{14}N}$};
+	\node (C5) at (3,2) {$\ce{^{15}O}$};
+	\node (C6) at (3,1) {$\ce{^{15}N}$};
+	\node (C7) at (4,2) {$\ce{^{16}O}$};
+	\node (C8) at (5,3) {$\ce{^{17}F}$};
+	\node (C9) at (5,2) {$\ce{^{17}O}$};
+	\node (C10) at (6,3) {$\ce{^{18}F}$};
+	\node (C11) at (6,2) {$\ce{^{18}O}$};
+	\node (C12) at (7,3) {$\ce{^{19}F}$};
 
+	\draw[-stealth,thick] (C1) -- (C2);
+	\draw[-stealth,thick] (C2) -- (C3);
+	\draw[-stealth,thick] (C3) -- (C4);
+	\draw[-stealth,thick] (C4) -- (C5);
+	\draw[-stealth,thick] (C5) -- (C6);
+	\draw[-stealth,thick] (C6) -- (C7);
+	\draw[-stealth,thick] (C7) -- (C8);
+	\draw[-stealth,thick] (C8) -- (C9);
+	\draw[-stealth,thick] (C9) -- (C10);
+	\draw[-stealth,thick] (C10) -- (C11);
+	\draw[-stealth,thick] (C11) -- (C12);
 
+	\draw[dashed,-stealth,thick] (C6) -- (3,-.75) -| ($(C1.south)+(.175,0)$);
+	\draw[dashed,-stealth,thick] ($(C9.south)+(.175,0)$) -- (5.175,.25) -| ($(C4.south)+(.175,0)$);
+	\draw[dashed,-stealth,thick] ($(C11.south)+(.175,0)$) -- (6.175,-.25) -| ($(C6.south)+(.25,0)$);
+	\draw[dashed,-stealth,thick] ($(C12.south)+(.175,0)$) -- (7.175,1.25) -| ($(C7.south)+(.25,0)$);
+	\node at (1.5,-.5) {\tiny CNO I};
+	\node at (4,.5) {\tiny CNO II};
+	\node at (4.75,0) {\tiny CNO III};
+	\node at (6.75,1) {\tiny CNO IV};
 
+	\draw[-stealth,thick] (9,2.5) -- (9.5,3);
+	\node at (9.85,2.75) {\tiny $(\mathrm{p} ,\gamma)$};
+
+	\draw[-stealth,thick] (9,2) -- (9,1.5);
+	\node at (9.35,1.75) {\tiny $\beta ^+$};
+	
+	\draw[stealth-, thick, dashed] (9,1) -- (9,0.5) -- (10,.5) -- (10, 1);
+	\node at (10.5, .75) {\tiny $(\mathrm{p} ,\alpha )$};
+\end{tikzpicture}
+	\caption{Schema del ciclo CNO.}
+\end{figure}
+\begin{center}
+	\begin{minipage}
+		{.45\columnwidth}
+	Il ciclo CNO, per\`o, coinvolge elementi pi\`u pesanti, quindi i protoni dovranno superare barriere coulombiane pi\`u alte; per questo motivo, il ciclo CNO \`e tipico delle stelle pi\`u massive, cio\`e il cui core \`e a temperature maggiori rispetto a quella del Sole.
+	Accanto, si riporta un grafico che mostra la rilevanza di catena pp e ciclo CNO in funzione della temperatura del core della stella.
+	\end{minipage}
+	\hfill
+	\begin{minipage}
+		{.5\columnwidth}
+	\centering
+		\resizebox{\columnwidth}{!}{%
+			\begin{tikzpicture}
+  % --- colori personalizzati (campionati dalla figura originale) ---
+  \definecolor{ppgreen}{RGB}{37,177,71}
+  \definecolor{cnored}{RGB}{219,43,29}
+
+  \begin{axis}[
+      font=\sansmath\sffamily,
+      scale only axis,
+      width=11cm, height=8.1cm,
+      xmin=5e6, xmax=4e7,
+      ymode=log, ymin=1e-6, ymax=1e2,
+      xtick={5e6,1e7,1.5e7,2e7,2.5e7,3e7,3.5e7,4e7},
+      xticklabels={$5{\times}10^{6}$,$10^{7}$,$1.5{\times}10^{7}$,$2{\times}10^{7}$,
+                   $2.5{\times}10^{7}$,$3{\times}10^{7}$,$3.5{\times}10^{7}$,$4{\times}10^{7}$},
+      scaled x ticks=false,
+      minor x tick num=4,
+      ytick={1e-6,1e-5,1e-4,1e-3,1e-2,1e-1,1,10,100},
+      tick align=inside,
+      tick pos=both,
+      major tick length=7pt,
+      minor tick length=4pt,
+      tick style={black, line width=0.5pt},
+      axis line style={line width=0.8pt},
+      xlabel={Temperature (K)},
+      ylabel={Energy Generation Rate (joule/kg/sec)},
+      title={Density=100,000 kg/m$^{3}$\quad Z=Z$_{\mathrm{sun}}$},
+      title style={yshift=-2pt},
+      clip=true,
+    ]
+    % --- catene pp ---
+    \addplot[ppgreen, line width=1.2pt, smooth] coordinates {
+      (5e+06,1.0e-05) (5.12e+06,1.11e-05) (5.214e+06,1.25e-05)
+      (5.413e+06,1.632e-05) (5.574e+06,2.161e-05) (5.75e+06,2.86e-05) (5.938e+06,3.67e-05)
+      (6.161e+06,4.83e-05) (6.418e+06,6.189e-05) (6.734e+06,7.77e-05) (7.034e+06,9.849e-05)
+      (7.366e+06,0.0001218) (7.686e+06,0.0001524) (8.03e+06,0.0001871) (8.373e+06,0.00023)
+      (8.723e+06,0.000281) (9.085e+06,0.0003396) (9.455e+06,0.0004069) (9.83e+06,0.000485)
+      (1.021e+07,0.0005753) (1.059e+07,0.0006791) (1.098e+07,0.0007976) (1.137e+07,0.0009319)
+      (1.177e+07,0.001083) (1.217e+07,0.001252) (1.257e+07,0.001441) (1.298e+07,0.001652)
+      (1.338e+07,0.001887) (1.379e+07,0.002149) (1.421e+07,0.002442) (1.462e+07,0.002769)
+      (1.503e+07,0.003131) (1.545e+07,0.003531) (1.587e+07,0.00397) (1.628e+07,0.004449)
+      (1.671e+07,0.004974) (1.713e+07,0.00555) (1.755e+07,0.006185) (1.797e+07,0.00689)
+      (1.839e+07,0.007677) (1.882e+07,0.008553) (1.924e+07,0.009516) (1.966e+07,0.01056)
+      (2.009e+07,0.01168) (2.052e+07,0.01285) (2.095e+07,0.01406) (2.138e+07,0.0153)
+      (2.181e+07,0.01658) (2.225e+07,0.01792) (2.268e+07,0.01931) (2.312e+07,0.02078)
+      (2.356e+07,0.02231) (2.4e+07,0.02387) (2.444e+07,0.02545) (2.488e+07,0.02699)
+      (2.532e+07,0.0285) (2.576e+07,0.02997) (2.62e+07,0.03143) (2.665e+07,0.03293)
+      (2.709e+07,0.03449) (2.754e+07,0.03614) (2.798e+07,0.03788) (2.842e+07,0.03969)
+      (2.887e+07,0.04155) (2.931e+07,0.04344) (2.976e+07,0.04537) (3.02e+07,0.04733)
+      (3.064e+07,0.04935) (3.109e+07,0.05146) (3.153e+07,0.05367) (3.198e+07,0.05597)
+      (3.242e+07,0.05833) (3.287e+07,0.06069) (3.331e+07,0.06302) (3.376e+07,0.06526)
+      (3.421e+07,0.06747) (3.465e+07,0.06977) (3.51e+07,0.07223) (3.554e+07,0.07481)
+      (3.599e+07,0.07748) (3.643e+07,0.08022) (3.688e+07,0.08304) (3.733e+07,0.08593)
+      (3.777e+07,0.08886) (3.822e+07,0.09187) (3.866e+07,0.09502) (3.911e+07,0.09843)
+      (3.956e+07,0.1022) (4e+07,0.1066)
+    };
+    % --- cicli CNO ---
+    \addplot[cnored, line width=1.2pt, smooth] coordinates {
+      (1.196e+07,1.023e-06) (1.223e+07,1.625e-06) (1.251e+07,2.575e-06) (1.279e+07,4.071e-06)
+      (1.308e+07,6.422e-06) (1.338e+07,1.01e-05) (1.368e+07,1.586e-05) (1.4e+07,2.482e-05)
+      (1.432e+07,3.874e-05) (1.464e+07,6.029e-05) (1.498e+07,9.357e-05) (1.532e+07,0.0001448)
+      (1.567e+07,0.0002233) (1.603e+07,0.0003433) (1.64e+07,0.0005262) (1.677e+07,0.0008037)
+      (1.715e+07,0.001224) (1.754e+07,0.001856) (1.794e+07,0.002805) (1.834e+07,0.004225)
+      (1.875e+07,0.00634) (1.917e+07,0.009476) (1.96e+07,0.01411) (2.003e+07,0.02092)
+      (2.047e+07,0.03091) (2.091e+07,0.04546) (2.137e+07,0.0666) (2.183e+07,0.09713)
+      (2.23e+07,0.1411) (2.277e+07,0.2039) (2.325e+07,0.2935) (2.374e+07,0.4205)
+      (2.423e+07,0.5995) (2.474e+07,0.8507) (2.524e+07,1.201) (2.576e+07,1.688)
+      (2.628e+07,2.36) (2.681e+07,3.283) (2.734e+07,4.542) (2.788e+07,6.252)
+      (2.842e+07,8.559) (2.898e+07,11.65) (2.953e+07,15.78) (3.01e+07,21.25)
+      (3.067e+07,28.45) (3.124e+07,37.87) (3.182e+07,50.11) (3.241e+07,65.93)
+      (3.3e+07,86.22) (3.36e+07,112.1)
+    };
+    % --- temperatura centrale del Sole ---
+    \draw[densely dotted, line width=0.9pt] (axis cs:1.5e7,1e-6) -- (axis cs:1.5e7,1e-1);
+    \node[anchor=south west, inner sep=1pt, xshift=-3pt] at (axis cs:1.5e7,1.1e-1) {T$_{\mathrm{sun}}$};
+    % --- etichette delle curve ---
+    \node at (axis cs:3.15e7,4.4)  {CNO cycles};
+    \node at (axis cs:3.12e7,1.7e-2) {PP chains};
+  \end{axis}
+\end{tikzpicture}}
+	\end{minipage}
+\end{center}
 
 
 
