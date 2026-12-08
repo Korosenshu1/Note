@@ -2340,20 +2340,20 @@ Ora si pu\`o calcolare la sezione d'urto del processo:
 \begin{equation}
 \dd \sigma  = \frac{\frac{\hbar k}{m} \frac{\lvert A \rvert ^2 }{r^2} \lvert F(\Omega ) \rvert ^2 r^2 \dd \Omega }{\frac{\hbar }{m} k \lvert A \rvert ^2} \implies \frac{d \sigma }{d \Omega } = \lvert F(\Omega ) \rvert ^2
 \end{equation}
-Se il potenziale del processo \`e centrale, allora non vi \`e dipendenza dall'angolo azimutale in coordinate sferiche e $F(\Omega ) \equiv F(\theta )$, per cui, usando lo sviluppo in onde parziali, si ha
+Se il potenziale del processo \`e centrale, allora non vi \`e dipendenza dall'angolo azimutale in coordinate sferiche e $F(\Omega ) \equiv F(\theta )$; in questo caso, si pu\`o usare lo sviluppo in onde parziali per scrivere l'ampiezza di scattering come serie.
+Sapendo che
+\[
+e^{ikz} = \sum_{\ell =0}^{+\infty} i^{\ell } (2\ell +1) j_\ell (kr) P_\ell (\cos \theta )
+\] 
+e che un potenziale centrale ed elastico non mescola $\ell $ diversi, non cambia l'onda entrante e moltiplica solo l'onda uscente per una fase $e^{2 i \delta _{\ell }}$ (con modulo $1$ perch\'e il flusso \`e conservato), allora si pu\`o scrivere l'onda diffusa come la differenza tra la soluzione con potenziale e quella senza.
+Questo fa comparire un fattore $(e^{2i\delta _\ell }-1)$ in ogni termine e, quindi, si conclude che
 \begin{equation}
-	f(\theta ) = \frac{1}{2 i k} \sum_{\ell =0}^{+\infty} (2\ell +1) \left(e^{2 i \delta _\ell } - 1\right)  P_\ell (\cos \theta )
+	F(\theta ) = \frac{1}{2 i k} \sum_{\ell =0}^{+\infty} (2\ell +1) \left(e^{2 i \delta _\ell } - 1\right)  P_\ell (\cos \theta )=\frac{1}{k} \sum_{\ell =0}^{+\infty} (2\ell +1) e^{i \delta _\ell } \sin \delta _\ell  P_\ell (\cos \theta )
 \end{equation}
-dove $\delta _\ell = \delta _\ell (E)$ \`e lo sfasamento.
-Inoltre, usando che 
+dove si \`e usato che
 \[
 \frac{e^{2 i \delta _\ell } -1}{2i} = e^{i \delta _\ell } \frac{e^{i\delta _\ell } - e ^{-i \delta _\ell }}{2 i} = e^{i \delta _\ell } \sin \delta _\ell 
 \] 
-quindi
-\begin{equation}
-	F(\theta ) = \frac{1}{k} \sum_{\ell =0}^{+\infty} (2\ell +1) e^{i \delta _\ell } \sin \delta _\ell  P_\ell (\cos \theta )
-\end{equation}
-
 \subsection{Scattering neutrone-protone a bassa energia}
 
 \begin{center}
@@ -3035,7 +3035,7 @@ si ottiene che
 		&\frac{\tan kR + \tan \delta _0}{1 - \tan kR \tan \delta _0} = \frac{k}{K} \tan KR\\
 		& \tan kR + \tan \delta _0 = \frac{k}{K} \tan KR - \frac{k}{K} \tan KR \tan kR \tan \delta _0\\
 		& \tan \delta _0 \left(1+ \frac{k}{K}\tan KR \tan kR\right) = \frac{k}{K} \tan KR - \tan kR\\
-		& \frac{\tan \delta _0}{k}\left(1 + \frac{1}{K} \tan k R \tan KR \right)  = \frac{1}{K} \tan KR - \frac{\tan kR}{k}\\
+		& \frac{\tan \delta _0}{k}\left(1 + \frac{k}{K} \tan k R \tan KR \right)  = \frac{1}{K} \tan KR - \frac{\tan kR}{k}\\
 		&\Rightarrow - \frac{\tan \delta _0}{k} = \frac{R\frac{\tan kR}{Rk} - \frac{1}{K} \tan KR}{1 + \frac{k}{R} \tan kR \tan KR}
 	\end{split}
 \] 
@@ -3133,12 +3133,12 @@ Dall'espressione analitica trovata per $a$ in funzione dei parametri della buca,
 
 Ora ci si mette nel limite pi\`u generale di $10 \text{ keV} \lesssim E \lesssim 10$ MeV, per cui si pu\`o ancora considerare $\ell =0$.
 In questo caso, si vedr\`a che la sezione d'urto si potr\`a esprimere in termini di due parametri: la scattering length e l'effective range.
-Si pu\`o dimostrare che la condizione di raccordo si scrive come sviluppo in serie\footnote{Questo sviluppo deriva dalla \textit{teoria di Bethe dell'effective range}.} in $k^2$:
+Si pu\`o dimostrare che\footnote{Questo sviluppo in $k^2$ deriva dalla \textit{teoria di Bethe dell'effective range}.}:
 \begin{equation}
 	k \operatorname{cotg}( \delta _0(k)) = -\frac{1}{a} + \frac{1}{2} r_0 k^2 + O(k^4)
 \end{equation}
 \begin{osservazione}
-Nel limite di energia nulla, si ritrova il risultato ottenuto precedentemente.
+Nel limite di energia nulla, si ritrova la definizione data della scattering length.
 \end{osservazione}
 
 \noindent Fermandosi al secondo termine, si ha $k \operatorname{cotg} \delta _0(k) = -\frac{1}{a} + \frac{1}{2} r_0 k^2$, dove $r_0$ \`e detto \textbf{effective range}, o \textbf{raggio efficace dell'interazione}.
@@ -3151,7 +3151,7 @@ Sostituendo alla cotangente lo sviluppo di Bethe e lasciando solo i termini al p
 	\sigma (\ell =0) = \frac{4\pi a^2}{1 + a ^2 k^2 - a r_0 k ^2}
 \end{equation}
 \begin{osservazione}
-Di nuovo, nel limite $k\to 0$, si ricava il risultato della sezione d'urto nel limite di energia nulla ottenuto in precedenza.
+Nel limite $k\to 0$, si ricava il risultato della sezione d'urto nel limite di energia nulla ottenuto in precedenza.
 \end{osservazione}
 
 \noindent Per lo scattering np, si hanno i seguenti valori sperimentali:
@@ -3165,7 +3165,7 @@ Di nuovo, nel limite $k\to 0$, si ricava il risultato della sezione d'urto nel l
 
 \subsection{Scattering fra particelle identiche}
 
-Nel considerare particelle identiche, si devono considerare altri tipi di interazione, oltre alla sola forza forte.
+Nello scattering fra particelle identiche, si devono considerare altri tipi di interazione, oltre alla sola forza forte.
 Nel caso protone-protone, per esempio, \`e necessario tenere conto dell'interazione coulombiana; sia nello scattering protone-protone, che nello scattering neutrone-neutrone, \`e necessario tenere conto del principio di esclusione di Pauli, visto che sono particelle identiche.
 
 Si considera un sistema composto da $N$ particelle identiche nel caso non-relativistico; assumendo di avere un'interazione esclusivamente a due corpi, indicata col potenziale $v_{ij}$, l'hamiltoniano del sistema \`e dato da 
@@ -3203,10 +3203,7 @@ H \simeq H_0 = \sum_{i=1}^{N} \left[ \frac{p_i^2}{2m} + U_i \right] = \sum_{i=1}
 dove $U_i$ campo medio comune ad ognuna delle $N$ particelle del sistema a $N$ corpi.
 L'equazione di Schr\"odinger ad un corpo restituisce 
 \[
-\begin{split}
-	&h_i \psi _{\alpha _n} (\xi _i) = e_{\alpha _n} \psi _{\alpha _n} (\xi _i)\\
-	& 
-\end{split}
+	h_i \psi _{\alpha _n} (\xi _i) = e_{\alpha _n} \psi _{\alpha _n} (\xi _i)
 \] 
 e la funzione d'onda si scrive come $\Psi (\xi _1,\ldots,\xi _N) = \psi _{\alpha _1}(\xi _1) \ldots \psi _{\alpha _N}(\xi _N)$.
 Tornando al caso di due particelle, si pu\`o costruire una funzione d'onda antisimmetrica del sistema come
