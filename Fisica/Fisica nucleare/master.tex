@@ -3389,7 +3389,7 @@ Indicando con $\varphi (r,\theta )$ la funzione d'onda del processo, si definisc
 		&\varphi _\text{s} = \varphi (r,\theta ) + \varphi (r,\pi - \theta )\tag{simmetrica}\\
 		&\varphi _\text{a} = \varphi (r,\theta ) - \varphi (r,\pi- \theta ) \tag{antisimmetrica}
 \end{align}
-A seconda della simmetria del sistema, il fattore di forma si scriver\`a come $F(\theta ) \pm F(\pi-\theta )$.
+A seconda della simmetria del sistema, l'ampiezza di scattering si scriver\`a come $F(\theta ) \pm F(\pi-\theta )$.
 Per questo motivo, si distinguono i casi di urto nel tripletto e nel singoletto di spin.
 \begin{enumerate}[(a).]
 	\item Tripletto di spin: $S=1$.
@@ -3417,13 +3417,18 @@ Per questo motivo, si distinguono i casi di urto nel tripletto e nel singoletto 
 \end{enumerate}
 Si chiamano $\sigma (\theta )$ \textit{termine diretto}, $\sigma (\pi-\theta )$ \textit{termine di scambio} e $F(\theta )F^*(\pi-\theta )$ \textit{termine di interferenza}.
 
-Nel considerare la possibilit\`a che il fascio incidente sia a energie $E \gtrsim 10$ MeV, si deve tenere conto del fatto che non \`e pi\`u solo l'onda S ad essere ammessa: ipotizzando di avere fascio e bersaglio non polarizzati, la sezione d'urto del processo \`e una miscela statistica:
+Se fascio e bersaglio non sono polarizzati, ogni coppia di particelle si trova, con uguale probabilità, in uno dei quattro stati di spin $\ket{S, m_S}$: tre di tripletto e uno di singoletto. La sezione d'urto osservata è quindi la media sugli stati iniziali, cioè una miscela statistica dei due canali:
 \[
-	\begin{split}
-		\sigma _\text{stat} &= \frac{3}{4} \sigma _t (\theta ) + \frac{1}{4} \sigma _s(\theta ) \\
-				    & = \sigma (\theta ) + \sigma (\pi-\theta ) - \operatorname{Re} \left\{ F(\theta ) F^*(\pi-\theta ) \right\} 
-	\end{split}
-\] 
+    \sigma_{\text{stat}}(\theta) = \frac{3}{4}\,\sigma_t(\theta) + \frac{1}{4}\,\sigma_s(\theta)
+\]
+Per calcolare $\sigma_t$ e $\sigma_s$ separatamente, ciascuna con la propria ampiezza, occorre però che lo spin totale $S$ si conservi nell'urto. Per energie $E \gtrsim 10~\text{MeV}$ non contribuisce più solo l'onda S e, in generale, si conservano soltanto $J$ e la parità. Per due nucleoni identici, tuttavia, la conservazione di $S$ resta garantita: il principio di Pauli lega $S$ alla parità di $\ell$ ($S = 1 \Leftrightarrow \ell$ dispari, $S = 0 \Leftrightarrow \ell$ pari), e l'interazione, conservando la parità $(-1)^\ell$, può modificare $\ell$ solo di quantità pari. Ne segue che i canali di singoletto e di tripletto non si mescolano, a qualunque energia.
+Se l'interazione è indipendente dallo spin, come nel caso coulombiano, l'ampiezza $F(\theta)$ è la stessa nei due canali e, sostituendo le espressioni di $\sigma_t$ e $\sigma_s$, si ottiene
+\[
+    \sigma_{\text{stat}}(\theta) = \sigma(\theta) + \sigma(\pi - \theta)
+    - \operatorname{Re}\left\{F(\theta)\,F^*(\pi - \theta)\right\}
+\]
+Questa forma, invece, non vale per l'interazione nucleare, che dipende dallo spin: in tal caso i due canali richiedono ampiezze distinte, $F_t$ e $F_s$, come si vedrà nello scattering protone-protone.
+
 
 \subsubsection{Scattering protone-protone}
 
@@ -3451,7 +3456,7 @@ Il contributo nucleare per basse energie, invece, \`e di solo singoletto.
 				       & { } \frac{1}{\cos^2 \theta  / 2} \cos \Big( \delta _0 + \eta  \log (\cos^2 \theta  / 2)\Big)\Bigg]
 \end{split}
 \end{equation}
-Definendo $a = F_C(\theta )$, $b = F_C(\pi-\theta )$ e $g = F_N$, dove $F_C$ \`e il fattore di forma coulombiano e $F_N$ quello nucleare, per quanto detto sopra, la sezione d'urto del tripletto \`e data da $F_t = a - b$, mentre quella del singoletto \`e $F_s = a + b +2g$: nel tripletto, i contributi nucleari sono nulli; nel singoletto, essendo il termine isotropo, compare uguale sia nel termine diretto che in quello inverso. 
+Definendo $a = F_C(\theta )$, $b = F_C(\pi-\theta )$ e $g = F_N$, dove $F_C$ \`e l'ampiezza di scattering coulombiana e $F_N$ quella nucleare, per quanto detto sopra, la sezione d'urto del tripletto \`e data da $F_t = a - b$, mentre quella del singoletto \`e $F_s = a + b +2g$: nel tripletto, i contributi nucleari sono nulli; nel singoletto, essendo il termine isotropo, compare uguale sia nel termine diretto che in quello inverso. 
 La miscela statistica, allora, \`e
 \[
 \sigma _\text{stat}=\frac{3}{4} \lvert a-b \rvert ^2 + \frac{1}{4}\lvert a+b+2g \rvert ^2
@@ -3628,7 +3633,7 @@ Considerando, invece, un valore della larghezza di $R = 1 $ fm, si ottengono $V_
 	\frac{V_0^{np} - V_0^{nn}}{V_0^{nn}} \approx 1.5 \%
 \end{equation}
 \end{itemize}
-Quanto ottenuto per la charge symmetry evidenzia che la sua violazione \`e ``minima'': propagando gli errori associati ai dati sperimentali riportati, si vede che questa cade entro gli errori di misura, per cui non sussistono indizi per cui vi sia alcuna violazione.
+Quanto ottenuto per la charge symmetry evidenzia che la sua violazione \`e ``minima'': propagando gli errori associati ai dati sperimentali riportati, si vede che questa cade entro gli errori di misura, per cui non sussistono indizi che vi sia alcuna violazione.
 Al contrario, la violazione della charge independence risulta pi\`u rilevante, essendo un'ordine di grandezza pi\`u alta di quella relativa alla charge symmetry.
 \`E, in ogni caso, una buona approssimazione dell'interazione nucleare.
 Si osserva, infine, che le violazioni dipendono dal modello scelto: variando $R$ da $2$ fm a $1$ fm, si osservata una variazione nella percentuale dello scarto.
@@ -3722,7 +3727,7 @@ Si ha $\hat{P}_\sigma \ket{S,m_S} = \pm\ket{S,m_S} $; si pu\`o verificare che
 \[
 \hat{P}_\sigma = \frac{1}{2} \left(1 + \vec{\sigma }_1 \cdot \vec{\sigma }_2\right) 
 \] 
-Riprendendo quanto fatto per la dipendenza dell'interazione nucleare dallo spin, si era visto che 
+Riprendendo quanto fatto per la dipendenza dell'interazione nucleare dallo spin, si era visto che $\vec{\sigma }_1 \cdot \vec{\sigma }_2 = \frac{2}{\hbar^2 }\hat{S}^2 - 3 $, quindi
 \[
 \langle \vec{\sigma }_1 \cdot \vec{\sigma }_2  \rangle \equiv \Braket{S,m_S|\vec{\sigma }_1 \cdot \vec{\sigma }_2|S,m_S}  = \begin{cases}
 	1&,\ \text{nel tripletto} \ S=1\\
